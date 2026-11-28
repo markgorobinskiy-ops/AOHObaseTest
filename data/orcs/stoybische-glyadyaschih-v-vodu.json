@@ -53,9 +53,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Колчан Скорости",
@@ -164,9 +165,10 @@
         "dwarves/medvezhiy-les",
         "elves/lordeleyn",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti"
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду"
+      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров)"
     },
     {
       "n": "Солнечный Орб",
@@ -180,9 +182,10 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду"
+      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Кровавая Туника",
@@ -275,9 +278,10 @@
       "img": "Gnomja_Kojanka.png",
       "locs": [
         "demons/unkhu",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Глядящий в Воду, Рейдер"
+      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
     }
   ]
 }

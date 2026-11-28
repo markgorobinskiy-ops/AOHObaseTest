@@ -48,12 +48,13 @@
         "demons/podzemele-marinii",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий"
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера"
     },
     {
       "n": "Танцующая Шляпа",
@@ -120,9 +121,10 @@
       "img": "Fire_Dospeh.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "traders/hitrousyy-gring-karagvur-post",
         "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Злой Пограничник"
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Инеевая Кирасса",
@@ -173,9 +175,10 @@
       "rarity": "Особый",
       "img": "Drakon_Posoh.jpg",
       "locs": [
-        "dwarves/bolshoy-razlom"
+        "dwarves/bolshoy-razlom",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Повелитель Разлома"
+      "m": "Повелитель Разлома, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Секира Древнего Ужаса",

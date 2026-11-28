@@ -1,0 +1,120 @@
+{
+  "id": "traders/esfir-prytkie-palchiki",
+  "name": "Эсфирь Прыткие Пальчики",
+  "sections": [],
+  "items": [
+    {
+      "n": "Перстень Ловкого Бойца",
+      "name": "Перстень Ловкого Бойца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perst_Lovkogo_Boica.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Толпа Скелетов, Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Гоблинский Колчан",
+      "name": "Гоблинский Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Goblin_Kolchan.jpg",
+      "locs": [
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/esfir-prytkie-palchiki",
+        "undead/topi"
+      ],
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Амулет Ослепляющей Скорости",
+      "name": "Амулет Ослепляющей Скорости",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "AOS.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Толпа Зомби, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Перчатки Чернокнижника",
+      "name": "Перчатки Чернокнижника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Chernoknijnik_Glowes.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "orcs/derevnya_burevestnikov",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Волк, Мёртвый Рудокоп, Питомец Эстера, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Кольцо Мага",
+      "name": "Кольцо Мага",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Mage_Ring.png",
+      "locs": [
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Кольцо Молниеносной Скорости",
+      "name": "Кольцо Молниеносной Скорости",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "KMS.png",
+      "locs": [
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Ледяной Камзол",
+      "name": "Ледяной Камзол",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ledjanoi_Kamzol.png",
+      "locs": [
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Свиток Великой Тьмы",
+      "name": "Свиток Великой Тьмы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Svitok_Velikoi_Tjmi.png",
+      "locs": [
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Перчатки Абсолютного Холода",
+      "name": "Перчатки Абсолютного Холода",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glowes_ABS.png",
+      "locs": [
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики"
+    }
+  ]
+}

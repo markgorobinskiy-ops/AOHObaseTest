@@ -11,9 +11,11 @@
       "img": "Kamennaja_Koja.jpg",
       "locs": [
         "dwarves/garrgrin/chumnye-katakomby",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Страж Лабиринта, Злые Кочевники"
+      "m": "Страж Лабиринта, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     }
   ]
 }

@@ -11,9 +11,10 @@
       "img": "Jezl_Veseloi_Jasherici.jpg",
       "locs": [
         "demons/ashtumh",
-        "demons/uohatumh"
+        "demons/uohatumh",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Дух Огня, Миссионеры"
+      "m": "Дух Огня, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Матросский Колчан",
@@ -26,12 +27,13 @@
         "demons/podzemele-marinii",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий"
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера"
     },
     {
       "n": "Малахитовая Сфера",
@@ -100,9 +102,10 @@
       "img": "Plaksa_Posoh.jpg",
       "locs": [
         "demons/ashtumh",
-        "dwarves/malye-tonneli"
+        "dwarves/malye-tonneli",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Дух Огня, Демоны"
+      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Белый Шар",
@@ -214,10 +217,11 @@
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/derevnya-umalishennyh",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник"
+      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник, Эль Контрабандист (Тайник Контрабандистов)"
     }
   ]
 }

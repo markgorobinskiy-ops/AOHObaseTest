@@ -29,9 +29,10 @@
         "humans/amissvud",
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики"
     },
     {
       "n": "Перчатки Саламандры",
@@ -46,9 +47,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Драконий Хвост",

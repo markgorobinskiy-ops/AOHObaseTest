@@ -33,9 +33,10 @@
       "rarity": "Особый",
       "img": "Risja_Kojanka.jpg",
       "locs": [
-        "demons/unkhu"
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Рейдер"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Плащ Вечного Бродяги",
@@ -66,9 +67,10 @@
       "rarity": "Особый",
       "img": "Dospeh_Iz_Koji_Viverni.png",
       "locs": [
-        "demons/unkhu"
+        "demons/unkhu",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Рейдер"
+      "m": "Рейдер, Эстер (Колдовской Остров)"
     },
     {
       "n": "Друидский Плащ",
@@ -88,9 +90,10 @@
       "rarity": "Особый",
       "img": "Fire_Nakidka.png",
       "locs": [
-        "demons/unkhu"
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Рейдер"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Рыжий Плащ",
@@ -134,9 +137,10 @@
       "img": "Gnomja_Kojanka.png",
       "locs": [
         "demons/unkhu",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Глядящий в Воду, Рейдер"
+      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Меховой Плащ",
@@ -145,9 +149,10 @@
       "rarity": "Особый",
       "img": "Meh_Plasch.png",
       "locs": [
-        "demons/unkhu"
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Рейдер"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Накидка Попутного Ветра",

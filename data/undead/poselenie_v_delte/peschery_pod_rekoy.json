@@ -15,10 +15,12 @@
       "rarity": "Особый",
       "img": "Prokljataja_Sarissa.jpg",
       "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
         "undead/medilanskoe_nagore/labirint",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Заблудший, Изгнанники"
+      "m": "Заблудший, Изгнанники, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Крылатое Копьё",

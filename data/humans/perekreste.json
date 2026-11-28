@@ -48,9 +48,10 @@
       "rarity": "Особый",
       "img": "Tjajoliy_Derevo_Shield.jpg",
       "locs": [
-        "humans/perekreste"
+        "humans/perekreste",
+        "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Злые Разбойники"
+      "m": "Злые Разбойники, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Кричащее Лезвие",

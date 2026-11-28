@@ -1,0 +1,140 @@
+{
+  "id": "traders/hitrousyy-gring-karagvur-post",
+  "name": "Хитроусый Гринг (Карагвур Пост)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Изумрудные Латы",
+      "name": "Изумрудные Латы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Izumrud_Lati.jpg",
+      "locs": [
+        "dwarves/kilmaat",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Тяжелый Деревянный Щит",
+      "name": "Тяжелый Деревянный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tjajoliy_Derevo_Shield.jpg",
+      "locs": [
+        "humans/perekreste",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Злые Разбойники, Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Топор Болотного Гоблина",
+      "name": "Топор Болотного Гоблина",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Axe_Bolotniy_Goblin.jpg",
+      "locs": [
+        "dwarves/sangard_post/peschery-pod-sangardom",
+        "humans/lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Топор Ревенанта",
+      "name": "Топор Ревенанта",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Revenant_Axe.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Огненный Доспех",
+      "name": "Огненный Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Dospeh.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
+      ],
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Шлем Слепого Ужаса",
+      "name": "Шлем Слепого Ужаса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shlem_Slepogo_Ujasa.jpg",
+      "locs": [
+        "humans/lok-tarian",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Морозная Приправка",
+      "name": "Морозная Приправка",
+      "r": "Эпический",
+      "rarity": "Эпический",
+      "img": "Moroznaja_Pripravka.png",
+      "locs": [
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Леденеющий Посох",
+      "name": "Леденеющий Посох",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ledenejushiy_Posoh.png",
+      "locs": [
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Карающий Клинок",
+      "name": "Карающий Клинок",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kara_Klinok.png",
+      "locs": [
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Маска Палача",
+      "name": "Маска Палача",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Palach_Mask.png",
+      "locs": [
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Серебряный Щит",
+      "name": "Серебряный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Silver_Shield.png",
+      "locs": [
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост)"
+    }
+  ]
+}

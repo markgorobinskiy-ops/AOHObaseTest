@@ -57,9 +57,10 @@
         "humans/amissvud",
         "humans/hizhina-lesnika",
         "humans/sredinnoe-poberezhe",
-        "humans/tannervill"
+        "humans/tannervill",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Нефритовый Молот",
@@ -237,11 +238,12 @@
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник"
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера"
     },
     {
       "n": "Накидка Попутного Ветра",

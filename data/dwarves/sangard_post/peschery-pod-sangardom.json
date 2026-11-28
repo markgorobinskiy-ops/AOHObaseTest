@@ -11,9 +11,10 @@
       "img": "Axe_Bolotniy_Goblin.jpg",
       "locs": [
         "dwarves/sangard_post/peschery-pod-sangardom",
-        "humans/lok-tarian"
+        "humans/lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Разбойник, Холодное Железо"
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Перчатки с Серебрянными Шипами",

@@ -14,9 +14,10 @@
         "dwarves/yuzhnyy_pik",
         "humans/amissvud",
         "orcs/solonchaki",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Меховые Перчатки",
@@ -92,11 +93,12 @@
       "locs": [
         "demons/podzemele-marinii",
         "dwarves/medvezhiy-les",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "humans/amissvud",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Энт, Волк, Медведь, Зверь, Кабан, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Волк, Медведь, Зверь, Кабан, Эль Контрабандист (Тайник Контрабандистов), Питомец Эстера"
     },
     {
       "n": "Колчан Скорости",
@@ -162,12 +164,13 @@
         "demons/podzemele-marinii",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий"
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера"
     },
     {
       "n": "Амулет Лекаря",

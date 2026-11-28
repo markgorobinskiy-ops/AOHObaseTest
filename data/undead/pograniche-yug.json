@@ -54,9 +54,10 @@
       "img": "Fire_Dospeh.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "traders/hitrousyy-gring-karagvur-post",
         "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Злой Пограничник"
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост)"
     }
   ]
 }

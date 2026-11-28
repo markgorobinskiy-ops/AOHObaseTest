@@ -10,9 +10,10 @@
       "rarity": "Особый",
       "img": "Jezl_5_Istochnikov.jpg",
       "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы"
+      "m": "Болотные Шаманы, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Амулет Лекаря",
@@ -78,9 +79,10 @@
       "locs": [
         "demons/uohatumh",
         "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Миссионеры, Викарии"
+      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Посох Тринадцати Врат",
@@ -91,9 +93,10 @@
       "locs": [
         "demons/uohatumh",
         "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Викарии, Болотные Шаманы, Каратели, Миссионеры"
+      "m": "Викарии, Болотные Шаманы, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Искрящийся Орб",
@@ -173,9 +176,10 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Тень, Страж, Привратник, Болотные Шаманы, Минотавр, Викарии"
+      "m": "Энт, Тень, Страж, Привратник, Болотные Шаманы, Минотавр, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Гномья Руна",
@@ -247,9 +251,10 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Топор Глубинного Холода",
@@ -300,9 +305,10 @@
         "humans/amissvud",
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики"
     },
     {
       "n": "Жезл Истины",

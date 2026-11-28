@@ -30,11 +30,12 @@
       "locs": [
         "demons/podzemele-marinii",
         "dwarves/medvezhiy-les",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "humans/amissvud",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Энт, Волк, Медведь, Зверь, Кабан, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Волк, Медведь, Зверь, Кабан, Эль Контрабандист (Тайник Контрабандистов), Питомец Эстера"
     },
     {
       "n": "Дьяволовы Стопы",
@@ -49,9 +50,10 @@
         "humans/amissvud",
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
-        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona"
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров)"
     },
     {
       "n": "Пернатые Перчатки",
@@ -66,9 +68,10 @@
         "elves/montsilvar",
         "humans/amissvud",
         "humans/kromelvud",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Красный Кафтан",
@@ -80,9 +83,10 @@
         "dwarves/medvezhiy-les",
         "elves/lordeleyn",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti"
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду"
+      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров)"
     }
   ]
 }

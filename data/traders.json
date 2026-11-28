@@ -6,6 +6,21 @@
       "name": "Эль Контрабандист (Тайник Контрабандистов)",
       "id": "traders/el-kontrabandist-taynik-kontrabandistov",
       "data": "data/traders/el-kontrabandist-taynik-kontrabandistov.json"
+    },
+    {
+      "name": "Эстер (Колдовской Остров)",
+      "id": "traders/ester-koldovskoy-ostrov",
+      "data": "data/traders/ester-koldovskoy-ostrov.json"
+    },
+    {
+      "name": "Хитроусый Гринг (Карагвур Пост)",
+      "id": "traders/hitrousyy-gring-karagvur-post",
+      "data": "data/traders/hitrousyy-gring-karagvur-post.json"
+    },
+    {
+      "name": "Эсфирь Прыткие Пальчики",
+      "id": "traders/esfir-prytkie-palchiki",
+      "data": "data/traders/esfir-prytkie-palchiki.json"
     }
   ],
   "items": []

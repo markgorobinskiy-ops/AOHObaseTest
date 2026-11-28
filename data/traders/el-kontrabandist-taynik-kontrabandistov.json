@@ -101,9 +101,10 @@
         "dwarves/yuzhnyy_pik",
         "humans/amissvud",
         "orcs/solonchaki",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Шепчущие Перчатки",
@@ -114,11 +115,12 @@
       "locs": [
         "demons/podzemele-marinii",
         "dwarves/medvezhiy-les",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "humans/amissvud",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Энт, Волк, Медведь, Зверь, Кабан, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Волк, Медведь, Зверь, Кабан, Эль Контрабандист (Тайник Контрабандистов), Питомец Эстера"
     },
     {
       "n": "Меховые Перчатки",
@@ -241,9 +243,10 @@
         "dwarves/koldstoun-post",
         "elves/montsilvar",
         "humans/amissvud",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Перчатки Везунчика",
@@ -275,9 +278,10 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Опалённая Туника",
@@ -289,9 +293,10 @@
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische_gryzuschih_kosti",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Орочья Стёганка",
@@ -356,7 +361,7 @@
       "name": "Жемчужный Посох",
       "r": "Особый",
       "rarity": "Особый",
-      "img": "",
+      "img": "Jem_Posoh.png",
       "locs": [
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
@@ -368,6 +373,459 @@
       "r": "Особый",
       "rarity": "Особый",
       "img": "Plasch_iz_Koji_Kelpi.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Лук-Призрак",
+      "name": "Лук-Призрак",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "luk_prizrak.png",
+      "locs": [
+        "demons/uohatumh",
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "humans/kromelvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Каратели, Миссионеры, Древний, Черные Варги, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Пернатые Перчатки",
+      "name": "Пернатые Перчатки",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pernatie_Perchatki.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "demons/uohatumh",
+        "dwarves/medvezhiy-les",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "humans/kromelvud",
+        "orcs/solonchaki",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Солнечный Орб",
+      "name": "Солнечный Орб",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sun_Orb.jpg",
+      "locs": [
+        "demons/khoraat",
+        "demons/utahatt",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Жезл Пяти Источников",
+      "name": "Жезл Пяти Источников",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_5_Istochnikov.jpg",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Болотные Шаманы, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Короткий Лук Всадника",
+      "name": "Короткий Лук Всадника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Korotkiy_Luk_Vsadnika.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "humans/kromelvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Каратели, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Посох Перепутья",
+      "name": "Посох Перепутья",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_Pereputja.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Жезл Веселой Ящерицы",
+      "name": "Жезл Веселой Ящерицы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Veseloi_Jasherici.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/uohatumh",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Дух Огня, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Глаз Мантикоры",
+      "name": "Глаз Мантикоры",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glaz_Mantikori.jpg",
+      "locs": [
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Дикий Цербер, Минотавр, Страж, Привратник, Древний, Энт, Труп, Страж Души, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Проклятая Сарисса",
+      "name": "Проклятая Сарисса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Prokljataja_Sarissa.jpg",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore/labirint",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Заблудший, Изгнанники, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Каменная Кожа",
+      "name": "Каменная Кожа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamennaja_Koja.jpg",
+      "locs": [
+        "dwarves/garrgrin/chumnye-katakomby",
+        "orcs/solonchaki",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Страж Лабиринта, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Перчатки Саламандры",
+      "name": "Перчатки Саламандры",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Salamandri.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/montsilvar",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Лиственная Туника",
+      "name": "Лиственная Туника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Listvennaja_Tunika.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "humans/amissvud",
+        "humans/hizhina-lesnika",
+        "humans/sredinnoe-poberezhe",
+        "humans/tannervill",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Посох Тринадцати Врат",
+      "name": "Посох Тринадцати Врат",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_13_Vrat.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Викарии, Болотные Шаманы, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Плачущий Посох",
+      "name": "Плачущий Посох",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Plaksa_Posoh.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "dwarves/malye-tonneli",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Лунный Орб",
+      "name": "Лунный Орб",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Lunniy_Orb.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/khoraat",
+        "demons/uohatumh",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/derevnya-umalishennyh",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Солнечный Посох",
+      "name": "Солнечный Посох",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sun_Posoh.jpg",
+      "locs": [
+        "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Викарии, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Цветочный Орб",
+      "name": "Цветочный Орб",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Flower_Orb.jpg",
+      "locs": [
+        "demons/utahatt",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Энт, Тень, Страж, Привратник, Болотные Шаманы, Минотавр, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Копьё Миротворца",
+      "name": "Копьё Миротворца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kopje_Mirotvorca.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Гора Трупов, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Драконий Посох",
+      "name": "Драконий Посох",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Drakon_Posoh.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Повелитель Разлома, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Посох Лиса",
+      "name": "Посох Лиса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_Lisa.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Каратели, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Рысья Кожанка",
+      "name": "Рысья Кожанка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Risja_Kojanka.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Гномья Кожанка",
+      "name": "Гномья Кожанка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomja_Kojanka.png",
+      "locs": [
+        "demons/unkhu",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Султаримский Лук",
+      "name": "Султаримский Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sultarim_Bow.jpg",
+      "locs": [
+        "humans/kromelvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Огненная Накидка",
+      "name": "Огненная Накидка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Nakidka.png",
+      "locs": [
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Меховой Плащ",
+      "name": "Меховой Плащ",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Meh_Plasch.png",
+      "locs": [
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Брандшток",
+      "name": "Брандшток",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Brandshtok.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Пылающая Куртка",
+      "name": "Пылающая Куртка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pilajucsja_Kurtka.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Чёрный Кожанный Доспех",
+      "name": "Чёрный Кожанный Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Black_Koja_Dospeh.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Накидка Ордена",
+      "name": "Накидка Ордена",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nakidka_Ordena.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Нагрудник из Драконьей Кожи",
+      "name": "Нагрудник из Драконьей Кожи",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nagrudnik_Iz_Drakon_Koji.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Накидка Ловца Фей",
+      "name": "Накидка Ловца Фей",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nakidka_Lovca_Fei.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Керамический Лук",
+      "name": "Керамический Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Keramika_Bow.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Пепельный Жезл",
+      "name": "Пепельный Жезл",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pepel_Jezl.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Легкий Гномий Доспех",
+      "name": "Легкий Гномий Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Legjii_Gnomiy_Dospeh.png",
       "locs": [
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],

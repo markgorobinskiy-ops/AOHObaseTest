@@ -38,9 +38,10 @@
         "dwarves/medvezhiy-les",
         "elves/lordeleyn",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti"
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду"
+      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров)"
     },
     {
       "n": "Перчатки с Топазами",
@@ -172,9 +173,10 @@
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische_gryzuschih_kosti",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     }
   ]
 }

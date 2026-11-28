@@ -119,9 +119,10 @@
       "rarity": "Особый",
       "img": "Revenant_Axe.jpg",
       "locs": [
-        "humans/lok-tarian/podzemele-lok-tarian"
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Гора Трупов"
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Копьё Миротворца",
@@ -130,9 +131,11 @@
       "rarity": "Особый",
       "img": "Kopje_Mirotvorca.jpg",
       "locs": [
-        "humans/lok-tarian/podzemele-lok-tarian"
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Гора Трупов"
+      "m": "Гора Трупов, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Топор Неугасимого Огня",
@@ -179,9 +182,10 @@
       "img": "Palacheskiy_Sword.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Стражи Подземелий, Гора Трупов"
+      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров)"
     },
     {
       "n": "Шлем Слепого Ужаса",
@@ -191,9 +195,10 @@
       "img": "Shlem_Slepogo_Ujasa.jpg",
       "locs": [
         "humans/lok-tarian",
-        "humans/lok-tarian/podzemele-lok-tarian"
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Холодное Железо, Гора Трупов"
+      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Лицо Добродетели",

@@ -33,9 +33,10 @@
         "elves/montsilvar",
         "humans/amissvud",
         "humans/kromelvud",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Перчатки с Топазами",
@@ -64,9 +65,10 @@
       "locs": [
         "demons/uohatumh",
         "humans/kromelvud",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Каратели, Черные Варги, Стражи Подземелий"
+      "m": "Каратели, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Лук-Призрак",
@@ -77,9 +79,10 @@
       "locs": [
         "demons/uohatumh",
         "dwarves/garrgrin/razvaliny-tigbumortmara",
-        "humans/kromelvud"
+        "humans/kromelvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Каратели, Миссионеры, Древний, Черные Варги"
+      "m": "Каратели, Миссионеры, Древний, Черные Варги, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Кровавые Перчатки",
@@ -96,9 +99,10 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Льдистый Капюшон",
@@ -138,9 +142,10 @@
       "rarity": "Особый",
       "img": "Sultarim_Bow.jpg",
       "locs": [
-        "humans/kromelvud"
+        "humans/kromelvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Черные Варги"
+      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов)"
     }
   ]
 }

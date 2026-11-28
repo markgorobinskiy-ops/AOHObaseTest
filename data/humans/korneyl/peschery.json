@@ -206,9 +206,10 @@
       "rarity": "Особый",
       "img": "Perst_Lovkogo_Boica.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Толпа Скелетов"
+      "m": "Толпа Скелетов, Эсфирь Прыткие Пальчики"
     },
     {
       "n": "Мизерикорд",
@@ -396,9 +397,11 @@
       "rarity": "Особый",
       "img": "AOS.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Толпа Зомби"
+      "m": "Толпа Зомби, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
     },
     {
       "n": "Зачарованный Капюшон",

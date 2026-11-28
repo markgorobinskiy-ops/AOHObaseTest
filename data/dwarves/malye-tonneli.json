@@ -70,9 +70,10 @@
       "img": "Plaksa_Posoh.jpg",
       "locs": [
         "demons/ashtumh",
-        "dwarves/malye-tonneli"
+        "dwarves/malye-tonneli",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Дух Огня, Демоны"
+      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Малахитовая Сфера",

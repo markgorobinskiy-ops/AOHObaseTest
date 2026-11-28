@@ -53,9 +53,10 @@
         "dwarves/kilmaat",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Драконий Доспех",
@@ -79,9 +80,10 @@
       "img": "Axe_Bolotniy_Goblin.jpg",
       "locs": [
         "dwarves/sangard_post/peschery-pod-sangardom",
-        "humans/lok-tarian"
+        "humans/lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Разбойник, Холодное Железо"
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Шлем Слепого Ужаса",
@@ -91,9 +93,10 @@
       "img": "Shlem_Slepogo_Ujasa.jpg",
       "locs": [
         "humans/lok-tarian",
-        "humans/lok-tarian/podzemele-lok-tarian"
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Холодное Железо, Гора Трупов"
+      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Шлем с Серебряным Гребнем",

@@ -126,9 +126,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Лазурная Шляпа",
@@ -139,11 +140,12 @@
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник"
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера"
     },
     {
       "n": "Обсидиановая Чешуя",
@@ -183,9 +185,10 @@
       "rarity": "Особый",
       "img": "Reznoy_Luk.jpg",
       "locs": [
-        "dwarves/koldstoun-post/istoschennyy-rudnik"
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Мёртвый Рудокоп"
+      "m": "Мёртвый Рудокоп, Эстер (Колдовской Остров)"
     },
     {
       "n": "Молот Бедствий",
@@ -266,9 +269,12 @@
       "img": "Chernoknijnik_Glowes.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
-        "orcs/derevnya_burevestnikov"
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "orcs/derevnya_burevestnikov",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Мёртвый Рудокоп"
+      "m": "Волк, Мёртвый Рудокоп, Питомец Эстера, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
     }
   ]
 }

@@ -12,9 +12,10 @@
       "locs": [
         "demons/uohatumh",
         "dwarves/garrgrin/razvaliny-tigbumortmara",
-        "humans/kromelvud"
+        "humans/kromelvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Каратели, Миссионеры, Древний, Черные Варги"
+      "m": "Каратели, Миссионеры, Древний, Черные Варги, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Белый Лук",
@@ -66,9 +67,10 @@
       "locs": [
         "demons/uohatumh",
         "humans/kromelvud",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Каратели, Черные Варги, Стражи Подземелий"
+      "m": "Каратели, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Искрящийся Орб",
@@ -100,10 +102,11 @@
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/derevnya-umalishennyh",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник"
+      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Каменная Коса",
@@ -192,9 +195,10 @@
       "locs": [
         "demons/uohatumh",
         "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Миссионеры, Викарии"
+      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Жезл Призыва",
@@ -221,9 +225,10 @@
         "elves/montsilvar",
         "humans/amissvud",
         "humans/kromelvud",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Жезл Утренней Звезды",
@@ -260,9 +265,10 @@
       "img": "Jezl_Veseloi_Jasherici.jpg",
       "locs": [
         "demons/ashtumh",
-        "demons/uohatumh"
+        "demons/uohatumh",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Дух Огня, Миссионеры"
+      "m": "Дух Огня, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Сфера Фей",
@@ -290,9 +296,10 @@
       "img": "Posoh_Lisa.jpg",
       "locs": [
         "demons/uohatumh",
-        "demons/utahatt"
+        "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Каратели, Миссионеры, Викарии"
+      "m": "Каратели, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Посох Тринадцати Врат",
@@ -303,9 +310,10 @@
       "locs": [
         "demons/uohatumh",
         "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Викарии, Болотные Шаманы, Каратели, Миссионеры"
+      "m": "Викарии, Болотные Шаманы, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Огненный Кинжал",
