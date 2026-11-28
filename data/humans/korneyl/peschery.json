@@ -67,9 +67,10 @@
       "rarity": "Особый",
       "img": "Perchatki_Leg_Knight.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост)"
+      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост), Эстер (Колдовской Остров)"
     },
     {
       "n": "Орочий Охотничий Лук",
@@ -244,9 +245,10 @@
       "rarity": "Особый",
       "img": "Zmei_Perchatki.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Толпа Скелетов, Послушник Тьмы, Толпа Зомби"
+      "m": "Толпа Скелетов, Послушник Тьмы, Толпа Зомби, Эстер (Колдовской Остров)"
     },
     {
       "n": "Искрящийся Кортик",

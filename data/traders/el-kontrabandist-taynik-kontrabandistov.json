@@ -28,9 +28,10 @@
       "img": "beliy_luk.png",
       "locs": [
         "demons/uohatumh",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Железный Лук",

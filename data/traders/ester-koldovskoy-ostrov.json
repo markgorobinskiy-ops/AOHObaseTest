@@ -573,6 +573,54 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Белый Лук",
+      "name": "Белый Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "beliy_luk.png",
+      "locs": [
+        "demons/uohatumh",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Перчатки Легендарного Рыцаря",
+      "name": "Перчатки Легендарного Рыцаря",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Leg_Knight.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Змеиные Перчатки",
+      "name": "Змеиные Перчатки",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Zmei_Perchatki.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Толпа Скелетов, Послушник Тьмы, Толпа Зомби, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Лук Мертвеца",
+      "name": "Лук Мертвеца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Luk_Mertveca.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
     }
   ]
 }
