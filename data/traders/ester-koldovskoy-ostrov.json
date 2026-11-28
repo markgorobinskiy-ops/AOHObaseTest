@@ -244,6 +244,192 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Амулет Лекаря",
+      "name": "Амулет Лекаря",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Amulet_Lekarja.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae",
+        "orcs/derevnya_burevestnikov/peschera-golemov",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/topi"
+      ],
+      "m": "Дикие Пегасы, Гидра, Големы, Пегас, Тень, Страж, Привратник, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Короткий Лук Всадника",
+      "name": "Короткий Лук Всадника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Korotkiy_Luk_Vsadnika.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "humans/kromelvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Каратели, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Золотой Кафтан",
+      "name": "Золотой Кафтан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Zolotoi_Kaftan.jpg",
+      "locs": [
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/tannervill",
+        "orcs/derevnya_burevestnikov",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Волк, Вепрь, Глядящий в Воду, Дикий Цербер, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Кольцо Солнца",
+      "name": "Кольцо Солнца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ring_of_Sun.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Толпа Скелетов, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Перчатки Саламандры",
+      "name": "Перчатки Саламандры",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Salamandri.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/montsilvar",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Куртка Ворона",
+      "name": "Куртка Ворона",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kurtka_Vorona.jpg",
+      "locs": [
+        "dwarves/ubezhische-zortana",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Охрана, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Серебрянная Глефа",
+      "name": "Серебрянная Глефа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Glefa.jpg",
+      "locs": [
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Древний, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Камзол Придворного",
+      "name": "Камзол Придворного",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamzol_Pridvornogo.jpg",
+      "locs": [
+        "dwarves/yuzhnyy_pik",
+        "humans/amissvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Амулет Боевого Мага",
+      "name": "Амулет Боевого Мага",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Amulet_Boevogo_Maga.jpg",
+      "locs": [
+        "humans/sredinnoe-poberezhe",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Снеговик, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Нагината",
+      "name": "Нагината",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Naginata.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Нагрудник из Драконьей Кожи",
+      "name": "Нагрудник из Драконьей Кожи",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nagrudnik_Iz_Drakon_Koji.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Рунная Рубашка",
+      "name": "Рунная Рубашка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Runnaja_Rubaha.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Крылатый Меч",
+      "name": "Крылатый Меч",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Wings_Sword.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Сапоги из Лавы",
+      "name": "Сапоги из Лавы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sapog_iz_Lavi.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
     }
   ]
 }

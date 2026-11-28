@@ -68,9 +68,10 @@
         "demons/uohatumh",
         "humans/kromelvud",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Каратели, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Каратели, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Искрящийся Орб",

@@ -30,9 +30,10 @@
       "img": "Kurtka_Vorona.jpg",
       "locs": [
         "dwarves/ubezhische-zortana",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Охрана, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Охрана, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Ледяной Панцирь",

@@ -45,9 +45,10 @@
       "rarity": "Особый",
       "img": "Serebro_Glefa.jpg",
       "locs": [
-        "dwarves/garrgrin/razvaliny-tigbumortmara"
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Древний"
+      "m": "Древний, Эстер (Колдовской Остров)"
     },
     {
       "n": "Гномья Руна",

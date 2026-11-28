@@ -238,9 +238,10 @@
         "humans/amissvud",
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Глядящий в Воду, Дикий Цербер"
+      "m": "Волк, Вепрь, Глядящий в Воду, Дикий Цербер, Эстер (Колдовской Остров)"
     },
     {
       "n": "Перчатки с Серебряными Шипами",
@@ -311,9 +312,10 @@
         "humans/amissvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Туника Духа Грозы",
@@ -474,9 +476,10 @@
       "locs": [
         "dwarves/yuzhnyy_pik",
         "humans/amissvud",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Сфера Фей",

@@ -188,9 +188,10 @@
       "rarity": "Особый",
       "img": "Amulet_Boevogo_Maga.jpg",
       "locs": [
-        "humans/sredinnoe-poberezhe"
+        "humans/sredinnoe-poberezhe",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Снеговик"
+      "m": "Снеговик, Эстер (Колдовской Остров)"
     },
     {
       "n": "Горящий Топор",

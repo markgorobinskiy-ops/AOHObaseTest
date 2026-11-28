@@ -89,9 +89,10 @@
       "rarity": "Особый",
       "img": "Ring_of_Sun.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Толпа Скелетов"
+      "m": "Толпа Скелетов, Эстер (Колдовской Остров)"
     },
     {
       "n": "Шляпа Мастера",
