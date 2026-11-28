@@ -621,6 +621,74 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Перчатки с Топазами",
+      "name": "Перчатки с Топазами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_s_Topazami.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/medvezhiy-les",
+        "dwarves/yuzhnyy_pik",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/kromelvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Копьё Милосердия",
+      "name": "Копьё Милосердия",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kopje_Miloserdia.jpg",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov",
+        "undead/leyk-villazh"
+      ],
+      "m": "Страж Моста, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Копьё Скорости",
+      "name": "Копьё Скорости",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kopje_Skorosti.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Гора Трупов, Заблудший, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Поющий Клинок",
+      "name": "Поющий Клинок",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Song_Klinok.png",
+      "locs": [
+        "elves/reniol",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Кафтан из Роз",
+      "name": "Кафтан из Роз",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kaftan_Iz_Roz.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
     }
   ]
 }

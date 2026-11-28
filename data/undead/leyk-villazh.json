@@ -55,9 +55,10 @@
       "rarity": "Особый",
       "img": "Kopje_Miloserdia.jpg",
       "locs": [
+        "traders/ester-koldovskoy-ostrov",
         "undead/leyk-villazh"
       ],
-      "m": "Страж Моста"
+      "m": "Страж Моста, Эстер (Колдовской Остров)"
     },
     {
       "n": "Шляпа Многих Чар",

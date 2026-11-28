@@ -122,9 +122,10 @@
       "img": "Kopje_Skorosti.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/ester-koldovskoy-ostrov",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Гора Трупов, Заблудший"
+      "m": "Гора Трупов, Заблудший, Эстер (Колдовской Остров)"
     },
     {
       "n": "Каменный Панцирь",

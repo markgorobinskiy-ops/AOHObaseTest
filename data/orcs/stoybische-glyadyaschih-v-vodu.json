@@ -36,9 +36,10 @@
         "humans/amissvud",
         "humans/kromelvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti"
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер"
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров)"
     },
     {
       "n": "Перчатки Саламандры",
@@ -268,9 +269,10 @@
       "img": "Song_Klinok.png",
       "locs": [
         "elves/reniol",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Разбойники, Глядящий в Воду"
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров)"
     },
     {
       "n": "Гномья Кожанка",
