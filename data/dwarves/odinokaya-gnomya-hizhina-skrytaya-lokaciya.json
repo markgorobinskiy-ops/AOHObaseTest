@@ -43,6 +43,7 @@
       "rarity": "Особый",
       "img": "Perchatki_Salamandri.jpg",
       "locs": [
+        "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/montsilvar",
@@ -53,7 +54,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин"
     },
     {
       "n": "Драконий Хвост",

@@ -14,13 +14,14 @@
         "dwarves/hvoynik-rognevalda-skrytaya-lokaciya",
         "dwarves/malye-tonneli",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/yuzhnyy_pik",
         "orcs/derevnya_burevestnikov/peschera-golemov",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov",
         "undead/topi"
       ],
-      "m": "Страж, Бес, Големы, Проклятые Големы, Глядящий в Воду, Голем, Гидра, Утопленники, Хранители Подземелий"
+      "m": "Страж, Бес, Големы, Проклятые Големы, Глядящий в Воду, Голем, Гидра, Утопленники, Хранители Подземелий, Пещеры Наг (Наги), Цербер Тени"
     },
     {
       "n": "Колчан из Рога",
@@ -110,9 +111,10 @@
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "undead/topi"
       ],
-      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня"
+      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра"
     },
     {
       "n": "Глаз Мантикоры",
@@ -235,13 +237,14 @@
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov",
         "undead/topi"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр"
     },
     {
       "n": "Обсидиановая Сфера",
@@ -398,10 +401,11 @@
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги)"
     },
     {
       "n": "Льдистый Кортик",
@@ -475,14 +479,16 @@
       "rarity": "Особый",
       "img": "Serebro_Jolud.jpg",
       "locs": [
+        "demons/ashtumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/montsilvar",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov"
       ],
-      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера"
+      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня"
     }
   ]
 }

@@ -14,13 +14,14 @@
         "dwarves/hvoynik-rognevalda-skrytaya-lokaciya",
         "dwarves/malye-tonneli",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/yuzhnyy_pik",
         "orcs/derevnya_burevestnikov/peschera-golemov",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov",
         "undead/topi"
       ],
-      "m": "Страж, Бес, Големы, Проклятые Големы, Глядящий в Воду, Голем, Гидра, Утопленники, Хранители Подземелий"
+      "m": "Страж, Бес, Големы, Проклятые Големы, Глядящий в Воду, Голем, Гидра, Утопленники, Хранители Подземелий, Пещеры Наг (Наги), Цербер Тени"
     },
     {
       "n": "Белый Шар",
@@ -57,11 +58,12 @@
       "rarity": "Особый",
       "img": "Metatelniy_Toporik.jpg",
       "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/prud-utoplennikov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп"
     },
     {
       "n": "Плачущий Посох",
@@ -156,9 +158,10 @@
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
+        "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty/glubinnye-zaly"
       ],
-      "m": "Мёртвый Рудокоп, Проклятые Големы, Стражи Подземелий"
+      "m": "Мёртвый Рудокоп, Проклятые Големы, Стражи Подземелий, Глядящий в Воду"
     },
     {
       "n": "Терракотовые Латы",
@@ -172,6 +175,19 @@
         "undead/prud-utoplennikov"
       ],
       "m": "Утопленник, Проклятые Големы, Стражи Подземелий"
+    },
+    {
+      "n": "Топор Ревенанта",
+      "name": "Топор Ревенанта",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Revenant_Axe.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы"
     }
   ]
 }

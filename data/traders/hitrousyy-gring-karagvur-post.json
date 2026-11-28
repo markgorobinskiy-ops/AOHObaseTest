@@ -13,10 +13,11 @@
         "dwarves/kilmaat",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
+        "orcs/stoybische-glyadyaschih-v-vodu",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду"
     },
     {
       "n": "Тяжелый Деревянный Щит",
@@ -50,10 +51,11 @@
       "rarity": "Особый",
       "img": "Revenant_Axe.jpg",
       "locs": [
+        "dwarves/malye-tonneli",
         "humans/lok-tarian/podzemele-lok-tarian",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы"
     },
     {
       "n": "Огненный Доспех",

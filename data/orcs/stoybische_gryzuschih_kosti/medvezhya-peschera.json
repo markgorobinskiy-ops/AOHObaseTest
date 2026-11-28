@@ -1,0 +1,20 @@
+{
+  "id": "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
+  "name": "Медвежья Пещера",
+  "sections": [],
+  "items": [
+    {
+      "n": "Око Грозы",
+      "name": "Око Грозы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Oko_Grozi.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera"
+      ],
+      "m": "Снеговик, Мёртвый Рудокоп, Оникс"
+    }
+  ]
+}

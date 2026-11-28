@@ -58,6 +58,7 @@
         "humans/hizhina-lesnika",
         "humans/sredinnoe-poberezhe",
         "humans/tannervill",
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
       "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов)"
@@ -95,9 +96,10 @@
       "img": "Oko_Grozi.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
-        "humans/sredinnoe-poberezhe"
+        "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera"
       ],
-      "m": "Снеговик, Мёртвый Рудокоп"
+      "m": "Снеговик, Мёртвый Рудокоп, Оникс"
     },
     {
       "n": "Полумесяц",
@@ -137,9 +139,10 @@
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "undead/topi"
       ],
-      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня"
+      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра"
     },
     {
       "n": "Солёные Брызги",
@@ -269,14 +272,16 @@
       "rarity": "Особый",
       "img": "Serebro_Jolud.jpg",
       "locs": [
+        "demons/ashtumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/montsilvar",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov"
       ],
-      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера"
+      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня"
     }
   ]
 }

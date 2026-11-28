@@ -12,6 +12,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/thahashsh",
+        "demons/uohatumh",
         "dwarves/yuzhnyy_pik",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "humans/amissvud",
@@ -20,7 +21,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов), Каратели"
     },
     {
       "n": "Меховые Перчатки",
@@ -50,9 +51,10 @@
         "humans/amissvud",
         "humans/hizhina-lesnika",
         "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Зверь, Энт, Дикий Варг, Варг, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Зверь, Энт, Дикий Варг, Варг, Эль Контрабандист (Тайник Контрабандистов), Кабан"
     },
     {
       "n": "Перчатки Вечной Зимы",
@@ -61,6 +63,7 @@
       "rarity": "Особый",
       "img": "Perchatki_Vechnoi_Zimi.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/thahashsh",
         "demons/uohatumh",
         "elves/montsilvar",
@@ -70,7 +73,7 @@
         "humans/kromelvud",
         "orcs/stoybische_gryzuschih_kosti"
       ],
-      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт"
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес"
     },
     {
       "n": "Атласный Кафтан",
@@ -122,6 +125,7 @@
         "humans/hizhina-lesnika",
         "humans/sredinnoe-poberezhe",
         "humans/tannervill",
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
       "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов)"
@@ -137,10 +141,11 @@
         "dwarves/koldstoun-post",
         "elves/montsilvar",
         "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Варг"
     },
     {
       "n": "Дьяволовы Стопы",
@@ -167,8 +172,10 @@
       "rarity": "Особый",
       "img": "Kap_Podleca.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/potuhshiy-vulkan-portalnaya-zona",
         "demons/thahashsh",
+        "dwarves/koldstoun-post",
         "elves/montsilvar",
         "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
@@ -177,7 +184,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду"
+      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
     },
     {
       "n": "Пернатые Перчатки",
@@ -193,9 +200,10 @@
         "humans/amissvud",
         "humans/kromelvud",
         "orcs/solonchaki",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий"
     },
     {
       "n": "Льдистый Капюшон",
@@ -214,6 +222,62 @@
         "orcs/solonchaki"
       ],
       "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг"
+    },
+    {
+      "n": "Перчатки с Топазами",
+      "name": "Перчатки с Топазами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_s_Topazami.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "dwarves/medvezhiy-les",
+        "dwarves/yuzhnyy_pik",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/kromelvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
+    },
+    {
+      "n": "Перчатки с Серебряными Шипами",
+      "name": "Перчатки с Серебряными Шипами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_s_Serebryannimi_Shipami.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "dwarves/sangard_post/peschery-pod-sangardom",
+        "elves/montsilvar",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "humans/hizhina-lesnika",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "undead/nizhnee-boloto-skrytaya-lokaciya"
+      ],
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг"
+    },
+    {
+      "n": "Перчатки Архимага",
+      "name": "Перчатки Архимага",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Archmage.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "dwarves/yuzhnyy_pik",
+        "humans/amissvud",
+        "orcs/solonchaki",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг"
     }
   ]
 }

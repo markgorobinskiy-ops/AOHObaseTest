@@ -10,9 +10,10 @@
       "rarity": "Особый",
       "img": "Prizrak_Lati.jpg",
       "locs": [
-        "humans/reyden/forvud"
+        "humans/reyden/forvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Яростные Разбойники"
+      "m": "Яростные Разбойники, Хранители Подземелий"
     }
   ]
 }

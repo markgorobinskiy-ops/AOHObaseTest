@@ -61,9 +61,10 @@
       "img": "Stilet_Ubici.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Мёртвый Рудокоп, Стражи Подземелий"
+      "m": "Мёртвый Рудокоп, Стражи Подземелий, Глядящий в Воду"
     },
     {
       "n": "Каменный Панцирь",
@@ -122,6 +123,7 @@
       "rarity": "Особый",
       "img": "Perchatki_Salamandri.jpg",
       "locs": [
+        "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/montsilvar",
@@ -132,7 +134,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин"
     },
     {
       "n": "Лазурная Шляпа",
@@ -161,9 +163,10 @@
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
+        "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty/glubinnye-zaly"
       ],
-      "m": "Мёртвый Рудокоп, Проклятые Големы, Стражи Подземелий"
+      "m": "Мёртвый Рудокоп, Проклятые Големы, Стражи Подземелий, Глядящий в Воду"
     },
     {
       "n": "Гизарма Ужаса",
@@ -179,9 +182,10 @@
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "undead/topi"
       ],
-      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня"
+      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра"
     },
     {
       "n": "Резной Лук",
@@ -249,9 +253,10 @@
       "img": "Oko_Grozi.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
-        "humans/sredinnoe-poberezhe"
+        "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera"
       ],
-      "m": "Снеговик, Мёртвый Рудокоп"
+      "m": "Снеговик, Мёртвый Рудокоп, Оникс"
     },
     {
       "n": "Секира Древнего Ужаса",
@@ -281,6 +286,20 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Волк, Мёртвый Рудокоп, Питомец Эстера, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Метательный Топорик",
+      "name": "Метательный Топорик",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Metatelniy_Toporik.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп"
     }
   ]
 }

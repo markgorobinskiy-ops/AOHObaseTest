@@ -12,6 +12,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/thahashsh",
+        "demons/uohatumh",
         "dwarves/yuzhnyy_pik",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "humans/amissvud",
@@ -20,7 +21,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов), Каратели"
     },
     {
       "n": "Шепчущие Перчатки",
@@ -98,14 +99,16 @@
       "rarity": "Особый",
       "img": "Serebro_Jolud.jpg",
       "locs": [
+        "demons/ashtumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/montsilvar",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov"
       ],
-      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера"
+      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня"
     },
     {
       "n": "Колчан из Рога",

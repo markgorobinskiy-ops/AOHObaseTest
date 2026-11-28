@@ -11,13 +11,14 @@
       "img": "Perchatki_Archmage.jpg",
       "locs": [
         "demons/podzemele-marinii",
+        "demons/thahashsh",
         "dwarves/yuzhnyy_pik",
         "humans/amissvud",
         "orcs/solonchaki",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг"
     },
     {
       "n": "Меховые Перчатки",
@@ -56,6 +57,7 @@
       "img": "Perchatki_s_Topazami.jpg",
       "locs": [
         "demons/podzemele-marinii",
+        "demons/thahashsh",
         "dwarves/medvezhiy-les",
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
@@ -65,7 +67,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров)"
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
     },
     {
       "n": "Сфера Фей",
@@ -112,13 +114,14 @@
         "dwarves/hvoynik-rognevalda-skrytaya-lokaciya",
         "dwarves/malye-tonneli",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/yuzhnyy_pik",
         "orcs/derevnya_burevestnikov/peschera-golemov",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov",
         "undead/topi"
       ],
-      "m": "Страж, Бес, Големы, Проклятые Големы, Глядящий в Воду, Голем, Гидра, Утопленники, Хранители Подземелий"
+      "m": "Страж, Бес, Големы, Проклятые Големы, Глядящий в Воду, Голем, Гидра, Утопленники, Хранители Подземелий, Пещеры Наг (Наги), Цербер Тени"
     },
     {
       "n": "Льдистый Кортик",
@@ -144,6 +147,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/thahashsh",
+        "demons/uohatumh",
         "dwarves/yuzhnyy_pik",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "humans/amissvud",
@@ -152,7 +156,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов), Каратели"
     },
     {
       "n": "Матросский Колчан",
@@ -216,6 +220,46 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Бес, Каратели, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Перчатки Вечной Зимы",
+      "name": "Перчатки Вечной Зимы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Vechnoi_Zimi.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "demons/uohatumh",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "humans/hizhina-lesnika",
+        "humans/kromelvud",
+        "orcs/stoybische_gryzuschih_kosti"
+      ],
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес"
+    },
+    {
+      "n": "Капюшон Подлеца",
+      "name": "Капюшон Подлеца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kap_Podleca.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/potuhshiy-vulkan-portalnaya-zona",
+        "demons/thahashsh",
+        "dwarves/koldstoun-post",
+        "elves/montsilvar",
+        "elves/nael_tae",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
     }
   ]
 }

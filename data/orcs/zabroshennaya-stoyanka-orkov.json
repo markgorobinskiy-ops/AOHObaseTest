@@ -61,11 +61,12 @@
       "rarity": "Особый",
       "img": "Metatelniy_Toporik.jpg",
       "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/prud-utoplennikov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп"
     },
     {
       "n": "Доспех Полководца",
@@ -126,6 +127,18 @@
         "undead/topi"
       ],
       "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Рунный Молот",
+      "name": "Рунный Молот",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Runniy_Molot.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/zabroshennaya-stoyanka-orkov"
+      ],
+      "m": "Гора Трупов, Труп"
     }
   ]
 }

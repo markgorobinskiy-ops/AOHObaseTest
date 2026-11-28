@@ -23,6 +23,7 @@
       "rarity": "Особый",
       "img": "Perchatki_s_Serebryannimi_Shipami.jpg",
       "locs": [
+        "demons/thahashsh",
         "dwarves/sangard_post/peschery-pod-sangardom",
         "elves/montsilvar",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
@@ -32,7 +33,7 @@
         "orcs/stoybische_hodyaschih_po_ognyu",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг"
     },
     {
       "n": "Перстень Глубинного Ужаса",

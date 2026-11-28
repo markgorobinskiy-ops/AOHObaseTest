@@ -10,6 +10,7 @@
       "rarity": "Особый",
       "img": "Perchatki_s_Serebryannimi_Shipami.jpg",
       "locs": [
+        "demons/thahashsh",
         "dwarves/sangard_post/peschery-pod-sangardom",
         "elves/montsilvar",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
@@ -19,7 +20,7 @@
         "orcs/stoybische_hodyaschih_po_ognyu",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг"
     },
     {
       "n": "Перчатки из Скальпа Барда",
@@ -30,6 +31,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/thahashsh",
+        "demons/uohatumh",
         "dwarves/yuzhnyy_pik",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "humans/amissvud",
@@ -38,7 +40,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов), Каратели"
     }
   ]
 }

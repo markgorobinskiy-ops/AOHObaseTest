@@ -484,6 +484,29 @@
         "humans/korneyl/peschery"
       ],
       "m": "Толпы Скелетов"
+    },
+    {
+      "n": "Кольцо Мага",
+      "name": "Кольцо Мага",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Mage_Ring.png",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Свежие Зомби"
+    },
+    {
+      "n": "Огненный Колчан",
+      "name": "Огненный Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Kolchan.jpg",
+      "locs": [
+        "humans/korneyl/peschery"
+      ],
+      "m": "Толпа Зомби"
     }
   ]
 }

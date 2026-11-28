@@ -14,6 +14,7 @@
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
         "humans/kromelvud",
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/stoybische_hodyaschih_po_ognyu",
@@ -21,7 +22,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк"
     },
     {
       "n": "Перчатки с Серебряными Шипами",
@@ -30,6 +31,7 @@
       "rarity": "Особый",
       "img": "Perchatki_s_Serebryannimi_Shipami.jpg",
       "locs": [
+        "demons/thahashsh",
         "dwarves/sangard_post/peschery-pod-sangardom",
         "elves/montsilvar",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
@@ -39,7 +41,7 @@
         "orcs/stoybische_hodyaschih_po_ognyu",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг"
     },
     {
       "n": "Кровавая Туника",
@@ -71,6 +73,22 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан"
+    },
+    {
+      "n": "Кафтан Академика",
+      "name": "Кафтан Академика",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kaftan_Akademika.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "humans/amissvud",
+        "humans/hizhina-lesnika",
+        "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Зверь, Энт, Дикий Варг, Варг, Эль Контрабандист (Тайник Контрабандистов), Кабан"
     }
   ]
 }

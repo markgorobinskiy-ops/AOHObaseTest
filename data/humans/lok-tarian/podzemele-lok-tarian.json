@@ -35,9 +35,10 @@
       "rarity": "Особый",
       "img": "Runniy_Molot.jpg",
       "locs": [
-        "humans/lok-tarian/podzemele-lok-tarian"
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Гора Трупов"
+      "m": "Гора Трупов, Труп"
     },
     {
       "n": "Копьё Скорости",
@@ -121,10 +122,11 @@
       "rarity": "Особый",
       "img": "Revenant_Axe.jpg",
       "locs": [
+        "dwarves/malye-tonneli",
         "humans/lok-tarian/podzemele-lok-tarian",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы"
     },
     {
       "n": "Копьё Миротворца",
@@ -147,9 +149,10 @@
       "img": "Axe_Neugasimogo_Ognja.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
-        "humans/lok-tarian/podzemele-lok-tarian"
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Гора Трупов, Обитатель Разлома"
+      "m": "Гора Трупов, Обитатель Разлома, Хранители Подземелий"
     },
     {
       "n": "Роковая Пика",
