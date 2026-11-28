@@ -23,5 +23,15 @@
       "data": "data/traders/esfir-prytkie-palchiki.json"
     }
   ],
-  "items": []
+  "items": [
+    {
+      "n": "Лук Морского Народа",
+      "name": "Лук Морского Народа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Bow_Sea_Human.png",
+      "locs": [],
+      "m": "Джекер Ворюга (Карагвур Пост)"
+    }
+  ]
 }

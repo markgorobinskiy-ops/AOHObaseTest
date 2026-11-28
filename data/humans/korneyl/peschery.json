@@ -23,7 +23,7 @@
       "locs": [
         "humans/korneyl/peschery"
       ],
-      "m": "Толпа Зомби"
+      "m": "Толпа Зомби, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Эльфийский Лук",
@@ -55,9 +55,10 @@
       "img": "Perst_Glubinnogo_Ujasa.jpg",
       "locs": [
         "dwarves/sangard_post/peschery-pod-sangardom",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Банда Скелетов, Разбойники, Друиды"
+      "m": "Банда Скелетов, Разбойники, Друиды, Эсфирь Прыткие Пальчики"
     },
     {
       "n": "Перчатки Легендарного Рыцаря",
@@ -68,7 +69,7 @@
       "locs": [
         "humans/korneyl/peschery"
       ],
-      "m": "Толпа Скелетов, Толпы Скелетов"
+      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Орочий Охотничий Лук",
@@ -90,9 +91,10 @@
       "img": "Ring_of_Sun.jpg",
       "locs": [
         "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Толпа Скелетов, Эстер (Колдовской Остров)"
+      "m": "Толпа Скелетов, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
     },
     {
       "n": "Шляпа Мастера",
@@ -290,7 +292,7 @@
       "locs": [
         "humans/korneyl/peschery"
       ],
-      "m": "Толпа Скелетов"
+      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Перстень Святоши",
@@ -437,9 +439,10 @@
       "img": "Bones_Proricatel.jpg",
       "locs": [
         "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Толпы Скелетов, Эстер (Колдовской Остров)"
+      "m": "Толпы Скелетов, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
     },
     {
       "n": "Клановый Молот",

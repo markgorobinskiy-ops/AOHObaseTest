@@ -35,7 +35,7 @@
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
         "humans/reyden"
       ],
-      "m": "Толпа Скелетов, Дикие Пегасы, Мёртвый Орк, Страж Души, Мёртвый Рудокоп"
+      "m": "Толпа Скелетов, Дикие Пегасы, Мёртвый Орк, Страж Души, Мёртвый Рудокоп, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Ритуальный Клинок",
@@ -120,9 +120,10 @@
       "img": "Shljapa_Chernoknijnika.jpg",
       "locs": [
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
-        "humans/reyden"
+        "humans/reyden",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Толпы Скелетов, Страж Души"
+      "m": "Толпы Скелетов, Страж Души, Эсфирь Прыткие Пальчики"
     },
     {
       "n": "Секира Ярости",

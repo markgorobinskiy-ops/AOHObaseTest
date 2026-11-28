@@ -41,9 +41,10 @@
       "img": "Perst_Glubinnogo_Ujasa.jpg",
       "locs": [
         "dwarves/sangard_post/peschery-pod-sangardom",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Банда Скелетов, Разбойники, Друиды"
+      "m": "Банда Скелетов, Разбойники, Друиды, Эсфирь Прыткие Пальчики"
     }
   ]
 }

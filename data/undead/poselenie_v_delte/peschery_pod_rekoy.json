@@ -29,9 +29,10 @@
       "rarity": "Особый",
       "img": "Wings_Kopje.jpg",
       "locs": [
+        "traders/ester-koldovskoy-ostrov",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Изгнанники"
+      "m": "Изгнанники, Эстер (Колдовской Остров)"
     },
     {
       "n": "Каменный Топор",

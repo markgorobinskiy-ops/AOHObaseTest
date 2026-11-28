@@ -31,7 +31,7 @@
         "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Амулет Ослепляющей Скорости",
@@ -115,6 +115,71 @@
         "traders/esfir-prytkie-palchiki"
       ],
       "m": "Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Перстень Глубинного Ужаса",
+      "name": "Перстень Глубинного Ужаса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perst_Glubinnogo_Ujasa.jpg",
+      "locs": [
+        "dwarves/sangard_post/peschery-pod-sangardom",
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Банда Скелетов, Разбойники, Друиды, Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Кольцо Солнца",
+      "name": "Кольцо Солнца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ring_of_Sun.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Толпа Скелетов, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Шляпа Чернокнижника",
+      "name": "Шляпа Чернокнижника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shljapa_Chernoknijnika.jpg",
+      "locs": [
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "humans/reyden",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Толпы Скелетов, Страж Души, Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Амулет Боевого Мага",
+      "name": "Амулет Боевого Мага",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Amulet_Boevogo_Maga.jpg",
+      "locs": [
+        "humans/sredinnoe-poberezhe",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Снеговик, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
+    },
+    {
+      "n": "Кость Прорицателя",
+      "name": "Кость Прорицателя",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Bones_Proricatel.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Толпы Скелетов, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
     }
   ]
 }
