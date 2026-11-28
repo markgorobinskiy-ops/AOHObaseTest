@@ -1,0 +1,155 @@
+{
+  "id": "traders/dzheker-voryuga-karagvur-post",
+  "name": "Джекер Ворюга (Карагвур Пост)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Капюшон Алой Стрелы",
+      "name": "Капюшон Алой Стрелы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kap_Aloi_Streli.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Толпа Зомби, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Тисовый Колчан",
+      "name": "Тисовый Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tis_Kolchan.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/montsilvar",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Колчан Тьмы",
+      "name": "Колчан Тьмы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kolchan_TbmbI.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/nael_tae",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "humans/reyden",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Толпа Скелетов, Дикие Пегасы, Мёртвый Орк, Страж Души, Мёртвый Рудокоп, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Перчатки Легендарного Рыцаря",
+      "name": "Перчатки Легендарного Рыцаря",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Leg_Knight.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Матросский Колчан",
+      "name": "Матросский Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Matros_Kolchan.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/podzemele-marinii",
+        "dwarves/bolshoy-razlom",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/montsilvar",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Гоблинский Колчан",
+      "name": "Гоблинский Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Goblin_Kolchan.jpg",
+      "locs": [
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/esfir-prytkie-palchiki",
+        "undead/topi"
+      ],
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Лунный Серп",
+      "name": "Лунный Серп",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Luna_Serp.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Теневой Капюшон",
+      "name": "Теневой Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tenevoi_Cap.jpg",
+      "locs": [
+        "humans/korneyl",
+        "humans/korneyl/peschery-vargov",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Каменный Нож",
+      "name": "Каменный Нож",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamen_Noj.jpg",
+      "locs": [
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/reniol",
+        "humans/sredinnoe-poberezhe",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Тень, Страж, Привратник, Снеговик, Безумные Грифоны, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Лук Морского Народа",
+      "name": "Лук Морского Народа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Bow_Sea_Human.png",
+      "locs": [
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Джекер Ворюга (Карагвур Пост)"
+    }
+  ]
+}
