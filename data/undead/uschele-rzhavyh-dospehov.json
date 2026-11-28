@@ -13,6 +13,17 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Павший Воин"
+    },
+    {
+      "n": "Серебряный Лабрис",
+      "name": "Серебряный Лабрис",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Labris.jpg",
+      "locs": [
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Павший Войн"
     }
   ]
 }
