@@ -209,9 +209,10 @@
       "rarity": "Особый",
       "img": "Dobrodetel_Face.jpg",
       "locs": [
-        "humans/lok-tarian/podzemele-lok-tarian"
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/rodnik-siverhell-portalnaya-zona"
       ],
-      "m": "Гора Трупов"
+      "m": "Гора Трупов, Охрана Родника"
     }
   ]
 }

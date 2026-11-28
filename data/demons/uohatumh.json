@@ -51,6 +51,7 @@
       "locs": [
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/ubezhische-zortana",
         "elves/montsilvar",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
@@ -58,7 +59,7 @@
         "traders/dzheker-voryuga-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост)"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана"
     },
     {
       "n": "Короткий Лук Всадника",
@@ -153,13 +154,14 @@
       "locs": [
         "demons/thahashsh",
         "demons/uohatumh",
+        "elves/montsilvar",
         "humans/amissvud",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
         "humans/kromelvud",
         "orcs/stoybische_gryzuschih_kosti"
       ],
-      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан"
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт"
     },
     {
       "n": "Перчатки Везунчика",
@@ -399,9 +401,10 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/uohatumh",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бес, Каратели, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Бес, Каратели, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     }
   ]
 }

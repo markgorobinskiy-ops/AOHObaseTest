@@ -154,9 +154,10 @@
       "img": "Orocja_Steganka.jpg",
       "locs": [
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Красный Кафтан",
@@ -201,9 +202,11 @@
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/reyden",
         "humans/tannervill",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду"
+      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду, Варг, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Щит Семи Громов",
@@ -283,9 +286,10 @@
       "locs": [
         "demons/unkhu",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     }
   ]
 }

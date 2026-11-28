@@ -118,9 +118,10 @@
       "locs": [
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
+        "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров)"
+      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан"
     },
     {
       "n": "Кровавые Перчатки",
@@ -619,9 +620,10 @@
       "rarity": "Особый",
       "img": "Luk_Mertveca.png",
       "locs": [
+        "elves/reniol/aurenfey",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), Рейнджеры Изгои"
     },
     {
       "n": "Перчатки с Топазами",
@@ -804,6 +806,59 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Орочья Стёганка",
+      "name": "Орочья Стёганка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orocja_Steganka.jpg",
+      "locs": [
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Гоблинский Лук",
+      "name": "Гоблинский Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Goblin_Luk.png",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Бес, Каратели, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Гномья Кожанка",
+      "name": "Гномья Кожанка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomja_Kojanka.png",
+      "locs": [
+        "demons/unkhu",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Пылающая Куртка",
+      "name": "Пылающая Куртка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pilajucsja_Kurtka.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     }
   ]
 }

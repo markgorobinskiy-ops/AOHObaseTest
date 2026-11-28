@@ -310,9 +310,10 @@
       "img": "Orocja_Steganka.jpg",
       "locs": [
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Гоблинский Лук",
@@ -323,9 +324,10 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/uohatumh",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бес, Каратели, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Бес, Каратели, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Жезл Утренней",
@@ -380,9 +382,10 @@
       "rarity": "Особый",
       "img": "Plasch_iz_Koji_Kelpi.png",
       "locs": [
+        "demons/unkhu",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Рейдер"
     },
     {
       "n": "Лук-Призрак",
@@ -700,9 +703,10 @@
       "locs": [
         "demons/unkhu",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Султаримский Лук",
@@ -759,9 +763,10 @@
       "rarity": "Особый",
       "img": "Pilajucsja_Kurtka.png",
       "locs": [
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Чёрный Кожаный Доспех",

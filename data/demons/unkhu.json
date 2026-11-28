@@ -140,9 +140,10 @@
       "locs": [
         "demons/unkhu",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Глядящий в Воду, Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Меховой Плащ",
@@ -167,6 +168,18 @@
         "humans/sredinnoe-poberezhe"
       ],
       "m": "Снеговик, Рейдер"
+    },
+    {
+      "n": "Плащ из Кожи Келпи",
+      "name": "Плащ из Кожи Келпи",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Plasch_iz_Koji_Kelpi.png",
+      "locs": [
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Рейдер"
     }
   ]
 }

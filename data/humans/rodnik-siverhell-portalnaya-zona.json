@@ -1,0 +1,19 @@
+{
+  "id": "humans/rodnik-siverhell-portalnaya-zona",
+  "name": "Родник Сиверхэлл (Портальная Зона)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Лицо Добродетели",
+      "name": "Лицо Добродетели",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dobrodetel_Face.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/rodnik-siverhell-portalnaya-zona"
+      ],
+      "m": "Гора Трупов, Охрана Родника"
+    }
+  ]
+}

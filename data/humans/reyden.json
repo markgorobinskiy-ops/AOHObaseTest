@@ -185,9 +185,11 @@
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/reyden",
         "humans/tannervill",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду"
+      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду, Варг, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Вулканический Молот",

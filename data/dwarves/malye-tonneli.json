@@ -58,9 +58,10 @@
       "img": "Metatelniy_Toporik.jpg",
       "locs": [
         "dwarves/malye-tonneli",
-        "orcs/zabroshennaya-stoyanka-orkov"
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/prud-utoplennikov"
       ],
-      "m": "Проклятые Големы, Труп"
+      "m": "Проклятые Големы, Труп, Утопленник"
     },
     {
       "n": "Плачущий Посох",

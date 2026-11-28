@@ -25,6 +25,7 @@
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/montsilvar",
+        "elves/reniol/aurenfey",
         "humans/amissvud",
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
@@ -32,7 +33,7 @@
         "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост)"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои"
     },
     {
       "n": "Амулет Ослепляющей Скорости",
@@ -181,6 +182,52 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Толпы Скелетов, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Кровавая Туника",
+      "name": "Кровавая Туника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Krovavaja_Tunika.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/reyden",
+        "humans/tannervill",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду, Варг, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Лазурная Шляпа",
+      "name": "Лазурная Шляпа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Lazur_Shljapa.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Соколиный Капюшон",
+      "name": "Соколиный Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sokol_Kap.png",
+      "locs": [
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост)"
     }
   ]
 }

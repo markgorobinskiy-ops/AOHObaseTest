@@ -84,6 +84,11 @@
       "name": "Микрорайон (Портальная локация)",
       "id": "humans/mikrorayon-portalnaya-lokaciya",
       "data": "data/humans/mikrorayon-portalnaya-lokaciya.json"
+    },
+    {
+      "name": "Родник Сиверхэлл (Портальная Зона)",
+      "id": "humans/rodnik-siverhell-portalnaya-zona",
+      "data": "data/humans/rodnik-siverhell-portalnaya-zona.json"
     }
   ],
   "items": []

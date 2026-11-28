@@ -25,9 +25,10 @@
       "img": "Fish_Glowes.jpg",
       "locs": [
         "dwarves/dvarfhill_post",
+        "elves/reniol/aurenfey",
         "humans/korneyl/peschery-vargov"
       ],
-      "m": "Королевская Свора, Лесной Волк"
+      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои"
     }
   ]
 }

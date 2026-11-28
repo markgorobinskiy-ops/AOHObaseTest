@@ -53,6 +53,7 @@
       "locs": [
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/ubezhische-zortana",
         "elves/montsilvar",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
@@ -60,7 +61,7 @@
         "traders/dzheker-voryuga-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост)"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана"
     },
     {
       "n": "Доспех Полководца",
@@ -139,6 +140,19 @@
         "undead/prud-utoplennikov"
       ],
       "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера"
+    },
+    {
+      "n": "Метательный Топорик",
+      "name": "Метательный Топорик",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Metatelniy_Toporik.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Проклятые Големы, Труп, Утопленник"
     }
   ]
 }

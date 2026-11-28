@@ -212,9 +212,10 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/uohatumh",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бес, Каратели, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Бес, Каратели, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     }
   ]
 }
