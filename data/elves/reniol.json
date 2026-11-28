@@ -41,9 +41,10 @@
       "locs": [
         "elves/lordeleyn",
         "elves/reniol",
-        "orcs/dolina-volchih-klykov-skrytaya-lokaciya"
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Воевода, Изгнанники, Разбойники"
+      "m": "Воевода, Изгнанники, Разбойники, Эстер (Колдовской Остров)"
     },
     {
       "n": "Гномья Руна",
@@ -60,9 +61,10 @@
         "elves/nael_tae",
         "elves/reniol",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы"
+      "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы, Эстер (Колдовской Остров)"
     },
     {
       "n": "Рунический Меч",

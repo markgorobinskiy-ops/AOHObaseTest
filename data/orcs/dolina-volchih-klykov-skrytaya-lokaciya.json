@@ -40,9 +40,10 @@
       "locs": [
         "elves/lordeleyn",
         "elves/reniol",
-        "orcs/dolina-volchih-klykov-skrytaya-lokaciya"
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Воевода, Изгнанники, Разбойники"
+      "m": "Воевода, Изгнанники, Разбойники, Эстер (Колдовской Остров)"
     }
   ]
 }

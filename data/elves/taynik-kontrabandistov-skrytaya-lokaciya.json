@@ -172,9 +172,10 @@
       "rarity": "Особый",
       "img": "Sapog_Led_Mostov.png",
       "locs": [
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Охрана Торговца"
+      "m": "Охрана Торговца, Эстер (Колдовской Остров)"
     },
     {
       "n": "Кожанка Скаута",

@@ -725,6 +725,85 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Гномья Руна",
+      "name": "Гномья Руна",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomja_Runa.jpg",
+      "locs": [
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/yuzhnyy_pik",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "elves/nael_tae",
+        "elves/reniol",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/topi"
+      ],
+      "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Кавалерийский Меч",
+      "name": "Кавалерийский Меч",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kavaler_Sword.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "elves/reniol",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Воевода, Изгнанники, Разбойники, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Сапоги Ледяных Мостов",
+      "name": "Сапоги Ледяных Мостов",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sapog_Led_Mostov.png",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Охрана Торговца, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Эльфийская Рапира",
+      "name": "Эльфийская Рапира",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Elf_Rapira.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Лук Семи Лун",
+      "name": "Лук Семи Лун",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Luk_Semi_Lun.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Трезубец",
+      "name": "Трезубец",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Trezubec.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
     }
   ]
 }
