@@ -34,9 +34,10 @@
       "img": "Risja_Kojanka.jpg",
       "locs": [
         "demons/unkhu",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Плащ Вечного Бродяги",
@@ -125,9 +126,10 @@
       "img": "Sprinter_Sapogi.jpg",
       "locs": [
         "demons/unkhu",
-        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya"
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Варг Гримгольда, Рейдер"
+      "m": "Варг Гримгольда, Рейдер, Эстер (Колдовской Остров)"
     },
     {
       "n": "Гномья Кожанка",

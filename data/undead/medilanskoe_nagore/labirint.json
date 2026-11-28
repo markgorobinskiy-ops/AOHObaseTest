@@ -97,9 +97,10 @@
       "rarity": "Особый",
       "img": "Gladius.jpg",
       "locs": [
+        "traders/ester-koldovskoy-ostrov",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Ужас Подземелий"
+      "m": "Ужас Подземелий, Эстер (Колдовской Остров)"
     },
     {
       "n": "Волчий Шлем",

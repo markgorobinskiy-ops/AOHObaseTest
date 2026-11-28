@@ -430,6 +430,111 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Атласный Кафтан",
+      "name": "Атласный Кафтан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Atlas_Kaftan.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "dwarves/yuzhnyy_pik",
+        "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "humans/tannervill",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Волк, Вепрь Гримгольда, Вепрь, Дикий Варг, Цербер Тени, Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Спринтерские Сапоги",
+      "name": "Спринтерские Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sprinter_Sapogi.jpg",
+      "locs": [
+        "demons/unkhu",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Варг Гримгольда, Рейдер, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Семизубый Меч",
+      "name": "Семизубый Меч",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Semizybiy_Mech.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Воевода, Гора Трупов, Охрана Торговца, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Кость Прорицателя",
+      "name": "Кость Прорицателя",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Bones_Proricatel.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Толпы Скелетов, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Рысья Кожанка",
+      "name": "Рысья Кожанка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Risja_Kojanka.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Гладиус",
+      "name": "Гладиус",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gladius.jpg",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Ужас Подземелий, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Нагината Летящий Сокол",
+      "name": "Нагината Летящий Сокол",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Naginata_Flying_Sokol.png",
+      "locs": [
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Корабелла",
+      "name": "Корабелла",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Korabella.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров)"
     }
   ]
 }

@@ -436,9 +436,10 @@
       "rarity": "Особый",
       "img": "Bones_Proricatel.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Толпы Скелетов"
+      "m": "Толпы Скелетов, Эстер (Колдовской Остров)"
     },
     {
       "n": "Клановый Молот",

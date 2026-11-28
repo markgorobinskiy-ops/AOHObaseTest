@@ -190,9 +190,10 @@
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/tannervill",
         "orcs/stoybische_gryzuschih_kosti",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь Гримгольда, Вепрь, Дикий Варг, Цербер Тени, Кабан, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Волк, Вепрь Гримгольда, Вепрь, Дикий Варг, Цербер Тени, Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Куртка Ворона",
@@ -355,9 +356,10 @@
       "rarity": "Особый",
       "img": "Naginata_Flying_Sokol.png",
       "locs": [
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Жемчужный Посох",
@@ -683,9 +685,10 @@
       "img": "Risja_Kojanka.jpg",
       "locs": [
         "demons/unkhu",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Гномья Кожанка",

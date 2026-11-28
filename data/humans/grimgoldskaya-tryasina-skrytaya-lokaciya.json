@@ -52,9 +52,10 @@
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/tannervill",
         "orcs/stoybische_gryzuschih_kosti",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь Гримгольда, Вепрь, Дикий Варг, Цербер Тени, Кабан, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Волк, Вепрь Гримгольда, Вепрь, Дикий Варг, Цербер Тени, Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
     },
     {
       "n": "Спринтерские Сапоги",
@@ -64,9 +65,10 @@
       "img": "Sprinter_Sapogi.jpg",
       "locs": [
         "demons/unkhu",
-        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya"
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Варг Гримгольда, Рейдер"
+      "m": "Варг Гримгольда, Рейдер, Эстер (Колдовской Остров)"
     },
     {
       "n": "Перчатки с Серебряными Шипами",

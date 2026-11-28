@@ -12,9 +12,10 @@
       "locs": [
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "orcs/dolina-volchih-klykov-skrytaya-lokaciya"
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Воевода, Гора Трупов, Охрана Торговца"
+      "m": "Воевода, Гора Трупов, Охрана Торговца, Эстер (Колдовской Остров)"
     },
     {
       "n": "Драконий Доспех",
