@@ -86,9 +86,10 @@
       "img": "KNM.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
-        "elves/hizhina-otshelnika-portalnaya-lokaciya"
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Мёртвый Рудокоп, Страж Души"
+      "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров)"
     },
     {
       "n": "Каменный Топор",
@@ -276,7 +277,7 @@
         "traders/esfir-prytkie-palchiki",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Мёртвый Рудокоп, Питомец Эстера, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики"
+      "m": "Волк, Мёртвый Рудокоп, Питомец Эстера, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост)"
     }
   ]
 }

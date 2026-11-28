@@ -27,9 +27,10 @@
       "img": "KNM.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
-        "elves/hizhina-otshelnika-portalnaya-lokaciya"
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Мёртвый Рудокоп, Страж Души"
+      "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров)"
     },
     {
       "n": "Сфера Небесного Пламени",
@@ -68,7 +69,7 @@
         "humans/reyden",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Толпы Скелетов, Страж Души, Эсфирь Прыткие Пальчики"
+      "m": "Толпы Скелетов, Страж Души, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Глаз Мантикоры",

@@ -27,9 +27,10 @@
       "rarity": "Особый",
       "img": "Green_Cap.jpg",
       "locs": [
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda"
       ],
-      "m": "Дикий Цербер, Минотавр"
+      "m": "Дикий Цербер, Минотавр, Питомец Эстера"
     },
     {
       "n": "Глаз Мантикоры",
