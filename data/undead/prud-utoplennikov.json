@@ -11,10 +11,11 @@
       "img": "Terrakot_Lati.jpg",
       "locs": [
         "dwarves/malye-tonneli",
+        "elves/lordeleyn",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Проклятые Големы, Стражи Подземелий"
+      "m": "Утопленник, Проклятые Големы, Стражи Подземелий, Изгнанники"
     },
     {
       "n": "Грозовой Панцирь",
@@ -107,6 +108,7 @@
         "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
@@ -116,7 +118,7 @@
         "undead/topi",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня, Мёртвый Рудокоп"
     },
     {
       "n": "Колчан Скорости",
@@ -167,9 +169,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/pograniche-yug",
         "undead/prud-utoplennikov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник"
     }
   ]
 }

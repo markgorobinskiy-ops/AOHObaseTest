@@ -35,7 +35,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
+      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк, Медведь"
     },
     {
       "n": "Красный Кафтан",
@@ -196,13 +196,14 @@
       "rarity": "Особый",
       "img": "Opalennaja_Tunika.jpg",
       "locs": [
+        "dwarves/yuzhnyy_pik",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Горный Кабан"
     },
     {
       "n": "Камзол с Кружевами",
@@ -211,6 +212,7 @@
       "rarity": "Особый",
       "img": "Kamzol_s_Kruhevami.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/thahashsh",
         "dwarves/koldstoun-post",
         "elves/montsilvar",
@@ -219,7 +221,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Варг"
+      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Варг, Единорог, Грифон"
     },
     {
       "n": "Лиственная Туника",
@@ -228,6 +230,7 @@
       "rarity": "Особый",
       "img": "Listvennaja_Tunika.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/thahashsh",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -238,7 +241,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог"
     }
   ]
 }

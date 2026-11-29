@@ -35,7 +35,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Медведь, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Шляпа Первого Ордена",
@@ -211,9 +211,10 @@
         "demons/uohatumh",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/chascha-duhov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Бандит, Дух, Дух Источника, Каратели"
+      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий"
     },
     {
       "n": "Гоблинский Лук",
@@ -273,7 +274,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
+      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк, Медведь"
     },
     {
       "n": "Красный Кафтан",
@@ -360,6 +361,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "dwarves/yuzhnyy_pik",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -372,7 +374,127 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Волк, Кабан, Бандит, Цербер Тени"
+    },
+    {
+      "n": "Перчатки с Серебряными Шипами",
+      "name": "Перчатки с Серебряными Шипами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_s_Serebryannimi_Shipami.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "dwarves/sangard_post/peschery-pod-sangardom",
+        "elves/montsilvar",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "humans/hizhina-lesnika",
+        "humans/reyden",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "undead/nizhnee-boloto-skrytaya-lokaciya"
+      ],
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны"
+    },
+    {
+      "n": "Лиственная Туника",
+      "name": "Лиственная Туника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Listvennaja_Tunika.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/amissvud",
+        "humans/hizhina-lesnika",
+        "humans/sredinnoe-poberezhe",
+        "humans/tannervill",
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог"
+    },
+    {
+      "n": "Камзол Придворного",
+      "name": "Камзол Придворного",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamzol_Pridvornogo.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/koldstoun-post",
+        "dwarves/yuzhnyy_pik",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "humans/tannervill",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь"
+    },
+    {
+      "n": "Камзол с Кружевами",
+      "name": "Камзол с Кружевами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamzol_s_Kruhevami.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "dwarves/koldstoun-post",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Варг, Единорог, Грифон"
+    },
+    {
+      "n": "Туника Духа Грозы",
+      "name": "Туника Духа Грозы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tunika_Duha_Grozi.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "elves/lordeleyn",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог, Единорог"
+    },
+    {
+      "n": "Янтарный Кинжал",
+      "name": "Янтарный Кинжал",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jantarniy_Kinjal.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Тень, Страж, Привратник, Стражи Подземелий, Дух Источника"
+    },
+    {
+      "n": "Костяной Нож",
+      "name": "Костяной Нож",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Bone_Knife.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+      ],
+      "m": "Тень, Страж, Привратник, Стражи Подземелий, Огни Реки"
     }
   ]
 }

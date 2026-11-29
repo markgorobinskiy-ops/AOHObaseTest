@@ -53,10 +53,11 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
     },
     {
       "n": "Колчан Аристократа",
@@ -229,11 +230,12 @@
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/derevnya-umalishennyh",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий"
     },
     {
       "n": "Лазурная Шляпа",
@@ -300,6 +302,7 @@
         "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
@@ -309,7 +312,7 @@
         "undead/topi",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня, Мёртвый Рудокоп"
     },
     {
       "n": "Сфера Шепотов",
@@ -329,7 +332,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени, Минотавр"
     },
     {
       "n": "Жезл Утренней Звезды",
@@ -344,6 +347,18 @@
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
       "m": "Снеговик, Миссионеры, Дух Огня, Труп"
+    },
+    {
+      "n": "Жемчужный Посох",
+      "name": "Жемчужный Посох",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jem_Posoh.png",
+      "locs": [
+        "demons/ashtumh",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Дух Огня"
     }
   ]
 }

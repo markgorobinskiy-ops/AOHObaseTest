@@ -35,6 +35,7 @@
         "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
@@ -44,7 +45,7 @@
         "undead/topi",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня, Мёртвый Рудокоп"
     },
     {
       "n": "Саван Мертвеца",
@@ -117,13 +118,14 @@
       "rarity": "Особый",
       "img": "Tunika_Duha_Grozi.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог"
+      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог, Единорог"
     },
     {
       "n": "Поцелуй Медузы",
@@ -277,11 +279,13 @@
       "rarity": "Особый",
       "img": "Shield_7_Gromov.jpg",
       "locs": [
+        "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "elves/yordenskie-polya",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Сын Йорндерна, Глядящий в Воду, Охрана Торговца"
+      "m": "Сын Йорндерна, Глядящий в Воду, Охрана Торговца, Страж Подземелий, Изгнанники"
     },
     {
       "n": "Паучий Плащ",
@@ -328,6 +332,8 @@
       "rarity": "Особый",
       "img": "Kamzol_Pridvornogo.jpg",
       "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/koldstoun-post",
         "dwarves/yuzhnyy_pik",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
@@ -336,7 +342,29 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь"
+    },
+    {
+      "n": "Малахитовая Сфера",
+      "name": "Малахитовая Сфера",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Malahit_Sphere.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/khoraat",
+        "demons/uohatumh",
+        "demons/utahatt",
+        "dwarves/hvoynik-rognevalda-skrytaya-lokaciya",
+        "dwarves/malye-tonneli",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/yuzhnyy_pik",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
     }
   ]
 }

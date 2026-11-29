@@ -13,9 +13,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/lordeleyn",
-        "elves/montsilvar"
+        "elves/montsilvar",
+        "orcs/taynaya-laboratoriya-demonidov-portalnaya-lokaciya"
       ],
-      "m": "Мёртвый Рудокоп, Зверь, Тень, Страж, Привратник, Изгнанники"
+      "m": "Мёртвый Рудокоп, Зверь, Тень, Страж, Привратник, Изгнанники, Культист"
     },
     {
       "n": "Белый Шар",
@@ -80,9 +81,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "elves/lordeleyn",
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/zabroshennaya-stoyanka-orkov",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта"
+      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта, Труп"
     },
     {
       "n": "Кольцо Небесной Мудрости",
@@ -249,9 +251,10 @@
         "elves/nael_tae",
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
         "humans/reyden",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Толпа Скелетов, Дикие Пегасы, Мёртвый Орк, Страж Души, Мёртвый Рудокоп, Джекер Ворюга (Карагвур Пост)"
+      "m": "Толпа Скелетов, Дикие Пегасы, Мёртвый Орк, Страж Души, Мёртвый Рудокоп, Джекер Ворюга (Карагвур Пост), Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Око Грозы",
@@ -305,9 +308,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/pograniche-yug",
         "undead/prud-utoplennikov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник"
     },
     {
       "n": "Обсидиановая Сфера",
@@ -352,6 +356,52 @@
         "undead/topi"
       ],
       "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп, Дух"
+    },
+    {
+      "n": "Искрящийся Орб",
+      "name": "Искрящийся Орб",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Iskr_Orb.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/uohatumh",
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "undead/prud-utoplennikov",
+        "undead/topi",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня, Мёртвый Рудокоп"
+    },
+    {
+      "n": "Крикет",
+      "name": "Крикет",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kriket.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik"
+      ],
+      "m": "Обитатель Разлома, Мёртвый Рудокоп"
+    },
+    {
+      "n": "Гномий Парадный Молот",
+      "name": "Гномий Парадный Молот",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Paradniy_Molot.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Стражи Подземелий, Мёртвый Рудокоп"
     }
   ]
 }

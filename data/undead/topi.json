@@ -47,10 +47,11 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
     },
     {
       "n": "Обсидиановая Сфера",
@@ -113,6 +114,7 @@
         "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
@@ -122,7 +124,7 @@
         "undead/topi",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня, Мёртвый Рудокоп"
     },
     {
       "n": "Сфера Шепотов",
@@ -142,7 +144,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени, Минотавр"
     },
     {
       "n": "Жезл Призыва",
@@ -186,11 +188,13 @@
         "demons/utahatt",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Тень, Страж, Привратник, Болотные Шаманы, Минотавр, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Тень, Страж, Привратник, Болотные Шаманы, Минотавр, Викарии, Эль Контрабандист (Тайник Контрабандистов), Разбойники, Стражи Подземелий"
     },
     {
       "n": "Гномья Руна",
@@ -259,6 +263,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "dwarves/yuzhnyy_pik",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -271,7 +276,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Волк, Кабан, Бандит, Цербер Тени"
     },
     {
       "n": "Топор Глубинного Холода",
@@ -341,10 +346,11 @@
       "img": "Jezl_Istini.jpg",
       "locs": [
         "demons/utahatt",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint/logovo-minotavra",
         "undead/topi"
       ],
-      "m": "Охрана Минотавра, Викарии, Болотные Шаманы"
+      "m": "Охрана Минотавра, Викарии, Болотные Шаманы, Хранители Подземелий"
     },
     {
       "n": "Гизарма Ужаса",

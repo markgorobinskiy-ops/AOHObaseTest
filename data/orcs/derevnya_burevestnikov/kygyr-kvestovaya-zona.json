@@ -30,6 +30,7 @@
       "img": "Led_Kap.jpg",
       "locs": [
         "demons/thahashsh",
+        "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/lordeleyn",
@@ -37,9 +38,10 @@
         "humans/kromelvud",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "orcs/solonchaki",
-        "orcs/stoybische_hodyaschih_po_ognyu"
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан"
+      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан, Обитатель Глубин, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Отравленная Туника",
@@ -84,6 +86,7 @@
       "rarity": "Особый",
       "img": "Listvennaja_Tunika.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/thahashsh",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -94,7 +97,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог"
     },
     {
       "n": "Кровавые Перчатки",
@@ -105,6 +108,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "dwarves/yuzhnyy_pik",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -117,7 +121,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Волк, Кабан, Бандит, Цербер Тени"
     }
   ]
 }

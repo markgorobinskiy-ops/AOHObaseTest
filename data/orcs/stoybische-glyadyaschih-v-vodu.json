@@ -208,6 +208,7 @@
       "rarity": "Особый",
       "img": "Krovavaja_Tunika.jpg",
       "locs": [
+        "dwarves/yuzhnyy_pik",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/reyden",
@@ -216,7 +217,7 @@
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду, Варг, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду, Варг, Эсфирь Прыткие Пальчики (Карагвур Пост), Горный Кабан"
     },
     {
       "n": "Щит Семи Громов",
@@ -225,11 +226,13 @@
       "rarity": "Особый",
       "img": "Shield_7_Gromov.jpg",
       "locs": [
+        "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "elves/yordenskie-polya",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Сын Йорндерна, Глядящий в Воду, Охрана Торговца"
+      "m": "Сын Йорндерна, Глядящий в Воду, Охрана Торговца, Страж Подземелий, Изгнанники"
     },
     {
       "n": "Капюшон Подлеца",
@@ -252,7 +255,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
+      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк, Медведь"
     },
     {
       "n": "Клеймор",

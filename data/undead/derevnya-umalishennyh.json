@@ -44,9 +44,10 @@
         "demons/uohatumh",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/chascha-duhov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Бандит, Дух, Дух Источника, Каратели"
+      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий"
     },
     {
       "n": "Лунный Орб",
@@ -60,11 +61,12 @@
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/derevnya-umalishennyh",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий"
     },
     {
       "n": "Пернатые Перчатки",
@@ -76,6 +78,7 @@
         "demons/thahashsh",
         "demons/uohatumh",
         "dwarves/medvezhiy-les",
+        "dwarves/yuzhnyy_pik",
         "elves/montsilvar",
         "humans/amissvud",
         "humans/hizhina-lesnika",
@@ -85,7 +88,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник, Горный Кабан"
     },
     {
       "n": "Тисовый Колчан",

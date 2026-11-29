@@ -33,7 +33,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Медведь, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
     },
     {
       "n": "Ритуальный Клинок",
@@ -59,6 +59,7 @@
         "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
@@ -68,7 +69,21 @@
         "undead/topi",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня, Мёртвый Рудокоп"
+    },
+    {
+      "n": "Султаримский Лук",
+      "name": "Султаримский Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sultarim_Bow.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "humans/kromelvud",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Изгнанники, Аскер"
     }
   ]
 }

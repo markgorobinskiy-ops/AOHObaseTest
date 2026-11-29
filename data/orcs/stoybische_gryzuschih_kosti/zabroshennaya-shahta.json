@@ -140,6 +140,7 @@
         "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
@@ -149,7 +150,7 @@
         "undead/topi",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня, Мёртвый Рудокоп"
     },
     {
       "n": "Колчан из Рога",
@@ -181,10 +182,11 @@
       "img": "Terrakot_Lati.jpg",
       "locs": [
         "dwarves/malye-tonneli",
+        "elves/lordeleyn",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Проклятые Големы, Стражи Подземелий"
+      "m": "Утопленник, Проклятые Големы, Стражи Подземелий, Изгнанники"
     },
     {
       "n": "Матросский Колчан",
@@ -239,10 +241,11 @@
       "rarity": "Особый",
       "img": "Bone_Knife.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Тень, Страж, Привратник, Стражи Подземелий"
+      "m": "Тень, Страж, Привратник, Стражи Подземелий, Огни Реки"
     },
     {
       "n": "Малая Боевая Коса",
@@ -368,6 +371,21 @@
         "traders/dzheker-voryuga-karagvur-post"
       ],
       "m": "Джекер Ворюга (Карагвур Пост), Страж Подземелий"
+    },
+    {
+      "n": "Щит Семи Громов",
+      "name": "Щит Семи Громов",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_7_Gromov.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "elves/yordenskie-polya",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+      ],
+      "m": "Сын Йорндерна, Глядящий в Воду, Охрана Торговца, Страж Подземелий, Изгнанники"
     }
   ]
 }

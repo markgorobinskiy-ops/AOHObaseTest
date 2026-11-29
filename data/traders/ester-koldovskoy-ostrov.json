@@ -104,6 +104,7 @@
       "rarity": "Особый",
       "img": "Kamzol_s_Kruhevami.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/thahashsh",
         "dwarves/koldstoun-post",
         "elves/montsilvar",
@@ -112,7 +113,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Варг"
+      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Варг, Единорог, Грифон"
     },
     {
       "n": "Туника Духа Грозы",
@@ -121,13 +122,14 @@
       "rarity": "Особый",
       "img": "Tunika_Duha_Grozi.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог"
+      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог, Единорог"
     },
     {
       "n": "Кровавые Перчатки",
@@ -138,6 +140,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "dwarves/yuzhnyy_pik",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -150,7 +153,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Волк, Кабан, Бандит, Цербер Тени"
     },
     {
       "n": "Опалённая Туника",
@@ -159,13 +162,14 @@
       "rarity": "Особый",
       "img": "Opalennaja_Tunika.jpg",
       "locs": [
+        "dwarves/yuzhnyy_pik",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Горный Кабан"
     },
     {
       "n": "Резной Лук",
@@ -369,6 +373,8 @@
       "rarity": "Особый",
       "img": "Kamzol_Pridvornogo.jpg",
       "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/koldstoun-post",
         "dwarves/yuzhnyy_pik",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
@@ -377,7 +383,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь"
     },
     {
       "n": "Амулет Боевого Мага",

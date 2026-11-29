@@ -62,9 +62,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/pograniche-yug",
         "undead/prud-utoplennikov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник"
     },
     {
       "n": "Плачущий Посох",
@@ -95,10 +96,11 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
     },
     {
       "n": "Колчан из Рога",
@@ -176,10 +178,11 @@
       "img": "Terrakot_Lati.jpg",
       "locs": [
         "dwarves/malye-tonneli",
+        "elves/lordeleyn",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Проклятые Големы, Стражи Подземелий"
+      "m": "Утопленник, Проклятые Големы, Стражи Подземелий, Изгнанники"
     },
     {
       "n": "Топор Ревенанта",

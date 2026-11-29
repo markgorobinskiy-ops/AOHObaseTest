@@ -135,7 +135,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени, Минотавр"
     },
     {
       "n": "Молот Бедствий",
@@ -240,6 +240,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "dwarves/yuzhnyy_pik",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -252,7 +253,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Волк, Кабан, Бандит, Цербер Тени"
     },
     {
       "n": "Янтарный Кинжал",
@@ -261,10 +262,11 @@
       "rarity": "Особый",
       "img": "Jantarniy_Kinjal.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Тень, Страж, Привратник, Стражи Подземелий"
+      "m": "Тень, Страж, Привратник, Стражи Подземелий, Дух Источника"
     },
     {
       "n": "Пернатые Перчатки",
@@ -276,6 +278,7 @@
         "demons/thahashsh",
         "demons/uohatumh",
         "dwarves/medvezhiy-les",
+        "dwarves/yuzhnyy_pik",
         "elves/montsilvar",
         "humans/amissvud",
         "humans/hizhina-lesnika",
@@ -285,7 +288,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник, Горный Кабан"
     },
     {
       "n": "Тисовый Колчан",
@@ -406,9 +409,10 @@
       "rarity": "Особый",
       "img": "Gnomiy_Paradniy_Molot.jpg",
       "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Стражи Подземелий"
+      "m": "Стражи Подземелий, Мёртвый Рудокоп"
     },
     {
       "n": "Изумрудные Латы",
@@ -491,6 +495,84 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Павший Воин, Мёртвый Орк, Стражи Подземелий"
+    },
+    {
+      "n": "Лунный Орб",
+      "name": "Лунный Орб",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Lunniy_Orb.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/khoraat",
+        "demons/uohatumh",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/derevnya-umalishennyh",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Исчадие Ада, Миссионеры, Потерянная Душа, Тень, Страж, Привратник, Минотавры, Дух Огня, Паломник, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий"
+    },
+    {
+      "n": "Цветочный Орб",
+      "name": "Цветочный Орб",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Flower_Orb.jpg",
+      "locs": [
+        "demons/utahatt",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Энт, Тень, Страж, Привратник, Болотные Шаманы, Минотавр, Викарии, Эль Контрабандист (Тайник Контрабандистов), Разбойники, Стражи Подземелий"
+    },
+    {
+      "n": "Драконий Хвост",
+      "name": "Драконий Хвост",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dragon_Hvost.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/derevnya-umalishennyh"
+      ],
+      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий"
+    },
+    {
+      "n": "Жезл Истины",
+      "name": "Жезл Истины",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Istini.jpg",
+      "locs": [
+        "demons/utahatt",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/medilanskoe_nagore/labirint/logovo-minotavra",
+        "undead/topi"
+      ],
+      "m": "Охрана Минотавра, Викарии, Болотные Шаманы, Хранители Подземелий"
+    },
+    {
+      "n": "Молот Жреца",
+      "name": "Молот Жреца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Jreca.jpg",
+      "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Стражи Подземелий"
     }
   ]
 }

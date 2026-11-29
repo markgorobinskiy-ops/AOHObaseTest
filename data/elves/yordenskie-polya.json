@@ -24,11 +24,13 @@
       "rarity": "Особый",
       "img": "Shield_7_Gromov.jpg",
       "locs": [
+        "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "elves/yordenskie-polya",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Сын Йорндерна, Глядящий в Воду, Охрана Торговца"
+      "m": "Сын Йорндерна, Глядящий в Воду, Охрана Торговца, Страж Подземелий, Изгнанники"
     }
   ]
 }

@@ -142,9 +142,10 @@
       "img": "Green_Cap.jpg",
       "locs": [
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
-        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda"
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Дикий Цербер, Минотавр, Питомец Эстера"
+      "m": "Дикий Цербер, Минотавр, Питомец Эстера, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     }
   ]
 }

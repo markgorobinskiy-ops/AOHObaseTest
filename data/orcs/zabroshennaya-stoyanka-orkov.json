@@ -65,9 +65,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/pograniche-yug",
         "undead/prud-utoplennikov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник"
     },
     {
       "n": "Доспех Полководца",
@@ -132,7 +133,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени, Минотавр"
     },
     {
       "n": "Рунный Молот",
@@ -175,6 +176,21 @@
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
       "m": "Снеговик, Миссионеры, Дух Огня, Труп"
+    },
+    {
+      "n": "Каменный Панцирь",
+      "name": "Каменный Панцирь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamenniy_Pancir.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/lordeleyn",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта, Труп"
     }
   ]
 }

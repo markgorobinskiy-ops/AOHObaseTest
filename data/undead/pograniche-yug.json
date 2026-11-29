@@ -66,6 +66,46 @@
         "undead/pograniche-yug"
       ],
       "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники"
+    },
+    {
+      "n": "Метательный Топорик",
+      "name": "Метательный Топорик",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Metatelniy_Toporik.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/pograniche-yug",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник"
+    },
+    {
+      "n": "Шлем Слепого Ужаса",
+      "name": "Шлем Слепого Ужаса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shlem_Slepogo_Ujasa.jpg",
+      "locs": [
+        "humans/lok-tarian",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
+      ],
+      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост), Мёртвый Пограничник"
+    },
+    {
+      "n": "Орочий Лёгкий Доспех",
+      "name": "Орочий Лёгкий Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orc_Light_Dospeh.jpg",
+      "locs": [
+        "undead/pograniche-yug"
+      ],
+      "m": "Утопленник"
     }
   ]
 }

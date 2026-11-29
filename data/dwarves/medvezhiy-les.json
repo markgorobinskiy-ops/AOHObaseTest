@@ -71,6 +71,7 @@
         "demons/thahashsh",
         "demons/uohatumh",
         "dwarves/medvezhiy-les",
+        "dwarves/yuzhnyy_pik",
         "elves/montsilvar",
         "humans/amissvud",
         "humans/hizhina-lesnika",
@@ -80,7 +81,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник, Горный Кабан"
     },
     {
       "n": "Красный Кафтан",

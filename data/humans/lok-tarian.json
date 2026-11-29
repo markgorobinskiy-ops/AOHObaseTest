@@ -100,9 +100,10 @@
       "locs": [
         "humans/lok-tarian",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "traders/hitrousyy-gring-karagvur-post"
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
       ],
-      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост), Мёртвый Пограничник"
     },
     {
       "n": "Шлем с Серебряным Гребнем",

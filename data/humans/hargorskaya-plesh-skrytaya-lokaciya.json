@@ -15,9 +15,10 @@
         "elves/nael_tae",
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
         "humans/reyden",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Толпа Скелетов, Дикие Пегасы, Мёртвый Орк, Страж Души, Мёртвый Рудокоп, Джекер Ворюга (Карагвур Пост)"
+      "m": "Толпа Скелетов, Дикие Пегасы, Мёртвый Орк, Страж Души, Мёртвый Рудокоп, Джекер Ворюга (Карагвур Пост), Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Каменный Панцирь",
@@ -29,9 +30,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "elves/lordeleyn",
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/zabroshennaya-stoyanka-orkov",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта"
+      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта, Труп"
     },
     {
       "n": "Обсидиановая Сфера",

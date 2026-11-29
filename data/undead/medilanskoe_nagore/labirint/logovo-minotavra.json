@@ -31,10 +31,11 @@
       "img": "Jezl_Istini.jpg",
       "locs": [
         "demons/utahatt",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint/logovo-minotavra",
         "undead/topi"
       ],
-      "m": "Охрана Минотавра, Викарии, Болотные Шаманы"
+      "m": "Охрана Минотавра, Викарии, Болотные Шаманы, Хранители Подземелий"
     }
   ]
 }

@@ -13,6 +13,7 @@
         "demons/thahashsh",
         "demons/uohatumh",
         "dwarves/medvezhiy-les",
+        "dwarves/yuzhnyy_pik",
         "elves/montsilvar",
         "humans/amissvud",
         "humans/hizhina-lesnika",
@@ -22,7 +23,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник, Горный Кабан"
     },
     {
       "n": "Кинжал Трёх Печатей",
@@ -34,9 +35,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/lordeleyn",
-        "elves/montsilvar"
+        "elves/montsilvar",
+        "orcs/taynaya-laboratoriya-demonidov-portalnaya-lokaciya"
       ],
-      "m": "Мёртвый Рудокоп, Зверь, Тень, Страж, Привратник, Изгнанники"
+      "m": "Мёртвый Рудокоп, Зверь, Тень, Страж, Привратник, Изгнанники, Культист"
     },
     {
       "n": "Колчан из Рога",
@@ -145,6 +147,7 @@
       "rarity": "Особый",
       "img": "Perchatki_s_Serebryannimi_Shipami.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/thahashsh",
         "dwarves/sangard_post/peschery-pod-sangardom",
         "elves/montsilvar",
@@ -210,6 +213,7 @@
       "img": "Led_Kap.jpg",
       "locs": [
         "demons/thahashsh",
+        "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/lordeleyn",
@@ -217,9 +221,10 @@
         "humans/kromelvud",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "orcs/solonchaki",
-        "orcs/stoybische_hodyaschih_po_ognyu"
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан"
+      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан, Обитатель Глубин, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Капюшон Подлеца",
@@ -242,7 +247,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
+      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк, Медведь"
     },
     {
       "n": "Камзол с Кружевами",
@@ -251,6 +256,7 @@
       "rarity": "Особый",
       "img": "Kamzol_s_Kruhevami.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/thahashsh",
         "dwarves/koldstoun-post",
         "elves/montsilvar",
@@ -259,7 +265,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Варг"
+      "m": "Медведь, Волк, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Варг, Единорог, Грифон"
     },
     {
       "n": "Камзол с Языками Пламени",
