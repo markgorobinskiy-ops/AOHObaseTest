@@ -1,18 +1,3 @@
 {
-  "guides": [
-    {
-      "file": "kak-pisat-stati",
-      "title": "Как писать статьи для базы",
-      "date": "2026-11-30",
-      "author": "Марк",
-      "tags": "справка"
-    },
-    {
-      "file": "moy-perviy-gaid",
-      "title": "Мой первый гайд",
-      "date": "2026-11-30",
-      "author": "Марк",
-      "tags": "гайды"
-    }
-  ]
+  "guides": []
 }
