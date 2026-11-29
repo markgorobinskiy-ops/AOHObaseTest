@@ -1,0 +1,18 @@
+{
+  "id": "traders/dzheks-alleya-geroev",
+  "name": "Джекс (Аллея Героев)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Глефа Молний",
+      "name": "Глефа Молний",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glefa_Molniy.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
+    }
+  ]
+}

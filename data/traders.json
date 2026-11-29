@@ -26,6 +26,11 @@
       "name": "Джекер Ворюга (Карагвур Пост)",
       "id": "traders/dzheker-voryuga-karagvur-post",
       "data": "data/traders/dzheker-voryuga-karagvur-post.json"
+    },
+    {
+      "name": "Джекс (Аллея Героев)",
+      "id": "traders/dzheks-alleya-geroev",
+      "data": "data/traders/dzheks-alleya-geroev.json"
     }
   ],
   "items": []
