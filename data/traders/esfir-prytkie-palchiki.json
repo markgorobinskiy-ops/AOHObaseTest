@@ -232,6 +232,59 @@
         "traders/esfir-prytkie-palchiki"
       ],
       "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Дикий Грифон"
+    },
+    {
+      "n": "Гномий Колчан",
+      "name": "Гномий Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Kolchan.jpg",
+      "locs": [
+        "elves/ilvir",
+        "humans/korneyl/peschery",
+        "orcs/severnyy-pik",
+        "traders/esfir-prytkie-palchiki",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Зачарованный Капюшон",
+      "name": "Зачарованный Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Enchant_Cap.jpg",
+      "locs": [
+        "dwarves/dvarfhill_post",
+        "humans/korneyl",
+        "humans/korneyl/peschery",
+        "humans/reyden",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Туника из Ветра",
+      "name": "Туника из Ветра",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tunika_iz_Vetra.jpg",
+      "locs": [
+        "humans/korneyl",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Бешенные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Янтарная Шляпа",
+      "name": "Янтарная Шляпа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jantarnaja_Shljapa.png",
+      "locs": [
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост)"
     }
   ]
 }

@@ -71,9 +71,10 @@
         "dwarves/dvarfhill_post",
         "humans/korneyl",
         "humans/korneyl/peschery",
-        "humans/reyden"
+        "humans/reyden",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги"
+      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Кричащее Лезвие",
@@ -94,9 +95,10 @@
       "rarity": "Особый",
       "img": "Tunika_iz_Vetra.jpg",
       "locs": [
-        "humans/korneyl"
+        "humans/korneyl",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Бешенные Варги"
+      "m": "Бешенные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Теневой Капюшон",

@@ -426,9 +426,10 @@
         "dwarves/dvarfhill_post",
         "humans/korneyl",
         "humans/korneyl/peschery",
-        "humans/reyden"
+        "humans/reyden",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги"
+      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Секира Семи Лун",
@@ -475,9 +476,10 @@
         "elves/ilvir",
         "humans/korneyl/peschery",
         "orcs/severnyy-pik",
+        "traders/esfir-prytkie-palchiki",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов"
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Пиратский Короткий Лук",
