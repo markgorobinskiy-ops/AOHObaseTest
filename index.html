@@ -441,14 +441,6 @@ async function subsPreview(path){
   return html + '</div>';
 }
 
-/* ——— заполнение бейджей с количеством предметов ——— */
-function fillBadges(){
-  document.querySelectorAll('[data-badge]').forEach(el => {
-    const p = el.getAttribute('data-badge');
-    walkStats(p).then(st => { el.innerHTML = badge(st.items); });
-  });
-}
-
 /* ——— сбор предметов всей расы (с дедупликацией по имени) ——— */
 async function raceItemIndex(raceId){
   const out = [];
@@ -948,95 +940,162 @@ async function loadGuides(){
 
 function mdEsc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 
+/* строка с ссылкой на YouTube? */
+function isYtLine(s){
+  const t = String(s || '').trim();
+  if(t.indexOf('http') !== 0) return false;
+  return (t.indexOf('youtube.com/watch?v=') > -1) || (t.indexOf('youtu.be/') > -1);
+}
+/* ID видео из ссылки */
+function ytEmbed(s){
+  const t = String(s || '').trim();
+  let p = t.indexOf('watch?v=');
+  if(p > -1) return t.slice(p + 8).split('&')[0];
+  p = t.indexOf('youtu.be/');
+  if(p > -1) return t.slice(p + 9).split('?')[0];
+  return '';
+}
+
+/* строчная разметка: код, жирный, курсив, картинки и ссылки */
+function mdInline(t){
+  t = mdEsc(t);
+  /* код: пары обратных кавычек */
+  if(t.indexOf('`') > -1){
+    const seg = t.split('`');
+    for(let k = 1; k < seg.length; k += 2) seg[k] = '<code>' + seg[k] + '</code>';
+    t = seg.join('');
+  }
+  /* жирный */
+  let p = t.indexOf('**');
+  while(p > -1){
+    const q = t.indexOf('**', p + 2);
+    if(q === -1) break;
+    t = t.slice(0, p) + '<strong>' + t.slice(p + 2, q) + '</strong>' + t.slice(q + 2);
+    p = t.indexOf('**');
+  }
+  /* курсив */
+  p = t.indexOf('*');
+  while(p > -1){
+    const q = t.indexOf('*', p + 1);
+    if(q === -1) break;
+    t = t.slice(0, p) + '<em>' + t.slice(p + 1, q) + '</em>' + t.slice(q + 1);
+    p = t.indexOf('*');
+  }
+  /* картинки и ссылки: [текст](адрес) */
+  let out = '', i = 0;
+  while(i < t.length){
+    const ch = t.charAt(i);
+    if(ch === '['){
+      const close = t.indexOf(']', i);
+      if(close > -1 && t.charAt(close + 1) === '('){
+        const end = t.indexOf(')', close + 2);
+        if(end > -1){
+          const txt = t.slice(i + 1, close);
+          const url = t.slice(close + 2, end);
+          if(out.charAt(out.length - 1) === '!'){
+            out = out.slice(0, -1);
+            const u = (url.indexOf('http') === 0) ? url : 'images/guides/' + url;
+            out += '<img class="g-img" src="' + u + '" alt="' + txt + '">';
+          } else {
+            out += '<a href="' + url + '"' + ((url.indexOf('http') === 0) ? ' target="_blank"' : '') + '>' + txt + '</a>';
+          }
+          i = end + 1;
+          continue;
+        }
+      }
+    }
+    out += ch;
+    i++;
+  }
+  return out;
+}
+
+/* новая строка блочного элемента? */
+function isBlockStart(s){
+  const t = String(s || '').trim();
+  if(!t) return true;
+  const c0 = t.charAt(0);
+  if(c0 === '#' || c0 === '>' || c0 === '|') return true;
+  if(t.indexOf('---') === 0) return true;
+  if(t.indexOf('- ') === 0 || t.indexOf('* ') === 0) return true;
+  if(/^\d+[.)]\s/.test(t)) return true;
+  if(isYtLine(t)) return true;
+  return false;
+}
+
 function mdRender(src){
   src = String(src).replace(/\r\n/g, '\n');
   const L = src.split('\n');
   const out = [];
   let i = 0;
-  function inline(t){
-    t = mdEsc(t);
-    t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
-    t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-    t = t.replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
-    t = t.replace(/!
-$$
-([^
-$$
-]*)\]$([^)]+)$/g, function(m, alt, p){
-      p = p.trim();
-      const u = /^https?:/.test(p) ? p : 'images/guides/' + p;
-      return '<img class="g-img" src="' + u + '" alt="' + alt + '">';
-    });
-    t = t.replace(/
-$$
-([^
-$$
-]+)\]$([^)]+)$/g, function(m, txt, u){
-      return '<a href="' + u + '"' + (/^https?:/.test(u) ? ' target="_blank"' : '') + '>' + txt + '</a>';
-    });
-    return t;
-  }
   while(i < L.length){
     const line = L[i];
     if(!line.trim()){ i++; continue; }
+    const t = line.trim();
     /* видео: ссылка YouTube отдельной строкой */
-    const ytm = line.trim().match(/^https?:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/);
-    if(ytm){
-      out.push('<div class="g-video"><iframe src="https://www.youtube.com/embed/' + ytm[1]
+    if(isYtLine(t)){
+      out.push('<div class="g-video"><iframe src="https://www.youtube.com/embed/' + ytEmbed(t)
              + '" allowfullscreen loading="lazy"></iframe></div>');
       i++; continue;
     }
     /* заголовки */
-    const h = line.match(/^(#{1,4})\s+(.*)$/);
-    if(h){
-      const lvl = h[1].length + 1; /* # -> h2, ## -> h3 ... */
-      out.push('<h' + lvl + '>' + inline(h[2]) + '</h' + lvl + '>');
+    if(t.charAt(0) === '#'){
+      let lvl = 1;
+      while(t.charAt(lvl) === '#' && lvl < 4) lvl++;
+      const tag = 'h' + (lvl + 1);
+      out.push('<' + tag + '>' + mdInline(t.slice(lvl).trim()) + '</' + tag + '>');
       i++; continue;
     }
     /* разделитель */
-    if(/^---+\s*$/.test(line)){ out.push('<hr class="g-hr">'); i++; continue; }
+    if(t.indexOf('---') === 0){ out.push('<hr class="g-hr">'); i++; continue; }
     /* цитата */
-    if(/^>\s?/.test(line)){
+    if(t.charAt(0) === '>'){
       const buf = [];
-      while(i < L.length && /^>\s?/.test(L[i])){ buf.push(L[i].replace(/^>\s?/, '')); i++; }
-      out.push('<blockquote class="g-quote">' + buf.map(inline).join('<br>') + '</blockquote>');
+      while(i < L.length && L[i].trim().charAt(0) === '>'){
+        buf.push(L[i].trim().slice(1).trim());
+        i++;
+      }
+      out.push('<blockquote class="g-quote">' + buf.map(mdInline).join('<br>') + '</blockquote>');
       continue;
     }
     /* таблица */
-    if(/^\s*\|/.test(line)){
+    if(t.charAt(0) === '|'){
       const rows = [];
-      while(i < L.length && /^\s*\|/.test(L[i])){ rows.push(L[i]); i++; }
+      while(i < L.length && L[i].trim().charAt(0) === '|'){ rows.push(L[i]); i++; }
       let tbl = '<div class="g-tablewrap"><table class="g-table">';
       rows.forEach((r, ri) => {
-        const cells = r.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(c.trim()));
-        if(ri === 1 && cells.every(c => /^:?-{2,}:?$/.test(c))) return;
+        const cells = r.trim().replace(/^\||\|$/g, '').split('|').map(c => mdInline(c.trim()));
+        if(ri === 1 && cells.every(c => /^:?-{2,}:?$/.test(c.trim()))) return;
         tbl += '<tr>' + cells.map(c => '<' + (ri === 0 ? 'th' : 'td') + '>' + c + '</' + (ri === 0 ? 'th' : 'td') + '>').join('') + '</tr>';
       });
       out.push(tbl + '</table></div>');
       continue;
     }
     /* списки */
-    const isUl = /^\s*[-*]\s+/.test(line);
-    const isOl = /^\s*\d+[.)]\s+/.test(line);
+    const isUl = (t.indexOf('- ') === 0 || t.indexOf('* ') === 0);
+    const isOl = /^\d+[.)]\s/.test(t);
     if(isUl || isOl){
       const buf = [];
-      while(i < L.length && (isOl ? /^\s*\d+[.)]\s+/.test(L[i]) : /^\s*[-*]\s+/.test(L[i]))){
-        buf.push(L[i].replace(isOl ? /^\s*\d+[.)]\s+/ : /^\s*[-*]\s+/, ''));
+      while(i < L.length){
+        const tt = L[i].trim();
+        if(isOl){
+          if(!/^\d+[.)]\s/.test(tt)) break;
+          buf.push('<li>' + mdInline(tt.replace(/^\d+[.)]\s/, '')) + '</li>');
+        } else {
+          if(tt.indexOf('- ') !== 0 && tt.indexOf('* ') !== 0) break;
+          buf.push('<li>' + mdInline(tt.slice(2)) + '</li>');
+        }
         i++;
       }
-      out.push('<' + (isOl ? 'ol' : 'ul') + ' class="g-list">'
-             + buf.map(x => '<li>' + inline(x) + '</li>').join('')
-             + '</' + (isOl ? 'ol' : 'ul') + '>');
+      out.push('<' + (isOl ? 'ol' : 'ul') + ' class="g-list">' + buf.join('') + '</' + (isOl ? 'ol' : 'ul') + '>');
       continue;
     }
     /* абзац */
     const buf = [line]; i++;
-    while(i < L.length && L[i].trim()
-      && !/^(#{1,4}\s|>|---+\s*$|\s*\||\s*[-*]\s|\s*\d+[.)]\s)/.test(L[i])
-      && !/^https?:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)/.test(L[i].trim())){
+    while(i < L.length && isBlockStart(L[i]) === false){
       buf.push(L[i]); i++;
     }
-    out.push('<p>' + buf.map(inline).join('<br>') + '</p>');
+    out.push('<p>' + buf.map(mdInline).join('<br>') + '</p>');
   }
   return out.join('\n');
 }
@@ -1094,8 +1153,9 @@ window.renderGuide = renderGuide;
 /* ——— маршрутизация ——— */
 async function render(){
   const app = document.getElementById('app');
-  const hash = location.hash.replace(/^#\//, '');
-  const parts = hash.split('/').filter(Boolean);
+  const h = location.hash;
+  const rest = (h.indexOf('#/') === 0) ? h.slice(2) : '';
+  const parts = rest.split('/').filter(Boolean);
   const kind = parts[0];
 
   /* Оркский Рынок — отдельная вкладка */
@@ -1180,11 +1240,17 @@ async function render(){
     },0);
   };
 
-  /* страховка: клик по любой картинке или фону с items/ в пути */
+  /* страховка: клик по любой картинке или фону с items/ в пути (без регулярок) */
   function extractSrc(el){
     if(el.tagName==='IMG'){var s=el.getAttribute('src')||'';return s.indexOf('items/')>-1?s:null;}
     var bg=getComputedStyle(el).backgroundImage||'';
-    if(bg&&bg.indexOf('items/')>-1){var m=bg.match(/url$["']?([^"')]+)["']?$/);return m?m[1]:null;}
+    if(bg&&bg.indexOf('items/')>-1){
+      var p=bg.indexOf('url(');
+      if(p>-1){
+        var q=bg.indexOf(')',p);
+        if(q>-1){return bg.slice(p+4,q).replace(/["']/g,'');}
+      }
+    }
     return null;
   }
   document.addEventListener('click',function(e){
