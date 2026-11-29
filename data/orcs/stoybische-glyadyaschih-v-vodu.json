@@ -281,9 +281,10 @@
       "locs": [
         "elves/lordeleyn",
         "humans/lok-tarian",
-        "orcs/stoybische-glyadyaschih-v-vodu"
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "undead/loun-roks"
       ],
-      "m": "Холодное Железо, Глядящий в Воду, Изгнанники"
+      "m": "Холодное Железо, Глядящий в Воду, Изгнанники, Степняк"
     },
     {
       "n": "Поющий Клинок",

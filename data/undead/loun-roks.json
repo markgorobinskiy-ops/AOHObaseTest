@@ -56,6 +56,20 @@
         "undead/topi"
       ],
       "m": "Гора Трупов, Гидра, Степняк"
+    },
+    {
+      "n": "Лазурный Чешуйчатый Щит",
+      "name": "Лазурный Чешуйчатый Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Lazurnij_Chashuijatii_Shield.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "humans/lok-tarian",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "undead/loun-roks"
+      ],
+      "m": "Холодное Железо, Глядящий в Воду, Изгнанники, Степняк"
     }
   ]
 }
