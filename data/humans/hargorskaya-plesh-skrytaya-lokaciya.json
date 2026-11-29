@@ -41,6 +41,7 @@
       "img": "Obsidian_Sphere.jpg",
       "locs": [
         "demons/ashtumh",
+        "demons/podzemele-marinii",
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
@@ -51,7 +52,7 @@
         "humans/sredinnoe-poberezhe",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп"
+      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп, Бес"
     },
     {
       "n": "Гоблинский Колчан",
@@ -63,6 +64,7 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "elves/lordeleyn",
         "elves/montsilvar",
         "elves/reniol/aurenfey",
@@ -73,7 +75,20 @@
         "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп, Дух"
+    },
+    {
+      "n": "Боевой Топор",
+      "name": "Боевой Топор",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Battle_Axe.jpg",
+      "locs": [
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Павший Воин, Мёртвый Орк, Стражи Подземелий"
     }
   ]
 }

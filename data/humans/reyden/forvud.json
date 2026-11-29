@@ -22,11 +22,12 @@
       "rarity": "Особый",
       "img": "Gladius.jpg",
       "locs": [
+        "elves/lordeleyn",
         "humans/reyden/forvud",
         "traders/ester-koldovskoy-ostrov",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Ужас Подземелий, Эстер (Колдовской Остров), Разбойники"
+      "m": "Ужас Подземелий, Эстер (Колдовской Остров), Разбойники, Изгнанники"
     }
   ]
 }

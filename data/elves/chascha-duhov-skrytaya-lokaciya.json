@@ -13,6 +13,7 @@
         "demons/ashtumh",
         "demons/thahashsh",
         "dwarves/malye-tonneli",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/ubezhische-zortana",
         "elves/chascha-duhov-skrytaya-lokaciya",
@@ -22,7 +23,7 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера"
+      "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера, Бандит"
     },
     {
       "n": "Гномья Руна",
@@ -43,6 +44,83 @@
         "undead/topi"
       ],
       "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Тисовый Колчан",
+      "name": "Тисовый Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tis_Kolchan.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/ubezhische-zortana",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "elves/montsilvar",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/derevnya-umalishennyh",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник, Дух, Огни Леса"
+    },
+    {
+      "n": "Льдистый Кортик",
+      "name": "Льдистый Кортик",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Led_Kortik.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "undead/derevnya-umalishennyh",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Огни Леса, Каратели, Дух, Тень, Страж, Привратник, Хранители Лабиринта"
+    },
+    {
+      "n": "Гоблинский Колчан",
+      "name": "Гоблинский Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Goblin_Kolchan.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "elves/lordeleyn",
+        "elves/montsilvar",
+        "elves/reniol/aurenfey",
+        "humans/amissvud",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/esfir-prytkie-palchiki",
+        "undead/topi"
+      ],
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп, Дух"
+    },
+    {
+      "n": "Драконий Хвост",
+      "name": "Драконий Хвост",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dragon_Hvost.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "undead/derevnya-umalishennyh"
+      ],
+      "m": "Бандит, Дух, Дух Источника, Каратели"
     }
   ]
 }

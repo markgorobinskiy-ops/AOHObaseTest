@@ -29,6 +29,7 @@
         "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
@@ -63,6 +64,8 @@
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
         "dwarves/yuzhnyy_pik",
+        "elves/lordeleyn",
+        "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/kromelvud",
@@ -71,7 +74,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг, Дикие Пегасы, Изгнанники"
     },
     {
       "n": "Перчатки из Скальпа Барда",
@@ -120,13 +123,14 @@
       "img": "Kaftan_Akademika.jpg",
       "locs": [
         "demons/thahashsh",
+        "dwarves/medvezhiy-les",
         "humans/amissvud",
         "humans/hizhina-lesnika",
         "orcs/stoybische_gryzuschih_kosti",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Зверь, Энт, Дикий Варг, Варг, Эль Контрабандист (Тайник Контрабандистов), Кабан"
+      "m": "Зверь, Энт, Дикий Варг, Варг, Эль Контрабандист (Тайник Контрабандистов), Кабан, Медведь"
     },
     {
       "n": "Перчатки Вечной Зимы",
@@ -146,9 +150,10 @@
         "humans/hizhina-lesnika",
         "humans/kromelvud",
         "orcs/stoybische_gryzuschih_kosti",
-        "orcs/stoybische_hodyaschih_po_ognyu"
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь"
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь, Змея"
     },
     {
       "n": "Атласный Кафтан",
@@ -224,6 +229,7 @@
       "img": "Listvennaja_Tunika.jpg",
       "locs": [
         "demons/thahashsh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
         "humans/hizhina-lesnika",
         "humans/sredinnoe-poberezhe",
@@ -232,7 +238,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники"
     }
   ]
 }

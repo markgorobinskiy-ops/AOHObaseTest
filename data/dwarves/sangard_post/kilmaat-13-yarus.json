@@ -33,6 +33,7 @@
         "demons/ashtumh",
         "demons/thahashsh",
         "dwarves/malye-tonneli",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/ubezhische-zortana",
         "elves/chascha-duhov-skrytaya-lokaciya",
@@ -42,7 +43,7 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера"
+      "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера, Бандит"
     },
     {
       "n": "Белый Шар",
@@ -57,9 +58,10 @@
         "dwarves/malye-tonneli",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/nizhnee-boloto-skrytaya-lokaciya",
         "undead/topi"
       ],
-      "m": "Тень, Мёртвый Рудокоп, Проклятые Големы, Голем, Дух Огня, Болотные Шаманы, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Тень, Мёртвый Рудокоп, Проклятые Големы, Голем, Дух Огня, Болотные Шаманы, Эль Контрабандист (Тайник Контрабандистов), Тролль"
     },
     {
       "n": "Солнечный Орб",
@@ -68,6 +70,7 @@
       "rarity": "Особый",
       "img": "Sun_Orb.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/khoraat",
         "demons/utahatt",
         "dwarves/sangard_post/kilmaat-13-yarus",
@@ -76,7 +79,7 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов), Дух Огня"
     },
     {
       "n": "Матросский Колчан",
@@ -126,6 +129,7 @@
       "rarity": "Особый",
       "img": "Glaz_Mantikori.jpg",
       "locs": [
+        "demons/uohatumh",
         "dwarves/garrgrin/razvaliny-tigbumortmara",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
@@ -134,7 +138,7 @@
         "orcs/zabroshennaya-stoyanka-orkov",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Дикий Цербер, Минотавр, Страж, Привратник, Древний, Энт, Труп, Страж Души, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Дикий Цербер, Минотавр, Страж, Привратник, Древний, Энт, Труп, Страж Души, Эль Контрабандист (Тайник Контрабандистов), Миссионеры"
     },
     {
       "n": "Колчан Аристократа",
@@ -221,6 +225,7 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "elves/lordeleyn",
         "elves/montsilvar",
         "elves/reniol/aurenfey",
@@ -231,7 +236,7 @@
         "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп, Дух"
     },
     {
       "n": "Искрящийся Орб",
@@ -240,6 +245,7 @@
       "rarity": "Особый",
       "img": "Iskr_Orb.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
@@ -248,9 +254,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov",
-        "undead/topi"
+        "undead/topi",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
     },
     {
       "n": "Обсидиановая Сфера",
@@ -260,6 +267,7 @@
       "img": "Obsidian_Sphere.jpg",
       "locs": [
         "demons/ashtumh",
+        "demons/podzemele-marinii",
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
@@ -270,7 +278,7 @@
         "humans/sredinnoe-poberezhe",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп"
+      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп, Бес"
     },
     {
       "n": "Каменный Нож",
@@ -324,16 +332,18 @@
       "rarity": "Особый",
       "img": "Sphere_Shopot.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/khoraat",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени"
     },
     {
       "n": "Костяной Нож",
@@ -404,9 +414,11 @@
       "rarity": "Особый",
       "img": "Tis_Kolchan.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/ubezhische-zortana",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "elves/montsilvar",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
@@ -416,7 +428,7 @@
         "undead/derevnya-umalishennyh",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник, Дух, Огни Леса"
     },
     {
       "n": "Льдистый Кортик",
@@ -428,6 +440,7 @@
         "demons/podzemele-marinii",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "undead/derevnya-umalishennyh",
         "undead/medilanskoe_nagore/labirint"
       ],
@@ -442,9 +455,10 @@
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/lordeleyn",
         "elves/montsilvar"
       ],
-      "m": "Мёртвый Рудокоп, Зверь, Тень, Страж, Привратник"
+      "m": "Мёртвый Рудокоп, Зверь, Тень, Страж, Привратник, Изгнанники"
     },
     {
       "n": "Малахитовая Сфера",

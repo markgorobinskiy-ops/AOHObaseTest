@@ -122,6 +122,7 @@
         "demons/ashtumh",
         "demons/thahashsh",
         "dwarves/malye-tonneli",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/ubezhische-zortana",
         "elves/chascha-duhov-skrytaya-lokaciya",
@@ -131,7 +132,7 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера"
+      "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера, Бандит"
     },
     {
       "n": "Зелёный Капюшон",

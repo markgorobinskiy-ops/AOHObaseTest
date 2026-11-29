@@ -37,6 +37,7 @@
       "img": "Izumrud_Lati.jpg",
       "locs": [
         "dwarves/kilmaat",
+        "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
@@ -45,7 +46,7 @@
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий, Изгнанники"
     },
     {
       "n": "Тисовый Колчан",
@@ -54,9 +55,11 @@
       "rarity": "Особый",
       "img": "Tis_Kolchan.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/ubezhische-zortana",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "elves/montsilvar",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
@@ -66,7 +69,7 @@
         "undead/derevnya-umalishennyh",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник, Дух, Огни Леса"
     },
     {
       "n": "Доспех Полководца",
@@ -101,6 +104,7 @@
       "rarity": "Особый",
       "img": "Iskr_Orb.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
@@ -109,9 +113,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov",
-        "undead/topi"
+        "undead/topi",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
     },
     {
       "n": "Колчан Скорости",

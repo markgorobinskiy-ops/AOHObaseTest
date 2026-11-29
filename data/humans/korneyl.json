@@ -83,10 +83,11 @@
       "rarity": "Особый",
       "img": "Krik_Lezvie.jpg",
       "locs": [
+        "elves/reniol",
         "humans/korneyl",
         "humans/perekreste"
       ],
-      "m": "Разбойники, Злые Разбойники"
+      "m": "Разбойники, Злые Разбойники, Злодеи"
     },
     {
       "n": "Туника из Ветра",
@@ -107,11 +108,12 @@
       "rarity": "Особый",
       "img": "Tenevoi_Cap.jpg",
       "locs": [
+        "elves/ilvir/peschery_elfov",
         "humans/korneyl",
         "humans/korneyl/peschery-vargov",
         "traders/dzheker-voryuga-karagvur-post"
       ],
-      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост)"
+      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти"
     },
     {
       "n": "Капюшон Убийцы",

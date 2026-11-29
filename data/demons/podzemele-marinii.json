@@ -60,6 +60,8 @@
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
         "dwarves/yuzhnyy_pik",
+        "elves/lordeleyn",
+        "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/kromelvud",
@@ -68,7 +70,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг, Дикие Пегасы, Изгнанники"
     },
     {
       "n": "Сфера Фей",
@@ -135,6 +137,7 @@
         "demons/podzemele-marinii",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "undead/derevnya-umalishennyh",
         "undead/medilanskoe_nagore/labirint"
       ],
@@ -207,6 +210,7 @@
         "demons/podzemele-marinii",
         "demons/uohatumh",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "undead/derevnya-umalishennyh"
       ],
       "m": "Бандит, Дух, Дух Источника, Каратели"
@@ -243,9 +247,10 @@
         "humans/hizhina-lesnika",
         "humans/kromelvud",
         "orcs/stoybische_gryzuschih_kosti",
-        "orcs/stoybische_hodyaschih_po_ognyu"
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь"
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь, Змея"
     },
     {
       "n": "Капюшон Подлеца",
@@ -262,6 +267,7 @@
         "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
@@ -300,6 +306,73 @@
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
       "m": "Каратели, Волк, Злые Кочевники, Кабан, Эль Контрабандист (Тайник Контрабандистов)"
+    },
+    {
+      "n": "Тисовый Колчан",
+      "name": "Тисовый Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tis_Kolchan.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/ubezhische-zortana",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "elves/montsilvar",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/derevnya-umalishennyh",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник, Дух, Огни Леса"
+    },
+    {
+      "n": "Обсидиановая Сфера",
+      "name": "Обсидиановая Сфера",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Obsidian_Sphere.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/podzemele-marinii",
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "humans/amissvud",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "humans/pograniche_sever",
+        "humans/sredinnoe-poberezhe",
+        "undead/topi"
+      ],
+      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп, Бес"
+    },
+    {
+      "n": "Кровавые Перчатки",
+      "name": "Кровавые Перчатки",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Blood_Glowes.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/amissvud",
+        "humans/kromelvud",
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "orcs/solonchaki",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/topi"
+      ],
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
     }
   ]
 }

@@ -27,6 +27,20 @@
         "elves/ilvir/peschery_elfov"
       ],
       "m": "Демониды-Рейдеры"
+    },
+    {
+      "n": "Теневой Капюшон",
+      "name": "Теневой Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tenevoi_Cap.jpg",
+      "locs": [
+        "elves/ilvir/peschery_elfov",
+        "humans/korneyl",
+        "humans/korneyl/peschery-vargov",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти"
     }
   ]
 }

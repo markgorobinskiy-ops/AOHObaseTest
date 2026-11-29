@@ -31,6 +31,7 @@
       "rarity": "Особый",
       "img": "Sun_Orb.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/khoraat",
         "demons/utahatt",
         "dwarves/sangard_post/kilmaat-13-yarus",
@@ -39,7 +40,7 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов), Дух Огня"
     },
     {
       "n": "Посох Тринадцати Врат",
@@ -148,10 +149,11 @@
         "demons/uohatumh",
         "demons/utahatt",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "orcs/zabroshennaya-stoyanka-orkov",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов), Хранители Подземелий"
+      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов), Хранители Подземелий, Труп"
     },
     {
       "n": "Цветочный Орб",

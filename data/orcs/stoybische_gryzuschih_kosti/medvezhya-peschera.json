@@ -27,6 +27,8 @@
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
         "dwarves/yuzhnyy_pik",
+        "elves/lordeleyn",
+        "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/kromelvud",
@@ -35,7 +37,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг, Дикие Пегасы, Изгнанники"
     },
     {
       "n": "Капюшон Подлеца",
@@ -52,6 +54,7 @@
         "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",

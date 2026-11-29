@@ -16,10 +16,11 @@
       "rarity": "Особый",
       "img": "Lazurnij_Chashuijatii_Shield.jpg",
       "locs": [
+        "elves/lordeleyn",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu"
       ],
-      "m": "Холодное Железо, Глядящий в Воду"
+      "m": "Холодное Железо, Глядящий в Воду, Изгнанники"
     },
     {
       "n": "Костяной Шлем",
@@ -51,6 +52,7 @@
       "img": "Izumrud_Lati.jpg",
       "locs": [
         "dwarves/kilmaat",
+        "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
@@ -59,7 +61,7 @@
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий, Изгнанники"
     },
     {
       "n": "Драконий Доспех",

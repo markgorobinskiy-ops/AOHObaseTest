@@ -21,9 +21,10 @@
         "humans/hizhina-lesnika",
         "humans/kromelvud",
         "orcs/stoybische_gryzuschih_kosti",
-        "orcs/stoybische_hodyaschih_po_ognyu"
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь"
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь, Змея"
     },
     {
       "n": "Пернатые Перчатки",
@@ -37,6 +38,7 @@
         "dwarves/medvezhiy-les",
         "elves/montsilvar",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "humans/kromelvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
@@ -56,6 +58,8 @@
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
         "dwarves/yuzhnyy_pik",
+        "elves/lordeleyn",
+        "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/kromelvud",
@@ -64,7 +68,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг, Дикие Пегасы, Изгнанники"
     },
     {
       "n": "Короткий Лук Всадника",
@@ -102,6 +106,8 @@
       "rarity": "Особый",
       "img": "Blood_Glowes.jpg",
       "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -114,7 +120,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
     },
     {
       "n": "Льдистый Капюшон",

@@ -563,10 +563,11 @@
       "rarity": "Особый",
       "img": "Jezl_Izumrudnoi_Rozi.jpg",
       "locs": [
+        "elves/reniol",
         "humans/korneyl/peschery",
         "orcs/orochiy_trakt/peschery-orkov"
       ],
-      "m": "Пещерные Шаманы, Послушники Тьмы"
+      "m": "Пещерные Шаманы, Послушники Тьмы, Безумные Монахи"
     },
     {
       "n": "Шаманская Палица",

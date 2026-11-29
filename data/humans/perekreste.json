@@ -61,10 +61,11 @@
       "rarity": "Особый",
       "img": "Krik_Lezvie.jpg",
       "locs": [
+        "elves/reniol",
         "humans/korneyl",
         "humans/perekreste"
       ],
-      "m": "Разбойники, Злые Разбойники"
+      "m": "Разбойники, Злые Разбойники, Злодеи"
     },
     {
       "n": "Рунический Меч",

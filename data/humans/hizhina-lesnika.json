@@ -30,13 +30,14 @@
       "img": "Kaftan_Akademika.jpg",
       "locs": [
         "demons/thahashsh",
+        "dwarves/medvezhiy-les",
         "humans/amissvud",
         "humans/hizhina-lesnika",
         "orcs/stoybische_gryzuschih_kosti",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Зверь, Энт, Дикий Варг, Варг, Эль Контрабандист (Тайник Контрабандистов), Кабан"
+      "m": "Зверь, Энт, Дикий Варг, Варг, Эль Контрабандист (Тайник Контрабандистов), Кабан, Медведь"
     },
     {
       "n": "Перчатки с Серебряными Шипами",
@@ -69,10 +70,11 @@
         "elves/lordeleyn",
         "elves/montsilvar",
         "elves/nael_tae",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona"
       ],
-      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг, Дикие Пегасы"
+      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг, Дикие Пегасы, Вепрь Гримгольда"
     },
     {
       "n": "Перчатки Вечной Зимы",
@@ -92,9 +94,10 @@
         "humans/hizhina-lesnika",
         "humans/kromelvud",
         "orcs/stoybische_gryzuschih_kosti",
-        "orcs/stoybische_hodyaschih_po_ognyu"
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь"
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь, Змея"
     },
     {
       "n": "Лиственная Туника",
@@ -104,6 +107,7 @@
       "img": "Listvennaja_Tunika.jpg",
       "locs": [
         "demons/thahashsh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
         "humans/hizhina-lesnika",
         "humans/sredinnoe-poberezhe",
@@ -112,7 +116,51 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники"
+    },
+    {
+      "n": "Пернатые Перчатки",
+      "name": "Пернатые Перчатки",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pernatie_Perchatki.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "demons/uohatumh",
+        "dwarves/medvezhiy-les",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "humans/hizhina-lesnika",
+        "humans/kromelvud",
+        "orcs/solonchaki",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/derevnya-umalishennyh"
+      ],
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
+    },
+    {
+      "n": "Капюшон Подлеца",
+      "name": "Капюшон Подлеца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kap_Podleca.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/potuhshiy-vulkan-portalnaya-zona",
+        "demons/thahashsh",
+        "dwarves/koldstoun-post",
+        "elves/montsilvar",
+        "elves/nael_tae",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/hizhina-lesnika",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
     }
   ]
 }

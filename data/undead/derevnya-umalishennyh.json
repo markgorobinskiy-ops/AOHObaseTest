@@ -27,6 +27,7 @@
         "demons/podzemele-marinii",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "undead/derevnya-umalishennyh",
         "undead/medilanskoe_nagore/labirint"
       ],
@@ -42,6 +43,7 @@
         "demons/podzemele-marinii",
         "demons/uohatumh",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "undead/derevnya-umalishennyh"
       ],
       "m": "Бандит, Дух, Дух Источника, Каратели"
@@ -76,6 +78,7 @@
         "dwarves/medvezhiy-les",
         "elves/montsilvar",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "humans/kromelvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
@@ -91,9 +94,11 @@
       "rarity": "Особый",
       "img": "Tis_Kolchan.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/ubezhische-zortana",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "elves/montsilvar",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
@@ -103,7 +108,7 @@
         "undead/derevnya-umalishennyh",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник, Дух, Огни Леса"
     }
   ]
 }

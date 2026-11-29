@@ -105,6 +105,7 @@
       "rarity": "Особый",
       "img": "Iskr_Orb.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
@@ -113,9 +114,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov",
-        "undead/topi"
+        "undead/topi",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
     },
     {
       "n": "Огненный Доспех",
@@ -139,9 +141,10 @@
       "img": "Ineevaja_Kirassa.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "dwarves/ubezhische-zortana",
         "humans/sredinnoe-poberezhe"
       ],
-      "m": "Снеговик, Обитатель Разлома"
+      "m": "Снеговик, Обитатель Разлома, Слуга"
     },
     {
       "n": "Крикет",
@@ -162,6 +165,7 @@
       "img": "Obsidian_Sphere.jpg",
       "locs": [
         "demons/ashtumh",
+        "demons/podzemele-marinii",
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
@@ -172,7 +176,7 @@
         "humans/sredinnoe-poberezhe",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп"
+      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп, Бес"
     },
     {
       "n": "Драконий Посох",

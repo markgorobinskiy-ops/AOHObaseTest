@@ -29,9 +29,10 @@
       "locs": [
         "demons/uohatumh",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "undead/topi"
       ],
-      "m": "Разбойники, Миссионеры, Охрана Торговца"
+      "m": "Разбойники, Миссионеры, Охрана Торговца, Гидра"
     },
     {
       "n": "Лазурная Шляпа",
@@ -73,6 +74,8 @@
       "rarity": "Особый",
       "img": "Blood_Glowes.jpg",
       "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -85,7 +88,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
     },
     {
       "n": "Искрящийся Орб",
@@ -94,6 +97,7 @@
       "rarity": "Особый",
       "img": "Iskr_Orb.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
@@ -102,9 +106,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov",
-        "undead/topi"
+        "undead/topi",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
     },
     {
       "n": "Огненный Колчан",
@@ -118,6 +123,38 @@
         "humans/reyden"
       ],
       "m": "Толпа Зомби, Жестокие Демоны, Разбойники"
+    },
+    {
+      "n": "Лиственная Туника",
+      "name": "Лиственная Туника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Listvennaja_Tunika.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/amissvud",
+        "humans/hizhina-lesnika",
+        "humans/sredinnoe-poberezhe",
+        "humans/tannervill",
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники"
+    },
+    {
+      "n": "Жезл с Бубенцами",
+      "name": "Жезл с Бубенцами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_s_Bubencami.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Миссионеры, Разбойники, Эль Контрабандист (Тайник Контрабандистов)"
     }
   ]
 }

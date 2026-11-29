@@ -32,6 +32,7 @@
       "rarity": "Особый",
       "img": "Iskr_Orb.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/uohatumh",
         "dwarves/bolshoy-razlom",
         "dwarves/sangard_post/kilmaat-13-yarus",
@@ -40,9 +41,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "undead/prud-utoplennikov",
-        "undead/topi"
+        "undead/topi",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр"
+      "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр, Илль, Дух Огня"
     },
     {
       "n": "Саван Мертвеца",
@@ -115,12 +117,13 @@
       "rarity": "Особый",
       "img": "Tunika_Duha_Grozi.jpg",
       "locs": [
+        "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан"
+      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог"
     },
     {
       "n": "Поцелуй Медузы",
@@ -141,9 +144,10 @@
       "rarity": "Особый",
       "img": "Kristall_Zemli.jpg",
       "locs": [
+        "elves/reniol",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya"
       ],
-      "m": "Охрана Торговца"
+      "m": "Охрана Торговца, Безумные Грифоны"
     },
     {
       "n": "Каменные сапоги",
@@ -216,6 +220,7 @@
       "img": "Izumrud_Lati.jpg",
       "locs": [
         "dwarves/kilmaat",
+        "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
@@ -224,7 +229,7 @@
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий, Изгнанники"
     },
     {
       "n": "Драконий Доспех",
@@ -285,9 +290,10 @@
       "rarity": "Особый",
       "img": "Pauk_Plasch.png",
       "locs": [
+        "demons/unkhu",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya"
       ],
-      "m": "Охрана Торговца"
+      "m": "Охрана Торговца, Рейдер"
     },
     {
       "n": "Каменная Коса",
@@ -298,9 +304,10 @@
       "locs": [
         "demons/uohatumh",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "undead/topi"
       ],
-      "m": "Разбойники, Миссионеры, Охрана Торговца"
+      "m": "Разбойники, Миссионеры, Охрана Торговца, Гидра"
     },
     {
       "n": "Доспех Ассасина",
@@ -313,6 +320,23 @@
         "undead/pograniche-yug/pogreb-deda-panasa-miniboss"
       ],
       "m": "Прячущийся Убийца, Охрана Торговца"
+    },
+    {
+      "n": "Камзол Придворного",
+      "name": "Камзол Придворного",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamzol_Pridvornogo.jpg",
+      "locs": [
+        "dwarves/yuzhnyy_pik",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "humans/tannervill",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца"
     }
   ]
 }

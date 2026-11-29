@@ -103,6 +103,7 @@
       "rarity": "Особый",
       "img": "Glaz_Mantikori.jpg",
       "locs": [
+        "demons/uohatumh",
         "dwarves/garrgrin/razvaliny-tigbumortmara",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
@@ -111,7 +112,7 @@
         "orcs/zabroshennaya-stoyanka-orkov",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Дикий Цербер, Минотавр, Страж, Привратник, Древний, Энт, Труп, Страж Души, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Дикий Цербер, Минотавр, Страж, Привратник, Древний, Энт, Труп, Страж Души, Эль Контрабандист (Тайник Контрабандистов), Миссионеры"
     },
     {
       "n": "Сфера Шепотов",
@@ -120,16 +121,18 @@
       "rarity": "Особый",
       "img": "Sphere_Shopot.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/khoraat",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени"
     },
     {
       "n": "Рунный Молот",
@@ -142,6 +145,36 @@
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
       "m": "Гора Трупов, Труп"
+    },
+    {
+      "n": "Посох Перепутья",
+      "name": "Посох Перепутья",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_Pereputja.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "demons/utahatt",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов), Хранители Подземелий, Труп"
+    },
+    {
+      "n": "Жезл Утренней Звезды",
+      "name": "Жезл Утренней Звезды",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Utrenney_Zvezdy.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/uohatumh",
+        "humans/sredinnoe-poberezhe",
+        "orcs/zabroshennaya-stoyanka-orkov"
+      ],
+      "m": "Снеговик, Миссионеры, Дух Огня, Труп"
     }
   ]
 }

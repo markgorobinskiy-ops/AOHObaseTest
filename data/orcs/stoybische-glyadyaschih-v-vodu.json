@@ -33,6 +33,8 @@
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
         "dwarves/yuzhnyy_pik",
+        "elves/lordeleyn",
+        "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/kromelvud",
@@ -41,7 +43,7 @@
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг, Дикие Пегасы, Изгнанники"
     },
     {
       "n": "Перчатки Саламандры",
@@ -188,6 +190,7 @@
       "rarity": "Особый",
       "img": "Sun_Orb.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/khoraat",
         "demons/utahatt",
         "dwarves/sangard_post/kilmaat-13-yarus",
@@ -196,7 +199,7 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Привратник, Викарии, Исчадие Ада, Минотавр, Хранители Подземелий, Глядящий в Воду, Эль Контрабандист (Тайник Контрабандистов), Дух Огня"
     },
     {
       "n": "Кровавая Туника",
@@ -243,6 +246,7 @@
         "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
@@ -269,10 +273,11 @@
       "rarity": "Особый",
       "img": "Lazurnij_Chashuijatii_Shield.jpg",
       "locs": [
+        "elves/lordeleyn",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu"
       ],
-      "m": "Холодное Железо, Глядящий в Воду"
+      "m": "Холодное Железо, Глядящий в Воду, Изгнанники"
     },
     {
       "n": "Поющий Клинок",
@@ -310,6 +315,7 @@
       "img": "Izumrud_Lati.jpg",
       "locs": [
         "dwarves/kilmaat",
+        "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
@@ -318,7 +324,7 @@
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий, Изгнанники"
     },
     {
       "n": "Стилет Убийцы",

@@ -180,6 +180,18 @@
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
       "m": "Эль Контрабандист (Тайник Контрабандистов), Рейдер"
+    },
+    {
+      "n": "Паучий Плащ",
+      "name": "Паучий Плащ",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pauk_Plasch.png",
+      "locs": [
+        "demons/unkhu",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+      ],
+      "m": "Охрана Торговца, Рейдер"
     }
   ]
 }

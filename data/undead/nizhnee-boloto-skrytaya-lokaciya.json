@@ -42,6 +42,47 @@
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
       "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов), Каратели"
+    },
+    {
+      "n": "Белый Шар",
+      "name": "Белый Шар",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Beliy_Shar.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "dwarves/hvoynik-rognevalda-skrytaya-lokaciya",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/nizhnee-boloto-skrytaya-lokaciya",
+        "undead/topi"
+      ],
+      "m": "Тень, Мёртвый Рудокоп, Проклятые Големы, Голем, Дух Огня, Болотные Шаманы, Эль Контрабандист (Тайник Контрабандистов), Тролль"
+    },
+    {
+      "n": "Перчатки Вечной Зимы",
+      "name": "Перчатки Вечной Зимы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Vechnoi_Zimi.jpg",
+      "locs": [
+        "demons/khoraat",
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "demons/uohatumh",
+        "dwarves/koldstoun-post",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "humans/hizhina-lesnika",
+        "humans/kromelvud",
+        "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "undead/nizhnee-boloto-skrytaya-lokaciya"
+      ],
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь, Змея"
     }
   ]
 }

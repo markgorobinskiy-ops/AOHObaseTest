@@ -11,6 +11,7 @@
       "img": "Obsidian_Sphere.jpg",
       "locs": [
         "demons/ashtumh",
+        "demons/podzemele-marinii",
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
@@ -21,7 +22,7 @@
         "humans/sredinnoe-poberezhe",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп"
+      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп, Бес"
     },
     {
       "n": "Жезл Утренней Звезды",
@@ -30,10 +31,12 @@
       "rarity": "Особый",
       "img": "Jezl_Utrenney_Zvezdy.jpg",
       "locs": [
+        "demons/ashtumh",
         "demons/uohatumh",
-        "humans/sredinnoe-poberezhe"
+        "humans/sredinnoe-poberezhe",
+        "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Снеговик, Миссионеры"
+      "m": "Снеговик, Миссионеры, Дух Огня, Труп"
     },
     {
       "n": "Инеевая Кираса",
@@ -43,9 +46,10 @@
       "img": "Ineevaja_Kirassa.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "dwarves/ubezhische-zortana",
         "humans/sredinnoe-poberezhe"
       ],
-      "m": "Снеговик, Обитатель Разлома"
+      "m": "Снеговик, Обитатель Разлома, Слуга"
     },
     {
       "n": "Лиственная Туника",
@@ -55,6 +59,7 @@
       "img": "Listvennaja_Tunika.jpg",
       "locs": [
         "demons/thahashsh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
         "humans/hizhina-lesnika",
         "humans/sredinnoe-poberezhe",
@@ -63,7 +68,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники"
     },
     {
       "n": "Нефритовый Молот",

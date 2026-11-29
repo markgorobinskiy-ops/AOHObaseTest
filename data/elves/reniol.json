@@ -107,6 +107,55 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий"
+    },
+    {
+      "n": "Кричащее Лезвие",
+      "name": "Кричащее Лезвие",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Krik_Lezvie.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl",
+        "humans/perekreste"
+      ],
+      "m": "Разбойники, Злые Разбойники, Злодеи"
+    },
+    {
+      "n": "Жезл Изумрудной Розы",
+      "name": "Жезл Изумрудной Розы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Izumrudnoi_Rozi.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery",
+        "orcs/orochiy_trakt/peschery-orkov"
+      ],
+      "m": "Пещерные Шаманы, Послушники Тьмы, Безумные Монахи"
+    },
+    {
+      "n": "Кристалл Земли",
+      "name": "Кристалл Земли",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kristall_Zemli.jpg",
+      "locs": [
+        "elves/reniol",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+      ],
+      "m": "Охрана Торговца, Безумные Грифоны"
+    },
+    {
+      "n": "Щит из Кожи Мертвеца",
+      "name": "Щит из Кожи Мертвеца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_From_Lether_Dead.jpg",
+      "locs": [
+        "elves/reniol"
+      ],
+      "m": "Рениоль"
     }
   ]
 }

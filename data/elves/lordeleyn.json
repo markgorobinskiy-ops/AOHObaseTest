@@ -93,6 +93,8 @@
       "rarity": "Особый",
       "img": "Blood_Glowes.jpg",
       "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/lordeleyn",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
@@ -105,7 +107,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/topi"
       ],
-      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк"
+      "m": "Энт, Злые Кочевники, Изгнанники, Разбойники, Кабан, Болотные Шаманы, Черные Варги, Стражи Подземелий, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Волк, Бандит"
     },
     {
       "n": "Колчан Аристократа",
@@ -138,10 +140,11 @@
         "elves/lordeleyn",
         "elves/montsilvar",
         "elves/nael_tae",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona"
       ],
-      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг, Дикие Пегасы"
+      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг, Дикие Пегасы, Вепрь Гримгольда"
     },
     {
       "n": "Кавалерийский Меч",
@@ -253,6 +256,7 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/chascha-duhov-skrytaya-lokaciya",
         "elves/lordeleyn",
         "elves/montsilvar",
         "elves/reniol/aurenfey",
@@ -263,7 +267,7 @@
         "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп, Дух"
     },
     {
       "n": "Султаримский Лук",
@@ -289,6 +293,104 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров), Изгнанники"
+    },
+    {
+      "n": "Кинжал Трёх Печатей",
+      "name": "Кинжал Трёх Печатей",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kinjal_3_Pechatei.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/lordeleyn",
+        "elves/montsilvar"
+      ],
+      "m": "Мёртвый Рудокоп, Зверь, Тень, Страж, Привратник, Изгнанники"
+    },
+    {
+      "n": "Перчатки с Топазами",
+      "name": "Перчатки с Топазами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_s_Topazami.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "dwarves/medvezhiy-les",
+        "dwarves/yuzhnyy_pik",
+        "elves/lordeleyn",
+        "elves/nael_tae",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/kromelvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг, Дикие Пегасы, Изгнанники"
+    },
+    {
+      "n": "Изумрудные Латы",
+      "name": "Изумрудные Латы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Izumrud_Lati.jpg",
+      "locs": [
+        "dwarves/kilmaat",
+        "elves/lordeleyn",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/lok-tarian",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий, Изгнанники"
+    },
+    {
+      "n": "Туника Духа Грозы",
+      "name": "Туника Духа Грозы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tunika_Duha_Grozi.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог"
+    },
+    {
+      "n": "Лазурный Чешуйчатый Щит",
+      "name": "Лазурный Чешуйчатый Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Lazurnij_Chashuijatii_Shield.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "humans/lok-tarian",
+        "orcs/stoybische-glyadyaschih-v-vodu"
+      ],
+      "m": "Холодное Железо, Глядящий в Воду, Изгнанники"
+    },
+    {
+      "n": "Гладиус",
+      "name": "Гладиус",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gladius.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "humans/reyden/forvud",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Ужас Подземелий, Эстер (Колдовской Остров), Разбойники, Изгнанники"
     }
   ]
 }
