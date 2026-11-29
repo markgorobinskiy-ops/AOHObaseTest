@@ -14,10 +14,11 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Страж Подземелий"
     },
     {
       "n": "Тяжелый Деревянный Щит",
@@ -26,10 +27,11 @@
       "rarity": "Особый",
       "img": "Tjajoliy_Derevo_Shield.jpg",
       "locs": [
+        "humans/lok-tarian",
         "humans/perekreste",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Злые Разбойники, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Злые Разбойники, Хитроусый Гринг (Карагвур Пост), Холодное Железо"
     },
     {
       "n": "Топор Болотного Гоблина",
@@ -40,9 +42,10 @@
       "locs": [
         "dwarves/sangard_post/peschery-pod-sangardom",
         "humans/lok-tarian",
+        "humans/reyden",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост), Разбойники"
     },
     {
       "n": "Топор Ревенанта",
@@ -65,10 +68,11 @@
       "img": "Fire_Dospeh.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "humans/reyden",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники"
     },
     {
       "n": "Шлем Слепого Ужаса",

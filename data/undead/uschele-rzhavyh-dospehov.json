@@ -21,9 +21,10 @@
       "rarity": "Особый",
       "img": "Serebro_Labris.jpg",
       "locs": [
+        "dwarves/malye-tonneli",
         "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Павший Войн"
+      "m": "Павший Войн, Проклятые Големы"
     }
   ]
 }

@@ -44,6 +44,33 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Воевода, Изгнанники, Разбойники, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Палаческий Меч",
+      "name": "Палаческий Меч",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Palacheskiy_Sword.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец"
+    },
+    {
+      "n": "Малая Боевая Коса",
+      "name": "Малая Боевая Коса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Malaja_Boevaja_Kosa.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+      ],
+      "m": "Изгнанники, Стражи Подземелий, Боец"
     }
   ]
 }

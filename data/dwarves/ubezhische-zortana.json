@@ -19,7 +19,8 @@
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "humans/amissvud",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера"
     },
@@ -79,9 +80,23 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
+        "undead/derevnya-umalishennyh",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги)"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник"
+    },
+    {
+      "n": "Волчий Шлем",
+      "name": "Волчий Шлем",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Volk_Shlem.jpg",
+      "locs": [
+        "dwarves/ubezhische-zortana",
+        "undead/loun-roks",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Заблудший, Степняк, Охрана"
     }
   ]
 }

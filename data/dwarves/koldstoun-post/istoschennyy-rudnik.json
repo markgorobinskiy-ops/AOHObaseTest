@@ -125,7 +125,9 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
         "elves/montsilvar",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
@@ -134,7 +136,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь"
     },
     {
       "n": "Лазурная Шляпа",
@@ -207,12 +209,13 @@
       "img": "Molot_Bedstviy.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
         "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint",
         "undead/pograniche-yug"
       ],
-      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий"
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы"
     },
     {
       "n": "Танцующая Шляпа",

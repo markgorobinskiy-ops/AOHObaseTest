@@ -137,12 +137,13 @@
       "img": "Molot_Bedstviy.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
         "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint",
         "undead/pograniche-yug"
       ],
-      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий"
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы"
     },
     {
       "n": "Серебряный Желудь",
@@ -268,9 +269,10 @@
         "humans/kromelvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/derevnya-umalishennyh"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
     },
     {
       "n": "Тисовый Колчан",
@@ -288,9 +290,10 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
+        "undead/derevnya-umalishennyh",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги)"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник"
     },
     {
       "n": "Призрачные Латы",
@@ -338,9 +341,57 @@
       "rarity": "Особый",
       "img": "Serebro_Dospeh.jpg",
       "locs": [
+        "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Хранители Подземелий"
+      "m": "Хранители Подземелий, Злые Пограничники"
+    },
+    {
+      "n": "Колчан из Рога",
+      "name": "Колчан из Рога",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kolchan_iz_Roga.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/thahashsh",
+        "dwarves/malye-tonneli",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/ubezhische-zortana",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера"
+    },
+    {
+      "n": "Посох Перепутья",
+      "name": "Посох Перепутья",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_Pereputja.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "demons/utahatt",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов), Хранители Подземелий"
+    },
+    {
+      "n": "Гномий Парадный Молот",
+      "name": "Гномий Парадный Молот",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Paradniy_Molot.jpg",
+      "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Стражи Подземелий"
     }
   ]
 }

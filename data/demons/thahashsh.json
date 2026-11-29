@@ -109,7 +109,8 @@
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "humans/amissvud",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера"
     },
@@ -156,6 +157,7 @@
       "locs": [
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
+        "elves/lordeleyn",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/tannervill",
@@ -163,7 +165,7 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров)"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог"
     },
     {
       "n": "Капюшон Подлеца",
@@ -201,9 +203,10 @@
         "humans/kromelvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/derevnya-umalishennyh"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
     },
     {
       "n": "Льдистый Капюшон",
@@ -257,10 +260,11 @@
         "humans/amissvud",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
+        "humans/reyden",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны"
     },
     {
       "n": "Перчатки Архимага",
@@ -278,6 +282,21 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг"
+    },
+    {
+      "n": "Отравленная Туника",
+      "name": "Отравленная Туника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Otravlennaja_Tunika.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "elves/lordeleyn",
+        "elves/montsilvar",
+        "humans/hizhina-lesnika",
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona"
+      ],
+      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг"
     }
   ]
 }

@@ -48,10 +48,11 @@
       "rarity": "Особый",
       "img": "Tjajoliy_Derevo_Shield.jpg",
       "locs": [
+        "humans/lok-tarian",
         "humans/perekreste",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Злые Разбойники, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Злые Разбойники, Хитроусый Гринг (Карагвур Пост), Холодное Железо"
     },
     {
       "n": "Кричащее Лезвие",

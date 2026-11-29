@@ -48,6 +48,7 @@
       "locs": [
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
+        "elves/lordeleyn",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/tannervill",
@@ -55,7 +56,7 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров)"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог"
     },
     {
       "n": "Пернатые Перчатки",
@@ -72,9 +73,10 @@
         "humans/kromelvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/derevnya-umalishennyh"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
     },
     {
       "n": "Красный Кафтан",
@@ -83,13 +85,36 @@
       "rarity": "Особый",
       "img": "Red_Kaftan.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "dwarves/medvezhiy-les",
         "elves/lordeleyn",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров)"
+      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров), Единорог"
+    },
+    {
+      "n": "Перчатки Саламандры",
+      "name": "Перчатки Саламандры",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Salamandri.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
+        "elves/montsilvar",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь"
     }
   ]
 }

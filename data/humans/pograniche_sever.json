@@ -11,12 +11,13 @@
       "img": "Molot_Bedstviy.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
         "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint",
         "undead/pograniche-yug"
       ],
-      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий"
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы"
     },
     {
       "n": "Обсидиановая Сфера",
@@ -36,6 +37,30 @@
         "undead/topi"
       ],
       "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы"
+    },
+    {
+      "n": "Корабелла",
+      "name": "Корабелла",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Korabella.png",
+      "locs": [
+        "humans/pograniche_sever",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров), Беглец"
+    },
+    {
+      "n": "Серебряный Доспех",
+      "name": "Серебряный Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Dospeh.jpg",
+      "locs": [
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Хранители Подземелий, Злые Пограничники"
     }
   ]
 }

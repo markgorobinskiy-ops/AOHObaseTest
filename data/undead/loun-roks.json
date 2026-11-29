@@ -10,10 +10,51 @@
       "rarity": "Особый",
       "img": "Volk_Shlem.jpg",
       "locs": [
+        "dwarves/ubezhische-zortana",
         "undead/loun-roks",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Заблудший, Степняк"
+      "m": "Заблудший, Степняк, Охрана"
+    },
+    {
+      "n": "Перчатки Легендарного Рыцаря",
+      "name": "Перчатки Легендарного Рыцаря",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Leg_Knight.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
+      ],
+      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост), Эстер (Колдовской Остров), Степняк"
+    },
+    {
+      "n": "Змеиные Перчатки",
+      "name": "Змеиные Перчатки",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Zmei_Perchatki.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
+      ],
+      "m": "Толпа Скелетов, Послушник Тьмы, Толпа Зомби, Эстер (Колдовской Остров), Степняк"
+    },
+    {
+      "n": "Топор Глубинного Холода",
+      "name": "Топор Глубинного Холода",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Topor_Glubinnogo_Holoda.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "undead/loun-roks",
+        "undead/topi"
+      ],
+      "m": "Гора Трупов, Гидра, Степняк"
     }
   ]
 }

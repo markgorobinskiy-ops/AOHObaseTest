@@ -1,0 +1,19 @@
+{
+  "id": "undead/pograniche-yug/pogreb-deda-panasa-miniboss",
+  "name": "Погреб Деда Панаса (МиниБосс)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Доспех Ассасина",
+      "name": "Доспех Ассасина",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dospeh_Assasina.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "undead/pograniche-yug/pogreb-deda-panasa-miniboss"
+      ],
+      "m": "Прячущийся Убийца, Охрана Торговца"
+    }
+  ]
+}

@@ -264,6 +264,7 @@
       "rarity": "Особый",
       "img": "Perchatki_Vezunchika.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/uohatumh",
         "humans/amissvud",
         "orcs/solonchaki",
@@ -422,9 +423,10 @@
         "humans/kromelvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/derevnya-umalishennyh"
       ],
-      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий"
+      "m": "Зверь, Энт, Волк, Каратели, Медведь, Дикий Варг, Черные Варги, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Стражи Подземелий, Путник"
     },
     {
       "n": "Солнечный Орб",
@@ -479,10 +481,11 @@
       "locs": [
         "demons/uohatumh",
         "demons/utahatt",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов), Хранители Подземелий"
     },
     {
       "n": "Жезл Веселой Ящерицы",
@@ -551,7 +554,9 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
         "elves/montsilvar",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
@@ -560,7 +565,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь"
     },
     {
       "n": "Лиственная Туника",

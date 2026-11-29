@@ -45,7 +45,9 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
         "elves/montsilvar",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
@@ -54,7 +56,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь"
     },
     {
       "n": "Драконий Хвост",

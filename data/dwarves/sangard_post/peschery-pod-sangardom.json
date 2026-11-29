@@ -12,9 +12,10 @@
       "locs": [
         "dwarves/sangard_post/peschery-pod-sangardom",
         "humans/lok-tarian",
+        "humans/reyden",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост), Разбойники"
     },
     {
       "n": "Перчатки с Серебряными Шипами",
@@ -30,10 +31,11 @@
         "humans/amissvud",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
+        "humans/reyden",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны"
     },
     {
       "n": "Перстень Глубинного Ужаса",

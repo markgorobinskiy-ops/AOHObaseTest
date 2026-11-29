@@ -11,9 +11,10 @@
       "img": "Kap_Aloi_Streli.jpg",
       "locs": [
         "humans/korneyl/peschery",
+        "humans/reyden",
         "traders/dzheker-voryuga-karagvur-post"
       ],
-      "m": "Толпа Зомби, Джекер Ворюга (Карагвур Пост)"
+      "m": "Толпа Зомби, Джекер Ворюга (Карагвур Пост), Бешеные Черные Варги"
     },
     {
       "n": "Тисовый Колчан",
@@ -31,9 +32,10 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
+        "undead/derevnya-umalishennyh",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги)"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник"
     },
     {
       "n": "Колчан Тьмы",
@@ -60,9 +62,10 @@
       "locs": [
         "humans/korneyl/peschery",
         "traders/dzheker-voryuga-karagvur-post",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
       ],
-      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост), Эстер (Колдовской Остров)"
+      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост), Эстер (Колдовской Остров), Степняк"
     },
     {
       "n": "Матросский Колчан",

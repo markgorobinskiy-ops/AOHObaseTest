@@ -11,9 +11,10 @@
       "img": "Topor_Glubinnogo_Holoda.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "undead/loun-roks",
         "undead/topi"
       ],
-      "m": "Гора Трупов, Гидра"
+      "m": "Гора Трупов, Гидра, Степняк"
     },
     {
       "n": "Полумесяц",
@@ -187,10 +188,11 @@
       "img": "Palacheskiy_Sword.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров)"
+      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец"
     },
     {
       "n": "Шлем Слепого Ужаса",

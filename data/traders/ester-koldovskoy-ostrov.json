@@ -29,6 +29,7 @@
       "locs": [
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
+        "elves/lordeleyn",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/tannervill",
@@ -36,7 +37,7 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров)"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог"
     },
     {
       "n": "Красный Кафтан",
@@ -45,13 +46,14 @@
       "rarity": "Особый",
       "img": "Red_Kaftan.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "dwarves/medvezhiy-les",
         "elves/lordeleyn",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров)"
+      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров), Единорог"
     },
     {
       "n": "Проклятая Сарисса",
@@ -89,10 +91,11 @@
       "img": "Palacheskiy_Sword.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров)"
+      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец"
     },
     {
       "n": "Камзол с Кружевами",
@@ -318,7 +321,9 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
         "elves/montsilvar",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
@@ -327,7 +332,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь"
     },
     {
       "n": "Куртка Ворона",
@@ -517,10 +522,11 @@
       "rarity": "Особый",
       "img": "Gladius.jpg",
       "locs": [
+        "humans/reyden/forvud",
         "traders/ester-koldovskoy-ostrov",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Ужас Подземелий, Эстер (Колдовской Остров)"
+      "m": "Ужас Подземелий, Эстер (Колдовской Остров), Разбойники"
     },
     {
       "n": "Нагината Летящий Сокол",
@@ -541,9 +547,10 @@
       "rarity": "Особый",
       "img": "Korabella.png",
       "locs": [
+        "humans/pograniche_sever",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), Беглец"
     },
     {
       "n": "Сапоги из Кожи Варга",
@@ -602,9 +609,10 @@
       "locs": [
         "humans/korneyl/peschery",
         "traders/dzheker-voryuga-karagvur-post",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
       ],
-      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост), Эстер (Колдовской Остров)"
+      "m": "Толпа Скелетов, Толпы Скелетов, Джекер Ворюга (Карагвур Пост), Эстер (Колдовской Остров), Степняк"
     },
     {
       "n": "Змеиные Перчатки",
@@ -614,9 +622,10 @@
       "img": "Zmei_Perchatki.jpg",
       "locs": [
         "humans/korneyl/peschery",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
       ],
-      "m": "Толпа Скелетов, Послушник Тьмы, Толпа Зомби, Эстер (Колдовской Остров)"
+      "m": "Толпа Скелетов, Послушник Тьмы, Толпа Зомби, Эстер (Колдовской Остров), Степняк"
     },
     {
       "n": "Лук Мертвеца",

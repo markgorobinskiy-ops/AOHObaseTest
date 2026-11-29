@@ -260,6 +260,38 @@
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
+    },
+    {
+      "n": "Красный Кафтан",
+      "name": "Красный Кафтан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Red_Kaftan.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/medvezhiy-les",
+        "elves/lordeleyn",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров), Единорог"
+    },
+    {
+      "n": "Перчатки Везунчика",
+      "name": "Перчатки Везунчика",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Vezunchika.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "humans/amissvud",
+        "orcs/solonchaki",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Каратели, Волк, Злые Кочевники, Кабан, Эль Контрабандист (Тайник Контрабандистов)"
     }
   ]
 }

@@ -54,10 +54,11 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Страж Подземелий"
     },
     {
       "n": "Драконий Доспех",
@@ -82,9 +83,10 @@
       "locs": [
         "dwarves/sangard_post/peschery-pod-sangardom",
         "humans/lok-tarian",
+        "humans/reyden",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост), Разбойники"
     },
     {
       "n": "Шлем Слепого Ужаса",
@@ -105,6 +107,30 @@
       "r": "Особый",
       "rarity": "Особый",
       "img": "Shlem_S_Serebro_Grebnem.jpg",
+      "locs": [
+        "humans/lok-tarian"
+      ],
+      "m": "Холодное Железо"
+    },
+    {
+      "n": "Тяжелый Деревянный Щит",
+      "name": "Тяжелый Деревянный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tjajoliy_Derevo_Shield.jpg",
+      "locs": [
+        "humans/lok-tarian",
+        "humans/perekreste",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Злые Разбойники, Хитроусый Гринг (Карагвур Пост), Холодное Железо"
+    },
+    {
+      "n": "Шлем Великого Война",
+      "name": "Шлем Великого Война",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shlem_Velikogo_Voina.jpg",
       "locs": [
         "humans/lok-tarian"
       ],

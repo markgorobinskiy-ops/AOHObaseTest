@@ -14,6 +14,19 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Яростные Разбойники, Хранители Подземелий"
+    },
+    {
+      "n": "Гладиус",
+      "name": "Гладиус",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gladius.jpg",
+      "locs": [
+        "humans/reyden/forvud",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Ужас Подземелий, Эстер (Колдовской Остров), Разбойники"
     }
   ]
 }

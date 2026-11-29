@@ -52,10 +52,11 @@
         "humans/amissvud",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
+        "humans/reyden",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны"
     },
     {
       "n": "Отравленная Туника",
@@ -64,12 +65,13 @@
       "rarity": "Особый",
       "img": "Otravlennaja_Tunika.jpg",
       "locs": [
+        "demons/thahashsh",
         "elves/lordeleyn",
         "elves/montsilvar",
         "humans/hizhina-lesnika",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona"
       ],
-      "m": "Зверь, Волк, Бешенный Единорог"
+      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг"
     },
     {
       "n": "Перчатки Вечной Зимы",

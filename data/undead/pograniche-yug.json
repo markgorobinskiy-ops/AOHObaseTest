@@ -1,7 +1,13 @@
 {
   "id": "undead/pograniche-yug",
   "name": "Пограничье, Юг",
-  "sections": [],
+  "sections": [
+    {
+      "name": "Погреб Деда Панаса (МиниБосс)",
+      "id": "undead/pograniche-yug/pogreb-deda-panasa-miniboss",
+      "data": "data/undead/pograniche-yug/pogreb-deda-panasa-miniboss.json"
+    }
+  ],
   "items": [
     {
       "n": "Молот Бедствий",
@@ -11,12 +17,13 @@
       "img": "Molot_Bedstviy.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
         "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint",
         "undead/pograniche-yug"
       ],
-      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий"
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы"
     },
     {
       "n": "Медный Доспех",
@@ -54,10 +61,11 @@
       "img": "Fire_Dospeh.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "humans/reyden",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост)"
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники"
     }
   ]
 }

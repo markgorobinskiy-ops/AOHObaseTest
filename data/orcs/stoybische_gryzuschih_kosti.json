@@ -42,13 +42,14 @@
       "rarity": "Особый",
       "img": "Red_Kaftan.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "dwarves/medvezhiy-les",
         "elves/lordeleyn",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров)"
+      "m": "Бешенный Единорог, Варг, Медведь, Глядящий в Воду, Эстер (Колдовской Остров), Единорог"
     },
     {
       "n": "Перчатки с Топазами",
@@ -169,6 +170,7 @@
       "rarity": "Особый",
       "img": "Perchatki_Vezunchika.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "demons/uohatumh",
         "humans/amissvud",
         "orcs/solonchaki",

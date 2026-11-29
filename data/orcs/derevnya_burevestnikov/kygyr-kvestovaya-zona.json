@@ -47,12 +47,13 @@
       "rarity": "Особый",
       "img": "Otravlennaja_Tunika.jpg",
       "locs": [
+        "demons/thahashsh",
         "elves/lordeleyn",
         "elves/montsilvar",
         "humans/hizhina-lesnika",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona"
       ],
-      "m": "Зверь, Волк, Бешенный Единорог"
+      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг"
     },
     {
       "n": "Дьяволовы Стопы",
@@ -63,6 +64,7 @@
       "locs": [
         "demons/thahashsh",
         "dwarves/medvezhiy-les",
+        "elves/lordeleyn",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/tannervill",
@@ -70,7 +72,7 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров)"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог"
     },
     {
       "n": "Лиственная Туника",

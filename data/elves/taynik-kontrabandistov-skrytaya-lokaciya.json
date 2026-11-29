@@ -12,7 +12,9 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
         "elves/montsilvar",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
@@ -21,7 +23,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь"
     },
     {
       "n": "Искрящийся Орб",
@@ -216,10 +218,11 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Страж Подземелий"
     },
     {
       "n": "Драконий Доспех",
@@ -283,6 +286,31 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya"
       ],
       "m": "Охрана Торговца"
+    },
+    {
+      "n": "Каменная Коса",
+      "name": "Каменная Коса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamennaja_Kosa.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+      ],
+      "m": "Разбойники, Миссионеры, Охрана Торговца"
+    },
+    {
+      "n": "Доспех Ассасина",
+      "name": "Доспех Ассасина",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dospeh_Assasina.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "undead/pograniche-yug/pogreb-deda-panasa-miniboss"
+      ],
+      "m": "Прячущийся Убийца, Охрана Торговца"
     }
   ]
 }

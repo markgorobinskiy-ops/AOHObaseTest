@@ -80,10 +80,11 @@
       "locs": [
         "demons/uohatumh",
         "demons/utahatt",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Болотные Шаманы, Миссионеры, Викарии, Эль Контрабандист (Тайник Контрабандистов), Хранители Подземелий"
     },
     {
       "n": "Посох Тринадцати Врат",
@@ -269,9 +270,10 @@
       "img": "Topor_Glubinnogo_Holoda.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "undead/loun-roks",
         "undead/topi"
       ],
-      "m": "Гора Трупов, Гидра"
+      "m": "Гора Трупов, Гидра, Степняк"
     },
     {
       "n": "Радужный Жезл",

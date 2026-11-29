@@ -115,7 +115,8 @@
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "humans/amissvud",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера"
     },
@@ -188,6 +189,34 @@
         "traders/hitrousyy-gring-karagvur-post"
       ],
       "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы"
+    },
+    {
+      "n": "Молот Бедствий",
+      "name": "Молот Бедствий",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Bedstviy.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/medilanskoe_nagore/labirint",
+        "undead/pograniche-yug"
+      ],
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы"
+    },
+    {
+      "n": "Серебряный Лабрис",
+      "name": "Серебряный Лабрис",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Labris.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Павший Войн, Проклятые Големы"
     }
   ]
 }

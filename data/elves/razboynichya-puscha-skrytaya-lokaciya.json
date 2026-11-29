@@ -28,9 +28,10 @@
       "img": "Kamennaja_Kosa.jpg",
       "locs": [
         "demons/uohatumh",
-        "elves/razboynichya-puscha-skrytaya-lokaciya"
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
       ],
-      "m": "Разбойники, Миссионеры"
+      "m": "Разбойники, Миссионеры, Охрана Торговца"
     },
     {
       "n": "Лазурная Шляпа",
@@ -103,6 +104,19 @@
         "undead/topi"
       ],
       "m": "Миссионеры, Охрана Торговца, Утопленник, Гидра, Стражи Подземелий, Обитатель Разлома, Тень, Страж, Привратник, Разбойники, Минотавр"
+    },
+    {
+      "n": "Огненный Колчан",
+      "name": "Огненный Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Kolchan.jpg",
+      "locs": [
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/korneyl/peschery",
+        "humans/reyden"
+      ],
+      "m": "Толпа Зомби, Жестокие Демоны, Разбойники"
     }
   ]
 }

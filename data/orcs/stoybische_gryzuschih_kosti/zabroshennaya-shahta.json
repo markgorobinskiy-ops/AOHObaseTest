@@ -37,7 +37,9 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
         "elves/montsilvar",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
@@ -46,7 +48,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь"
     },
     {
       "n": "Палаческий Меч",
@@ -56,10 +58,11 @@
       "img": "Palacheskiy_Sword.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров)"
+      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец"
     },
     {
       "n": "Лазурная Шляпа",
@@ -159,7 +162,8 @@
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
         "humans/amissvud",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Страж, Зверь, Охрана, Энт, Дикий Варг, Дух, Проклятые Големы, Стражи Подземелий, Дух Огня, Питомец Эстера"
     },
@@ -241,9 +245,10 @@
       "img": "Malaja_Boevaja_Kosa.jpg",
       "locs": [
         "elves/lordeleyn",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Изгнанники, Стражи Подземелий"
+      "m": "Изгнанники, Стражи Подземелий, Боец"
     },
     {
       "n": "Тисовый Колчан",
@@ -261,9 +266,10 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
+        "undead/derevnya-umalishennyh",
         "undead/prud-utoplennikov"
       ],
-      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги)"
+      "m": "Каратели, Зверь, Энт, Утопленник, Минотавр, Тень, Страж, Привратник, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Охрана, Стражи Подземелий, Пещеры Наг (Наги), Паломник"
     },
     {
       "n": "Орочий Ятаган",
@@ -292,6 +298,34 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий"
+    },
+    {
+      "n": "Изумрудные Латы",
+      "name": "Изумрудные Латы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Izumrud_Lati.jpg",
+      "locs": [
+        "dwarves/kilmaat",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/lok-tarian",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Страж Подземелий"
+    },
+    {
+      "n": "Кусаригама",
+      "name": "Кусаригама",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kusarigama.jpg",
+      "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+      ],
+      "m": "Страж Подземелий"
     }
   ]
 }

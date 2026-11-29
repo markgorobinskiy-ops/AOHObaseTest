@@ -227,6 +227,91 @@
         "humans/reyden"
       ],
       "m": "Одержимые Разбойники"
+    },
+    {
+      "n": "Капюшон Алой Стрелы",
+      "name": "Капюшон Алой Стрелы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kap_Aloi_Streli.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "humans/reyden",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Толпа Зомби, Джекер Ворюга (Карагвур Пост), Бешеные Черные Варги"
+    },
+    {
+      "n": "Перчатки с Серебряными Шипами",
+      "name": "Перчатки с Серебряными Шипами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_s_Serebryannimi_Shipami.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "dwarves/sangard_post/peschery-pod-sangardom",
+        "elves/montsilvar",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "humans/hizhina-lesnika",
+        "humans/reyden",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "undead/nizhnee-boloto-skrytaya-lokaciya"
+      ],
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны"
+    },
+    {
+      "n": "Топор Болотного Гоблина",
+      "name": "Топор Болотного Гоблина",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Axe_Bolotniy_Goblin.jpg",
+      "locs": [
+        "dwarves/sangard_post/peschery-pod-sangardom",
+        "humans/lok-tarian",
+        "humans/reyden",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост), Разбойники"
+    },
+    {
+      "n": "Огненный Доспех",
+      "name": "Огненный Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Dospeh.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "humans/reyden",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
+      ],
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники"
+    },
+    {
+      "n": "Огненный Колчан",
+      "name": "Огненный Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Kolchan.jpg",
+      "locs": [
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/korneyl/peschery",
+        "humans/reyden"
+      ],
+      "m": "Толпа Зомби, Жестокие Демоны, Разбойники"
+    },
+    {
+      "n": "Молот Северян",
+      "name": "Молот Северян",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Severjan.jpg",
+      "locs": [
+        "humans/reyden"
+      ],
+      "m": "Разбойники"
     }
   ]
 }
