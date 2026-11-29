@@ -226,9 +226,10 @@
       "img": "Silver_Shield.png",
       "locs": [
         "elves/reniol",
+        "traders/dzheks-alleya-geroev",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Хитроусый Гринг (Карагвур Пост), Вандалы"
+      "m": "Хитроусый Гринг (Карагвур Пост), Вандалы, Джекс (Аллея Героев)"
     }
   ]
 }

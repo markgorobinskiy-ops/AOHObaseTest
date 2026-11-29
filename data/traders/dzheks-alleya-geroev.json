@@ -13,6 +13,19 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Серебряный Щит",
+      "name": "Серебряный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Silver_Shield.png",
+      "locs": [
+        "elves/reniol",
+        "traders/dzheks-alleya-geroev",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост), Вандалы, Джекс (Аллея Героев)"
     }
   ]
 }
