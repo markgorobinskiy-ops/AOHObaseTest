@@ -121,6 +121,17 @@
         "undead/leyk-villazh"
       ],
       "m": "Мёртвый Маг"
+    },
+    {
+      "n": "Жезл Морской Волны",
+      "name": "Жезл Морской Волны",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Morskoy_Volni.jpg",
+      "locs": [
+        "undead/leyk-villazh"
+      ],
+      "m": "Мёртвый Маг"
     }
   ]
 }
