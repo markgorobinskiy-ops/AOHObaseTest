@@ -163,6 +163,31 @@
   .qst-note { font-size:.85rem; font-style:italic; opacity:.85; margin:8px 0 4px;
     padding:8px 14px; border:1px dashed var(--accent); border-radius:10px; }
 
+  /* ——— Гайды ——— */
+  .g-meta { font-size:.85rem; opacity:.75; font-style:italic; }
+  .g-article { font-size:1.02rem; line-height:1.7; }
+  .g-article h2 { margin:22px 0 6px; }
+  .g-article h3 { font-variant:small-caps; margin:16px 0 6px; }
+  .g-article h4 { margin:14px 0 4px; }
+  .g-article p { margin:10px 0; }
+  .g-article a { color:var(--accent); }
+  .g-article code { background:rgba(0,0,0,.25); border:1px solid var(--accent);
+    border-radius:5px; padding:1px 6px; font-size:.92em; }
+  .g-img { max-width:100%; border:1px solid var(--accent); border-radius:10px;
+    margin:12px 0; display:block; }
+  .g-video { position:relative; padding-top:56.25%; margin:14px 0;
+    border:1px solid var(--accent); border-radius:10px; overflow:hidden; }
+  .g-video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .g-quote { border-left:4px solid var(--accent); padding:8px 16px; margin:12px 0;
+    opacity:.92; font-style:italic; background:rgba(0,0,0,.2);
+    border-radius:0 10px 10px 0; }
+  body[data-theme="humans"] .g-quote { background:rgba(0,0,0,.06); }
+  .g-tablewrap { overflow-x:auto; margin:12px 0; }
+  .g-table { width:100%; border-collapse:collapse; }
+  .g-table th, .g-table td { border:1px solid var(--accent); padding:6px 10px; text-align:left; }
+  .g-hr { border:0; height:1px; background:var(--accent); opacity:.5; margin:18px 0; }
+  .g-list { padding-left:24px; margin:10px 0; }
+
   /* ——— футер ——— */
   footer {
     border-top:1px solid var(--accent);
@@ -238,6 +263,7 @@
     <a href="#/" onclick="goTo('#/', event)">На главную</a>
     <a href="#/market" onclick="goTo('#/market', event)">Оркский Рынок</a>
     <a href="#/quests" onclick="goTo('#/quests', event)">Квестовые Боссы</a>
+    <a href="#/guides" onclick="goTo('#/guides', event)">Гайды</a>
   </div>
   <div class="f-note">Все права не очень защищены · Все предметы в открытом доступе · <span id="fyear"></span></div>
   <div class="f-note" style="margin-top:6px">Разработал: Марк (Маркусик, Маркуся) совместно с сообществом игры AOHO Revival</div>
@@ -910,6 +936,161 @@ async function renderQuests(app){
 }
 window.renderQuests = renderQuests;
 
+/* ——— Гайды: список + страницы статей (Markdown-движок) ——— */
+let GUIDES = null;
+async function loadGuides(){
+  if(GUIDES) return GUIDES;
+  const r = await fetch('guides.json?_=' + Date.now());
+  if(!r.ok) throw new Error('HTTP ' + r.status);
+  GUIDES = (await r.json()).guides || [];
+  return GUIDES;
+}
+
+function mdEsc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+function mdRender(src){
+  src = String(src).replace(/\r\n/g, '\n');
+  const L = src.split('\n');
+  const out = [];
+  let i = 0;
+  function inline(t){
+    t = mdEsc(t);
+    t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
+    t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    t = t.replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
+    t = t.replace(/!
+$$
+([^
+$$
+]*)\]$([^)]+)$/g, function(m, alt, p){
+      p = p.trim();
+      const u = /^https?:/.test(p) ? p : 'images/guides/' + p;
+      return '<img class="g-img" src="' + u + '" alt="' + alt + '">';
+    });
+    t = t.replace(/
+$$
+([^
+$$
+]+)\]$([^)]+)$/g, function(m, txt, u){
+      return '<a href="' + u + '"' + (/^https?:/.test(u) ? ' target="_blank"' : '') + '>' + txt + '</a>';
+    });
+    return t;
+  }
+  while(i < L.length){
+    const line = L[i];
+    if(!line.trim()){ i++; continue; }
+    /* видео: ссылка YouTube отдельной строкой */
+    const ytm = line.trim().match(/^https?:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/);
+    if(ytm){
+      out.push('<div class="g-video"><iframe src="https://www.youtube.com/embed/' + ytm[1]
+             + '" allowfullscreen loading="lazy"></iframe></div>');
+      i++; continue;
+    }
+    /* заголовки */
+    const h = line.match(/^(#{1,4})\s+(.*)$/);
+    if(h){
+      const lvl = h[1].length + 1; /* # -> h2, ## -> h3 ... */
+      out.push('<h' + lvl + '>' + inline(h[2]) + '</h' + lvl + '>');
+      i++; continue;
+    }
+    /* разделитель */
+    if(/^---+\s*$/.test(line)){ out.push('<hr class="g-hr">'); i++; continue; }
+    /* цитата */
+    if(/^>\s?/.test(line)){
+      const buf = [];
+      while(i < L.length && /^>\s?/.test(L[i])){ buf.push(L[i].replace(/^>\s?/, '')); i++; }
+      out.push('<blockquote class="g-quote">' + buf.map(inline).join('<br>') + '</blockquote>');
+      continue;
+    }
+    /* таблица */
+    if(/^\s*\|/.test(line)){
+      const rows = [];
+      while(i < L.length && /^\s*\|/.test(L[i])){ rows.push(L[i]); i++; }
+      let tbl = '<div class="g-tablewrap"><table class="g-table">';
+      rows.forEach((r, ri) => {
+        const cells = r.trim().replace(/^\||\|$/g, '').split('|').map(c => inline(c.trim()));
+        if(ri === 1 && cells.every(c => /^:?-{2,}:?$/.test(c))) return;
+        tbl += '<tr>' + cells.map(c => '<' + (ri === 0 ? 'th' : 'td') + '>' + c + '</' + (ri === 0 ? 'th' : 'td') + '>').join('') + '</tr>';
+      });
+      out.push(tbl + '</table></div>');
+      continue;
+    }
+    /* списки */
+    const isUl = /^\s*[-*]\s+/.test(line);
+    const isOl = /^\s*\d+[.)]\s+/.test(line);
+    if(isUl || isOl){
+      const buf = [];
+      while(i < L.length && (isOl ? /^\s*\d+[.)]\s+/.test(L[i]) : /^\s*[-*]\s+/.test(L[i]))){
+        buf.push(L[i].replace(isOl ? /^\s*\d+[.)]\s+/ : /^\s*[-*]\s+/, ''));
+        i++;
+      }
+      out.push('<' + (isOl ? 'ol' : 'ul') + ' class="g-list">'
+             + buf.map(x => '<li>' + inline(x) + '</li>').join('')
+             + '</' + (isOl ? 'ol' : 'ul') + '>');
+      continue;
+    }
+    /* абзац */
+    const buf = [line]; i++;
+    while(i < L.length && L[i].trim()
+      && !/^(#{1,4}\s|>|---+\s*$|\s*\||\s*[-*]\s|\s*\d+[.)]\s)/.test(L[i])
+      && !/^https?:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)/.test(L[i].trim())){
+      buf.push(L[i]); i++;
+    }
+    out.push('<p>' + buf.map(inline).join('<br>') + '</p>');
+  }
+  return out.join('\n');
+}
+
+async function renderGuides(app){
+  let list = [];
+  try { list = await loadGuides(); }
+  catch(e){
+    app.innerHTML = '<div class="placeholder">📚 Не удалось загрузить guides.json.</div>';
+    return;
+  }
+  list.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+  let html = '<a class="back" href="#/">← Все расы</a>'
+           + '<h2>📚 Гайды</h2>'
+           + '<div class="tagline">Статьи сообщества: механики, тактики, история мира</div>'
+           + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
+  if(!list.length){
+    html += '<div class="placeholder">📚 Статей пока нет.<br>Добавьте файл в папку guides/ и строку в guides.json.</div>';
+  } else {
+    list.forEach((g, k) => {
+      html += '<div class="card" style="animation-delay:' + (k * 0.06) + 's" onclick="location.hash=\'#/guide/' + esc(g.file) + '\'">'
+            + '<div class="title">' + esc(g.title) + '</div>'
+            + '<div class="meta">'
+            + [g.date, g.author, g.tags].filter(Boolean).map(esc).join(' · ')
+            + '</div></div>';
+    });
+  }
+  app.innerHTML = html;
+}
+
+async function renderGuide(app, file){
+  let list = [];
+  try { list = await loadGuides(); } catch(e){}
+  const meta = list.find(g => g.file === file) || {title: file};
+  let md = '';
+  try {
+    const r = await fetch('guides/' + file + '.md?_=' + Date.now());
+    if(!r.ok) throw new Error('HTTP ' + r.status);
+    md = await r.text();
+  } catch(e){
+    app.innerHTML = '<div class="placeholder">📄 Статья не найдена: guides/' + esc(file) + '.md</div>';
+    return;
+  }
+  app.innerHTML = '<a class="back" href="#/guides">← Все гайды</a>'
+                + '<h2>📖 ' + esc(meta.title) + '</h2>'
+                + '<div class="g-meta">'
+                + [meta.date, meta.author, meta.tags].filter(Boolean).map(esc).join(' · ')
+                + '</div>'
+                + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>'
+                + '<div class="g-article">' + mdRender(md) + '</div>';
+}
+window.renderGuides = renderGuides;
+window.renderGuide = renderGuide;
+
 /* ——— маршрутизация ——— */
 async function render(){
   const app = document.getElementById('app');
@@ -922,6 +1103,10 @@ async function render(){
 
   /* Квестовые Боссы — отдельная вкладка */
   if(kind === 'quests'){ await renderQuests(app); return; }
+
+  /* Гайды — отдельная вкладка */
+  if(kind === 'guides'){ await renderGuides(app); return; }
+  if(kind === 'guide'){ await renderGuide(app, parts.slice(1).join('/')); return; }
 
   /* главная: список рас (и раздел «Торговцы Айвейла», он в RACES как traders) */
   if(kind !== 'race' && kind !== 'loc'){
@@ -938,6 +1123,7 @@ async function render(){
     html += '<div class="mkt-float">'
           + '<button class="chip mkt-btn" style="font-size:1.1rem;padding:12px 26px" onclick="location.hash=\'#/market\'">⚔ Оркский Рынок</button>'
           + '<button class="chip mkt-btn" style="font-size:1.1rem;padding:12px 26px" onclick="location.hash=\'#/quests\'">🏆 Квестовые Боссы</button>'
+          + '<button class="chip mkt-btn" style="font-size:1.1rem;padding:12px 26px" onclick="location.hash=\'#/guides\'">📚 Гайды</button>'
           + '</div>';
     app.innerHTML = html;
     for(const id in RACES){
