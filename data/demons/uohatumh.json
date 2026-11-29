@@ -13,9 +13,10 @@
         "demons/uohatumh",
         "dwarves/garrgrin/razvaliny-tigbumortmara",
         "humans/kromelvud",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Каратели, Миссионеры, Древний, Черные Варги, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Каратели, Миссионеры, Древний, Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Белый Лук",
@@ -387,10 +388,11 @@
         "demons/uohatumh",
         "humans/sredinnoe-poberezhe",
         "orcs/solonchaki",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Сфера Шепотов",
@@ -473,9 +475,10 @@
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/chascha-duhov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий"
+      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Глаз Мантикоры",

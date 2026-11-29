@@ -16,10 +16,11 @@
         "humans/amissvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг, Кабан"
+      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг, Кабан, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Дьяволовы Стопы",
@@ -338,10 +339,11 @@
         "humans/amissvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь"
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Куртка Ворона",

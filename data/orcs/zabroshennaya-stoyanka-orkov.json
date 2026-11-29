@@ -191,6 +191,19 @@
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта, Труп"
+    },
+    {
+      "n": "Крикет",
+      "name": "Крикет",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kriket.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "orcs/zabroshennaya-stoyanka-orkov"
+      ],
+      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп"
     }
   ]
 }

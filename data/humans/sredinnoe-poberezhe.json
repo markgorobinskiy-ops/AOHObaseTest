@@ -60,6 +60,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/thahashsh",
+        "dwarves/medvezhiy-les",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
         "humans/hizhina-lesnika",
@@ -69,7 +70,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог, Медведь"
     },
     {
       "n": "Нефритовый Молот",
@@ -188,10 +189,11 @@
         "demons/uohatumh",
         "humans/sredinnoe-poberezhe",
         "orcs/solonchaki",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Амулет Боевого Мага",

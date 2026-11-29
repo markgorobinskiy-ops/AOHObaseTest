@@ -88,6 +88,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/thahashsh",
+        "dwarves/medvezhiy-les",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
         "humans/hizhina-lesnika",
@@ -97,7 +98,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог, Медведь"
     },
     {
       "n": "Кровавые Перчатки",

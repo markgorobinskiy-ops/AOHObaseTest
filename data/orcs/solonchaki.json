@@ -16,10 +16,11 @@
         "humans/amissvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг, Кабан"
+      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг, Кабан, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Льдистый Капюшон",
@@ -54,10 +55,11 @@
         "demons/uohatumh",
         "humans/sredinnoe-poberezhe",
         "orcs/solonchaki",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Кровавые Перчатки",

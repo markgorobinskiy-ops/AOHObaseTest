@@ -16,10 +16,11 @@
         "humans/amissvud",
         "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг, Кабан"
+      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг, Кабан, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Меховые Перчатки",
@@ -33,10 +34,11 @@
         "demons/uohatumh",
         "humans/sredinnoe-poberezhe",
         "orcs/solonchaki",
+        "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Шляпа Первого Ордена",
@@ -214,9 +216,10 @@
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/chascha-duhov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий"
+      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий, Джекер Ворюга (Карагвур Пост)"
     },
     {
       "n": "Гоблинский Лук",
@@ -408,6 +411,7 @@
       "locs": [
         "demons/podzemele-marinii",
         "demons/thahashsh",
+        "dwarves/medvezhiy-les",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/amissvud",
         "humans/hizhina-lesnika",
@@ -417,7 +421,7 @@
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг, Разбойники, Единорог, Медведь"
     },
     {
       "n": "Камзол Придворного",

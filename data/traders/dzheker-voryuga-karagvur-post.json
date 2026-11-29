@@ -166,6 +166,135 @@
         "traders/dzheker-voryuga-karagvur-post"
       ],
       "m": "Джекер Ворюга (Карагвур Пост), Страж Подземелий"
+    },
+    {
+      "n": "Лук-Призрак",
+      "name": "Лук-Призрак",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "luk_prizrak.png",
+      "locs": [
+        "demons/uohatumh",
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "humans/kromelvud",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Каратели, Миссионеры, Древний, Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Перчатки Архимага",
+      "name": "Перчатки Архимага",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Archmage.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "dwarves/yuzhnyy_pik",
+        "humans/amissvud",
+        "orcs/solonchaki",
+        "orcs/stoybische_gryzuschih_kosti",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Волк, Злые Кочевники, Горный Кабан, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Дикий Варг, Кабан, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Меховые Перчатки",
+      "name": "Меховые Перчатки",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Meh_Perchatki.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "demons/uohatumh",
+        "humans/sredinnoe-poberezhe",
+        "orcs/solonchaki",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Медведь, Цербер, Дикий Варг, Злые Кочевники, Снеговик, Аскер, Каратели, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Зелёный Капюшон",
+      "name": "Зелёный Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Green_Cap.jpg",
+      "locs": [
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Дикий Цербер, Минотавр, Питомец Эстера, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Перчатки Саламандры",
+      "name": "Перчатки Саламандры",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Salamandri.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
+        "elves/montsilvar",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Драконий Хвост",
+      "name": "Драконий Хвост",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dragon_Hvost.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/derevnya-umalishennyh"
+      ],
+      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Керамический Лук",
+      "name": "Керамический Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Keramika_Bow.png",
+      "locs": [
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Сеющий Ужас",
+      "name": "Сеющий Ужас",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Seyjushiy_Ujas.png",
+      "locs": [
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Джекер Ворюга (Карагвур Пост)"
     }
   ]
 }
