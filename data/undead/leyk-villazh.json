@@ -44,9 +44,10 @@
       "img": "Kopjo_Triaria.jpg",
       "locs": [
         "humans/perekreste",
+        "traders/esfir-prytkie-palchiki",
         "undead/leyk-villazh"
       ],
-      "m": "Свирепые Орки, Страж Моста"
+      "m": "Свирепые Орки, Страж Моста, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Копьё Милосердия",
@@ -104,10 +105,11 @@
       "rarity": "Особый",
       "img": "Jezl_Semi_Lun.jpg",
       "locs": [
+        "elves/reniol",
         "humans/korneyl/peschery",
         "undead/leyk-villazh"
       ],
-      "m": "Послушники Тьмы, Мёртвый Епископ"
+      "m": "Послушники Тьмы, Мёртвый Епископ, Безумные Монахи"
     },
     {
       "n": "Посох Лесных Друзей",

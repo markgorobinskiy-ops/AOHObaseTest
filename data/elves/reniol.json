@@ -156,6 +156,79 @@
         "elves/reniol"
       ],
       "m": "Рениоль"
+    },
+    {
+      "n": "Колчан Скорости",
+      "name": "Колчан Скорости",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kolchan_Skorosti.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "dwarves/hvoynik-rognevalda-skrytaya-lokaciya",
+        "dwarves/malye-tonneli",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/yuzhnyy_pik",
+        "elves/reniol",
+        "orcs/derevnya_burevestnikov/peschera-golemov",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/prud-utoplennikov",
+        "undead/topi"
+      ],
+      "m": "Страж, Бес, Големы, Проклятые Големы, Глядящий в Воду, Голем, Гидра, Утопленники, Хранители Подземелий, Пещеры Наг (Наги), Цербер Тени, Проклятый Энт"
+    },
+    {
+      "n": "Жезл Семи Лун",
+      "name": "Жезл Семи Лун",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Semi_Lun.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery",
+        "undead/leyk-villazh"
+      ],
+      "m": "Послушники Тьмы, Мёртвый Епископ, Безумные Монахи"
+    },
+    {
+      "n": "Перстень Ловкого Бойца",
+      "name": "Перстень Ловкого Бойца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perst_Lovkogo_Boica.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Толпа Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Проклятый Энт"
+    },
+    {
+      "n": "Око Грозы",
+      "name": "Око Грозы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Oko_Grozi.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/reniol",
+        "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera"
+      ],
+      "m": "Снеговик, Мёртвый Рудокоп, Оникс, Одержимые"
+    },
+    {
+      "n": "Серебряный Щит",
+      "name": "Серебряный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Silver_Shield.png",
+      "locs": [
+        "elves/reniol",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост), Вандалы"
     }
   ]
 }

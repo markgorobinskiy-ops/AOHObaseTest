@@ -48,9 +48,10 @@
       "img": "Korabella.png",
       "locs": [
         "humans/pograniche_sever",
+        "traders/esfir-prytkie-palchiki",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров), Беглец"
+      "m": "Эстер (Колдовской Остров), Беглец, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Серебряный Доспех",

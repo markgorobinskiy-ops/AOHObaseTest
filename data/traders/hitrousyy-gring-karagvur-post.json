@@ -71,10 +71,11 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "humans/reyden",
+        "traders/esfir-prytkie-palchiki",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники"
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Шлем Слепого Ужаса",
@@ -141,9 +142,35 @@
       "rarity": "Особый",
       "img": "Silver_Shield.png",
       "locs": [
+        "elves/reniol",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Хитроусый Гринг (Карагвур Пост)"
+      "m": "Хитроусый Гринг (Карагвур Пост), Вандалы"
+    },
+    {
+      "n": "Грозовые Сапоги",
+      "name": "Грозовые Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Groza_Sapog.jpg",
+      "locs": [
+        "humans/korneyl",
+        "humans/reyden",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост)"
+    },
+    {
+      "n": "Ледяной Камзол",
+      "name": "Ледяной Камзол",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ledjanoi_Kamzol.png",
+      "locs": [
+        "traders/esfir-prytkie-palchiki",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Хитроусый Гринг (Карагвур Пост)"
     }
   ]
 }

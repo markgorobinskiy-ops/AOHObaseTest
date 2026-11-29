@@ -87,9 +87,10 @@
       "img": "Kopjo_Triaria.jpg",
       "locs": [
         "humans/perekreste",
+        "traders/esfir-prytkie-palchiki",
         "undead/leyk-villazh"
       ],
-      "m": "Свирепые Орки, Страж Моста"
+      "m": "Свирепые Орки, Страж Моста, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Гвардейская Сабля",

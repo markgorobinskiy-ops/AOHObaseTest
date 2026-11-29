@@ -129,10 +129,11 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "humans/reyden",
+        "traders/esfir-prytkie-palchiki",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники"
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Инеевая Кираса",
@@ -217,7 +218,7 @@
         "dwarves/bolshoy-razlom",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Обитатель Разлома, Хранители Подземелий"
+      "m": "Обитатель Разлома, Хранители Подземелий, Стражи Подземелий"
     },
     {
       "n": "Перчатки Саламандры",

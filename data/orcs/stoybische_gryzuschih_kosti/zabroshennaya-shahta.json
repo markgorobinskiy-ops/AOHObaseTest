@@ -125,11 +125,12 @@
         "elves/nael_tae",
         "humans/amissvud",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/medilanskoe_nagore/labirint/logovo-minotavra",
         "undead/topi"
       ],
-      "m": "Дух Огня, Страж, Привратник, Труп, Гидра, Энт, Изгнанники, Стражи Подземелий, Загубленная Душа, Зверь, Дикие Пегасы"
+      "m": "Дух Огня, Страж, Привратник, Труп, Гидра, Энт, Изгнанники, Стражи Подземелий, Загубленная Душа, Зверь, Дикие Пегасы, Хранители Подземелий"
     },
     {
       "n": "Искрящийся Орб",
@@ -185,9 +186,10 @@
         "dwarves/malye-tonneli",
         "elves/lordeleyn",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/esfir-prytkie-palchiki",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Проклятые Големы, Стражи Подземелий, Изгнанники"
+      "m": "Утопленник, Проклятые Големы, Стражи Подземелий, Изгнанники, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Матросский Колчан",
@@ -387,6 +389,25 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
       "m": "Сын Йорндерна, Глядящий в Воду, Охрана Торговца, Страж Подземелий, Изгнанники"
+    },
+    {
+      "n": "Белый Шар",
+      "name": "Белый Шар",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Beliy_Shar.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "dwarves/hvoynik-rognevalda-skrytaya-lokaciya",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/nizhnee-boloto-skrytaya-lokaciya",
+        "undead/topi"
+      ],
+      "m": "Тень, Мёртвый Рудокоп, Проклятые Големы, Голем, Дух Огня, Болотные Шаманы, Эль Контрабандист (Тайник Контрабандистов), Тролль, Стражи Подземелий"
     }
   ]
 }

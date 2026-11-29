@@ -19,10 +19,11 @@
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
         "humans/reyden",
+        "humans/tannervill",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны, Вепрь"
     },
     {
       "n": "Зелёный Капюшон",
@@ -193,10 +194,11 @@
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
+      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца, Стражи Подземелий"
     },
     {
       "n": "Перчатки с Топазами",
@@ -322,6 +324,25 @@
         "undead/topi"
       ],
       "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени, Минотавр"
+    },
+    {
+      "n": "Кровавая Туника",
+      "name": "Кровавая Туника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Krovavaja_Tunika.jpg",
+      "locs": [
+        "dwarves/yuzhnyy_pik",
+        "elves/lordeleyn",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/reyden",
+        "humans/tannervill",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду, Варг, Эсфирь Прыткие Пальчики (Карагвур Пост), Горный Кабан, Минотавр, Цербер Тени"
     }
   ]
 }

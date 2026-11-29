@@ -100,9 +100,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "humans/reyden",
-        "orcs/dolina-volchih-klykov-skrytaya-lokaciya"
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Злые Разбойники, Холодное Железо, Воевода, Охрана Торговца"
+      "m": "Злые Разбойники, Холодное Железо, Воевода, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Орб Сияния",
@@ -173,9 +174,10 @@
       "img": "Groza_Sapog.jpg",
       "locs": [
         "humans/korneyl",
-        "humans/reyden"
+        "humans/reyden",
+        "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги"
+      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Кровавая Туника",
@@ -186,6 +188,7 @@
       "locs": [
         "dwarves/yuzhnyy_pik",
         "elves/lordeleyn",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/reyden",
         "humans/tannervill",
@@ -193,7 +196,7 @@
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду, Варг, Эсфирь Прыткие Пальчики (Карагвур Пост), Горный Кабан"
+      "m": "Разбойники, Вепрь, Бешенные Черные Варги, Изгнанники, Глядящий в Воду, Варг, Эсфирь Прыткие Пальчики (Карагвур Пост), Горный Кабан, Минотавр, Цербер Тени"
     },
     {
       "n": "Вулканический Молот",
@@ -262,10 +265,11 @@
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
         "humans/reyden",
+        "humans/tannervill",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны, Вепрь"
     },
     {
       "n": "Топор Болотного Гоблина",
@@ -290,10 +294,11 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "humans/reyden",
+        "traders/esfir-prytkie-palchiki",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники"
+      "m": "Обитатель Разлома, Злой Пограничник, Хитроусый Гринг (Карагвур Пост), Злые Разбойники, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Огненный Колчан",

@@ -44,9 +44,10 @@
       "img": "Groza_Sapog.jpg",
       "locs": [
         "humans/korneyl",
-        "humans/reyden"
+        "humans/reyden",
+        "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги"
+      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост)"
     },
     {
       "n": "Жемчужный Кафтан",

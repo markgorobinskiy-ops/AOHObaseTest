@@ -244,9 +244,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian",
         "humans/reyden",
-        "orcs/dolina-volchih-klykov-skrytaya-lokaciya"
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Злые Разбойники, Холодное Железо, Воевода, Охрана Торговца"
+      "m": "Злые Разбойники, Холодное Железо, Воевода, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Радужный Жезл",
@@ -362,10 +363,11 @@
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
+      "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца, Стражи Подземелий"
     }
   ]
 }

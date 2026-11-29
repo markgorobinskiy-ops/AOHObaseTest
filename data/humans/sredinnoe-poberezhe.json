@@ -105,10 +105,11 @@
       "img": "Oko_Grozi.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/reniol",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera"
       ],
-      "m": "Снеговик, Мёртвый Рудокоп, Оникс"
+      "m": "Снеговик, Мёртвый Рудокоп, Оникс, Одержимые"
     },
     {
       "n": "Полумесяц",

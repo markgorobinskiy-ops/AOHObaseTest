@@ -280,10 +280,11 @@
       "rarity": "Особый",
       "img": "Keramika_Bow.png",
       "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост)"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий"
     },
     {
       "n": "Сеющий Ужас",

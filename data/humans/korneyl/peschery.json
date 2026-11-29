@@ -204,10 +204,11 @@
       "rarity": "Особый",
       "img": "Jezl_Semi_Lun.jpg",
       "locs": [
+        "elves/reniol",
         "humans/korneyl/peschery",
         "undead/leyk-villazh"
       ],
-      "m": "Послушники Тьмы, Мёртвый Епископ"
+      "m": "Послушники Тьмы, Мёртвый Епископ, Безумные Монахи"
     },
     {
       "n": "Перстень Ловкого Бойца",
@@ -216,10 +217,11 @@
       "rarity": "Особый",
       "img": "Perst_Lovkogo_Boica.jpg",
       "locs": [
+        "elves/reniol",
         "humans/korneyl/peschery",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Толпа Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Толпа Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Проклятый Энт"
     },
     {
       "n": "Мизерикорд",
