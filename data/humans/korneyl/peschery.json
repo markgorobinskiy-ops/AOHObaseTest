@@ -603,6 +603,17 @@
         "humans/korneyl/peschery"
       ],
       "m": "Толпа Зомби"
+    },
+    {
+      "n": "Посох Южного Ветра",
+      "name": "Посох Южного Ветра",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_Jug_Vetra.jpg",
+      "locs": [
+        "humans/korneyl/peschery"
+      ],
+      "m": "Послушники Смерти"
     }
   ]
 }
