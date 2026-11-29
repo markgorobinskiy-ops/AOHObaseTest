@@ -147,6 +147,18 @@
         "traders/esfir-prytkie-palchiki"
       ],
       "m": "Дикий Цербер, Минотавр, Питомец Эстера, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Перчатки Метателя Молний",
+      "name": "Перчатки Метателя Молний",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glowes_Metatelja_Molniy.jpg",
+      "locs": [
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda"
+      ],
+      "m": "Дикий Цербер, Питомец Эстера"
     }
   ]
 }
