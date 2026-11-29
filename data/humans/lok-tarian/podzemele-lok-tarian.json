@@ -218,6 +218,20 @@
         "humans/rodnik-siverhell-portalnaya-zona"
       ],
       "m": "Гора Трупов, Охрана Родника"
+    },
+    {
+      "n": "Волчий Шлем",
+      "name": "Волчий Шлем",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Volk_Shlem.jpg",
+      "locs": [
+        "dwarves/ubezhische-zortana",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "undead/loun-roks",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Заблудший, Степняк, Охрана, Гора Трупов"
     }
   ]
 }

@@ -123,6 +123,32 @@
         "humans/perekreste"
       ],
       "m": "Свирепые Орки"
+    },
+    {
+      "n": "Эльфийские Перчатки",
+      "name": "Эльфийские Перчатки",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Elf_Perchatki.jpg",
+      "locs": [
+        "humans/korneyl/peschery-vargov",
+        "humans/perekreste",
+        "orcs/orochya_step"
+      ],
+      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора"
+    },
+    {
+      "n": "Жемчужный Кафтан",
+      "name": "Жемчужный Кафтан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jem_Koftan.jpg",
+      "locs": [
+        "humans/korneyl",
+        "humans/perekreste",
+        "orcs/orochiy_trakt"
+      ],
+      "m": "Голодные Варги, Варг из Чащи, Кровожадные Вепри, Матерые Варги"
     }
   ]
 }

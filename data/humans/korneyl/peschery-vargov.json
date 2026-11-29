@@ -36,9 +36,10 @@
       "locs": [
         "dwarves/dvarfhill_post",
         "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
         "humans/korneyl/peschery-vargov"
       ],
-      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои"
+      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов"
     },
     {
       "n": "Теневой Капюшон",
@@ -52,6 +53,19 @@
         "traders/dzheker-voryuga-karagvur-post"
       ],
       "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост)"
+    },
+    {
+      "n": "Эльфийские Перчатки",
+      "name": "Эльфийские Перчатки",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Elf_Perchatki.jpg",
+      "locs": [
+        "humans/korneyl/peschery-vargov",
+        "humans/perekreste",
+        "orcs/orochya_step"
+      ],
+      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора"
     }
   ]
 }

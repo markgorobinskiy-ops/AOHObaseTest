@@ -52,12 +52,13 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
+        "elves/nael_tae",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
         "traders/dzheker-voryuga-karagvur-post"
       ],
-      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост)"
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост), Дикие Пегасы"
     },
     {
       "n": "Лазурная Шляпа",
@@ -105,10 +106,11 @@
         "elves/montsilvar",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov"
       ],
-      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня"
+      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня, Страж Подземелий"
     },
     {
       "n": "Колчан из Рога",

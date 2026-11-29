@@ -24,6 +24,7 @@
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/topi"
       ],
       "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра"
@@ -102,10 +103,12 @@
       "img": "Stilet_Ubici.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/lordeleyn",
+        "humans/kromelvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Мёртвый Рудокоп, Стражи Подземелий, Глядящий в Воду"
+      "m": "Мёртвый Рудокоп, Стражи Подземелий, Глядящий в Воду, Изгнанники, Черные Варги"
     },
     {
       "n": "Колчан Аристократа",
@@ -193,12 +196,13 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
+        "elves/nael_tae",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
         "traders/dzheker-voryuga-karagvur-post"
       ],
-      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост)"
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост), Дикие Пегасы"
     },
     {
       "n": "Ледяной Панцирь",
@@ -311,10 +315,11 @@
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Страж Подземелий"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий"
     },
     {
       "n": "Кусаригама",
@@ -326,6 +331,37 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
       "m": "Страж Подземелий"
+    },
+    {
+      "n": "Серебряный Желудь",
+      "name": "Серебряный Желудь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Jolud.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/montsilvar",
+        "elves/nael_tae",
+        "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня, Страж Подземелий"
+    },
+    {
+      "n": "Лук Морского Народа",
+      "name": "Лук Морского Народа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Bow_Sea_Human.png",
+      "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Джекер Ворюга (Карагвур Пост), Страж Подземелий"
     }
   ]
 }

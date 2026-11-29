@@ -15,9 +15,10 @@
       "rarity": "Особый",
       "img": "Serebro_Lorika.jpg",
       "locs": [
-        "elves/reniol"
+        "elves/reniol",
+        "humans/korneyl/peschery"
       ],
-      "m": "Злодеи"
+      "m": "Злодеи, Толпы Скелетов"
     },
     {
       "n": "Шляпа Мастера",
@@ -88,9 +89,10 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/reniol",
         "humans/sredinnoe-poberezhe",
+        "orcs/solonchaki",
         "traders/dzheker-voryuga-karagvur-post"
       ],
-      "m": "Тень, Страж, Привратник, Снеговик, Безумные Грифоны, Джекер Ворюга (Карагвур Пост)"
+      "m": "Тень, Страж, Привратник, Снеговик, Безумные Грифоны, Джекер Ворюга (Карагвур Пост), Злые Кочевники"
     },
     {
       "n": "Поющий Клинок",

@@ -156,17 +156,20 @@
       "rarity": "Особый",
       "img": "Perchatki_Vechnoi_Zimi.jpg",
       "locs": [
+        "demons/khoraat",
         "demons/podzemele-marinii",
         "demons/thahashsh",
         "demons/uohatumh",
+        "dwarves/koldstoun-post",
         "elves/montsilvar",
         "humans/amissvud",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
         "humans/kromelvud",
-        "orcs/stoybische_gryzuschih_kosti"
+        "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_hodyaschih_po_ognyu"
       ],
-      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес"
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь"
     },
     {
       "n": "Перчатки Везунчика",
@@ -298,9 +301,10 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "humans/amissvud"
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Викарии, Страж, Привратник, Бес, Дух Огня, Охрана Торговца, Минотавр, Миссионеры, Энт"
+      "m": "Викарии, Страж, Привратник, Бес, Дух Огня, Охрана Торговца, Минотавр, Миссионеры, Энт, Пещеры Наг (Наги)"
     },
     {
       "n": "Посох Лиса",
@@ -378,6 +382,7 @@
       "rarity": "Особый",
       "img": "Sphere_Shopot.jpg",
       "locs": [
+        "demons/khoraat",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "humans/amissvud",
@@ -386,7 +391,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада"
     },
     {
       "n": "Жезл Часовщика",
@@ -397,10 +402,11 @@
       "locs": [
         "demons/ashtumh",
         "demons/uohatumh",
+        "dwarves/malye-tonneli",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры"
+      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны"
     },
     {
       "n": "Гоблинский Лук",
@@ -435,6 +441,20 @@
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
       "m": "Энт, Дикий Варг, Дикий Кабан, Вепрь, Кабан, Болотник, Грифоны, Единорог, Питомец Эстера, Эль Контрабандист (Тайник Контрабандистов), Каратели"
+    },
+    {
+      "n": "Драконий Хвост",
+      "name": "Драконий Хвост",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dragon_Hvost.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "undead/derevnya-umalishennyh"
+      ],
+      "m": "Бандит, Дух, Дух Источника, Каратели"
     }
   ]
 }

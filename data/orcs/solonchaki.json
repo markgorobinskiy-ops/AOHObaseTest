@@ -34,9 +34,10 @@
         "elves/montsilvar",
         "humans/kromelvud",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "orcs/stoybische_hodyaschih_po_ognyu"
       ],
-      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг"
+      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан"
     },
     {
       "n": "Меховые Перчатки",
@@ -125,6 +126,21 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Страж Лабиринта, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Каменный Нож",
+      "name": "Каменный Нож",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamen_Noj.jpg",
+      "locs": [
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/reniol",
+        "humans/sredinnoe-poberezhe",
+        "orcs/solonchaki",
+        "traders/dzheker-voryuga-karagvur-post"
+      ],
+      "m": "Тень, Страж, Привратник, Снеговик, Безумные Грифоны, Джекер Ворюга (Карагвур Пост), Злые Кочевники"
     }
   ]
 }

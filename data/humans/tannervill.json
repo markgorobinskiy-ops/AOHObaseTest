@@ -70,9 +70,10 @@
         "humans/sredinnoe-poberezhe",
         "humans/tannervill",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг"
     },
     {
       "n": "Дьяволовы Стопы",
@@ -91,7 +92,7 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени"
     },
     {
       "n": "Кровавая Туника",
@@ -120,10 +121,11 @@
         "dwarves/yuzhnyy_pik",
         "humans/amissvud",
         "humans/tannervill",
+        "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан"
     }
   ]
 }

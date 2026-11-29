@@ -45,9 +45,10 @@
       "rarity": "Особый",
       "img": "Sphere_ABS.jpg",
       "locs": [
+        "humans/korneyl",
         "humans/korneyl/peschery"
       ],
-      "m": "Послушник Тьмы, Банда Скелетов, Толпы Скелетов"
+      "m": "Послушник Тьмы, Банда Скелетов, Толпы Скелетов, Толпа Зомби"
     },
     {
       "n": "Перстень Глубинного Ужаса",
@@ -168,10 +169,11 @@
       "rarity": "Особый",
       "img": "Molot_Groma.jpg",
       "locs": [
+        "humans/korneyl",
         "humans/korneyl/peschery",
         "humans/reyden"
       ],
-      "m": "Свежие Зомби, Одержимые Разбойники"
+      "m": "Свежие Зомби, Одержимые Разбойники, Толпа Зомби"
     },
     {
       "n": "Жезл Кровопролития",
@@ -399,7 +401,7 @@
         "elves/ilvir",
         "humans/korneyl/peschery"
       ],
-      "m": "Древний Каменный Голем, Древние Зомби"
+      "m": "Древний Каменный Голем, Древние Зомби,Толпы Скелетов"
     },
     {
       "n": "Амулет Ослепляющей Скорости",
@@ -512,6 +514,90 @@
         "humans/reyden"
       ],
       "m": "Толпа Зомби, Жестокие Демоны, Разбойники"
+    },
+    {
+      "n": "Серебряная Лорика",
+      "name": "Серебряная Лорика",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Lorika.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery"
+      ],
+      "m": "Злодеи, Толпы Скелетов"
+    },
+    {
+      "n": "Ореховая Шляпа",
+      "name": "Ореховая Шляпа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Oreh_Shljapa.jpg",
+      "locs": [
+        "elves/ilvir",
+        "humans/korneyl",
+        "humans/korneyl/peschery"
+      ],
+      "m": "Древний Каменный Голем, Толпа Зомби, Толпы Скелетов"
+    },
+    {
+      "n": "Перчатки из Рыбьей Чешуи",
+      "name": "Перчатки из Рыбьей Чешуи",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fish_Glowes.jpg",
+      "locs": [
+        "dwarves/dvarfhill_post",
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "humans/korneyl/peschery-vargov"
+      ],
+      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов"
+    },
+    {
+      "n": "Жезл Изумрудной Розы",
+      "name": "Жезл Изумрудной Розы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Izumrudnoi_Rozi.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "orcs/orochiy_trakt/peschery-orkov"
+      ],
+      "m": "Пещерные Шаманы, Послушники Тьмы"
+    },
+    {
+      "n": "Шаманская Палица",
+      "name": "Шаманская Палица",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shaman_Palica.jpg",
+      "locs": [
+        "humans/korneyl/peschery"
+      ],
+      "m": "Послушники Тьмы"
+    },
+    {
+      "n": "Кольцо Зоркого Лучника",
+      "name": "Кольцо Зоркого Лучника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ring_Archer.jpg",
+      "locs": [
+        "humans/korneyl/peschery"
+      ],
+      "m": "Толпа Зомби"
+    },
+    {
+      "n": "Сапфировый Амулет",
+      "name": "Сапфировый Амулет",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sapfir_Amulet.jpg",
+      "locs": [
+        "humans/korneyl/peschery"
+      ],
+      "m": "Толпа Зомби"
     }
   ]
 }

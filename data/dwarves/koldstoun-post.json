@@ -40,9 +40,10 @@
         "elves/montsilvar",
         "humans/kromelvud",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "orcs/stoybische_hodyaschih_po_ognyu"
       ],
-      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг"
+      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан"
     },
     {
       "n": "Капюшон Подлеца",
@@ -61,9 +62,32 @@
         "humans/amissvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
+    },
+    {
+      "n": "Перчатки Вечной Зимы",
+      "name": "Перчатки Вечной Зимы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Vechnoi_Zimi.jpg",
+      "locs": [
+        "demons/khoraat",
+        "demons/podzemele-marinii",
+        "demons/thahashsh",
+        "demons/uohatumh",
+        "dwarves/koldstoun-post",
+        "elves/montsilvar",
+        "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "humans/hizhina-lesnika",
+        "humans/kromelvud",
+        "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_hodyaschih_po_ognyu"
+      ],
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь"
     }
   ]
 }

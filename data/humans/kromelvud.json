@@ -10,17 +10,20 @@
       "rarity": "Особый",
       "img": "Perchatki_Vechnoi_Zimi.jpg",
       "locs": [
+        "demons/khoraat",
         "demons/podzemele-marinii",
         "demons/thahashsh",
         "demons/uohatumh",
+        "dwarves/koldstoun-post",
         "elves/montsilvar",
         "humans/amissvud",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/hizhina-lesnika",
         "humans/kromelvud",
-        "orcs/stoybische_gryzuschih_kosti"
+        "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_hodyaschih_po_ognyu"
       ],
-      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес"
+      "m": "Энт, Волк, Варг Гримгольда, Дикий Варг, Каратели, Черные Варги, Зверь, Кабан, Энт, Бес, Исчадие Ада, Медведь"
     },
     {
       "n": "Пернатые Перчатки",
@@ -58,6 +61,7 @@
         "humans/kromelvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
@@ -126,9 +130,10 @@
         "elves/montsilvar",
         "humans/kromelvud",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "orcs/stoybische_hodyaschih_po_ognyu"
       ],
-      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг"
+      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан"
     },
     {
       "n": "Огненный Кинжал",
@@ -150,10 +155,26 @@
       "rarity": "Особый",
       "img": "Sultarim_Bow.jpg",
       "locs": [
+        "elves/lordeleyn",
         "humans/kromelvud",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Изгнанники"
+    },
+    {
+      "n": "Стилет Убийцы",
+      "name": "Стилет Убийцы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Stilet_Ubici.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/lordeleyn",
+        "humans/kromelvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+      ],
+      "m": "Мёртвый Рудокоп, Стражи Подземелий, Глядящий в Воду, Изгнанники, Черные Варги"
     }
   ]
 }

@@ -90,6 +90,7 @@
         "humans/amissvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Страж Вулкана, Варг, Энт, Дикий Цербер, Минотавр, Дикий Варг, Зверь, Бешенные Единороги, Белокрылый, Хранители Лабиринта, Глядящий в Воду, Медведь, Волк"
@@ -141,9 +142,10 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "humans/amissvud"
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Викарии, Страж, Привратник, Бес, Дух Огня, Охрана Торговца, Минотавр, Миссионеры, Энт"
+      "m": "Викарии, Страж, Привратник, Бес, Дух Огня, Охрана Торговца, Минотавр, Миссионеры, Энт, Пещеры Наг (Наги)"
     },
     {
       "n": "Дьяволовы Стопы",
@@ -162,7 +164,7 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени"
     },
     {
       "n": "Малахитовая Сфера",
@@ -201,6 +203,7 @@
         "humans/kromelvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"

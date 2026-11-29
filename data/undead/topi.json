@@ -61,6 +61,7 @@
       "locs": [
         "demons/ashtumh",
         "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "humans/amissvud",
@@ -69,7 +70,7 @@
         "humans/sredinnoe-poberezhe",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы"
+      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп"
     },
     {
       "n": "Посох Перепутья",
@@ -126,6 +127,7 @@
       "rarity": "Особый",
       "img": "Sphere_Shopot.jpg",
       "locs": [
+        "demons/khoraat",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "humans/amissvud",
@@ -134,7 +136,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада"
     },
     {
       "n": "Жезл Призыва",
@@ -306,8 +308,10 @@
       "rarity": "Особый",
       "img": "Goblin_Kolchan.jpg",
       "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/lordeleyn",
         "elves/montsilvar",
         "elves/reniol/aurenfey",
         "humans/amissvud",
@@ -317,7 +321,7 @@
         "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп"
     },
     {
       "n": "Жезл Истины",
@@ -347,6 +351,7 @@
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/topi"
       ],
       "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра"

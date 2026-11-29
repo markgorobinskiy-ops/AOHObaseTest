@@ -91,12 +91,13 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "elves/montsilvar",
+        "elves/nael_tae",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
         "traders/dzheker-voryuga-karagvur-post"
       ],
-      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост)"
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост), Дикие Пегасы"
     },
     {
       "n": "Гизарма Ужаса",
@@ -113,6 +114,7 @@
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/topi"
       ],
       "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра"
@@ -168,9 +170,10 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "humans/amissvud"
+        "humans/amissvud",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Викарии, Страж, Привратник, Бес, Дух Огня, Охрана Торговца, Минотавр, Миссионеры, Энт"
+      "m": "Викарии, Страж, Привратник, Бес, Дух Огня, Охрана Торговца, Минотавр, Миссионеры, Энт, Пещеры Наг (Наги)"
     },
     {
       "n": "Цветочный Орб",
@@ -215,8 +218,10 @@
       "rarity": "Особый",
       "img": "Goblin_Kolchan.jpg",
       "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/lordeleyn",
         "elves/montsilvar",
         "elves/reniol/aurenfey",
         "humans/amissvud",
@@ -226,7 +231,7 @@
         "traders/esfir-prytkie-palchiki",
         "undead/topi"
       ],
-      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои"
+      "m": "Зверь, Мёртвый Орк, Бандит, Тень, Страж, Привратник, Энт, Гидра, Хранители Подземелий, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Рейнджеры Изгои, Изгнанники, Мёртвый Рудокоп"
     },
     {
       "n": "Искрящийся Орб",
@@ -256,6 +261,7 @@
       "locs": [
         "demons/ashtumh",
         "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "humans/amissvud",
@@ -264,7 +270,7 @@
         "humans/sredinnoe-poberezhe",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы"
+      "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп"
     },
     {
       "n": "Каменный Нож",
@@ -276,9 +282,10 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/reniol",
         "humans/sredinnoe-poberezhe",
+        "orcs/solonchaki",
         "traders/dzheker-voryuga-karagvur-post"
       ],
-      "m": "Тень, Страж, Привратник, Снеговик, Безумные Грифоны, Джекер Ворюга (Карагвур Пост)"
+      "m": "Тень, Страж, Привратник, Снеговик, Безумные Грифоны, Джекер Ворюга (Карагвур Пост), Злые Кочевники"
     },
     {
       "n": "Лунный Орб",
@@ -317,6 +324,7 @@
       "rarity": "Особый",
       "img": "Sphere_Shopot.jpg",
       "locs": [
+        "demons/khoraat",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "humans/amissvud",
@@ -325,7 +333,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада"
     },
     {
       "n": "Костяной Нож",
@@ -371,9 +379,10 @@
         "elves/montsilvar",
         "humans/kromelvud",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "orcs/stoybische_hodyaschih_po_ognyu"
       ],
-      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг"
+      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан"
     },
     {
       "n": "Огненный Кинжал",
@@ -487,10 +496,11 @@
         "elves/montsilvar",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov"
       ],
-      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня"
+      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня, Страж Подземелий"
     }
   ]
 }

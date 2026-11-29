@@ -83,10 +83,11 @@
       "rarity": "Особый",
       "img": "Molot_Groma.jpg",
       "locs": [
+        "humans/korneyl",
         "humans/korneyl/peschery",
         "humans/reyden"
       ],
-      "m": "Свежие Зомби, Одержимые Разбойники"
+      "m": "Свежие Зомби, Одержимые Разбойники, Толпа Зомби"
     },
     {
       "n": "Драконий Доспех",
@@ -109,9 +110,10 @@
       "rarity": "Особый",
       "img": "Orb_Sijania.jpg",
       "locs": [
-        "humans/reyden"
+        "humans/reyden",
+        "orcs/derevnya_burevestnikov/peschera-golemov"
       ],
-      "m": "Толпы Скелетов"
+      "m": "Толпы Скелетов, Големы"
     },
     {
       "n": "Шляпа Чернокнижника",
@@ -273,7 +275,7 @@
         "humans/reyden",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост), Разбойники"
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост), Разбойники с Топором"
     },
     {
       "n": "Огненный Доспех",

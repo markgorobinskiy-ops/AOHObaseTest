@@ -37,7 +37,7 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени"
     },
     {
       "n": "Красный Кафтан",
@@ -369,10 +369,11 @@
         "dwarves/yuzhnyy_pik",
         "humans/amissvud",
         "humans/tannervill",
+        "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан"
     },
     {
       "n": "Амулет Боевого Мага",
@@ -655,6 +656,7 @@
         "humans/kromelvud",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti",
+        "orcs/stoybische_gryzuschih_kosti/medvezhya-peschera",
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Медведь, Минотавр, Глядящий в Воду, Кабан, Горный Кабан, Горный Варг, Волк, Черные Варги, Дикий Цербер, Эстер (Колдовской Остров), Дикий Варг"
@@ -809,9 +811,10 @@
       "rarity": "Особый",
       "img": "Luk_Semi_Lun.png",
       "locs": [
+        "elves/lordeleyn",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), Изгнанники"
     },
     {
       "n": "Трезубец",

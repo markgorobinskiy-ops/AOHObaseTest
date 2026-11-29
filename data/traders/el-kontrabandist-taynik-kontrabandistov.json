@@ -171,6 +171,7 @@
       "rarity": "Особый",
       "img": "Sphere_Shopot.jpg",
       "locs": [
+        "demons/khoraat",
         "demons/uohatumh",
         "dwarves/sangard_post/kilmaat-13-yarus",
         "humans/amissvud",
@@ -179,7 +180,7 @@
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада"
     },
     {
       "n": "Атласный Кафтан",
@@ -235,10 +236,11 @@
         "dwarves/yuzhnyy_pik",
         "humans/amissvud",
         "humans/tannervill",
+        "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан"
     },
     {
       "n": "Камзол с Кружевами",
@@ -580,9 +582,10 @@
         "humans/sredinnoe-poberezhe",
         "humans/tannervill",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг"
     },
     {
       "n": "Посох Тринадцати Врат",
@@ -730,10 +733,11 @@
       "rarity": "Особый",
       "img": "Sultarim_Bow.jpg",
       "locs": [
+        "elves/lordeleyn",
         "humans/kromelvud",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Изгнанники"
     },
     {
       "n": "Огненная Накидка",

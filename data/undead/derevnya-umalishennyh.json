@@ -40,10 +40,11 @@
       "img": "Dragon_Hvost.jpg",
       "locs": [
         "demons/podzemele-marinii",
+        "demons/uohatumh",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "undead/derevnya-umalishennyh"
       ],
-      "m": "Бандит, Дух, Дух Источника"
+      "m": "Бандит, Дух, Дух Источника, Каратели"
     },
     {
       "n": "Лунный Орб",

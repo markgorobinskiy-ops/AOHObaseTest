@@ -36,9 +36,10 @@
         "elves/montsilvar",
         "humans/kromelvud",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
-        "orcs/solonchaki"
+        "orcs/solonchaki",
+        "orcs/stoybische_hodyaschih_po_ognyu"
       ],
-      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг"
+      "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан"
     },
     {
       "n": "Отравленная Туника",
@@ -50,10 +51,11 @@
         "demons/thahashsh",
         "elves/lordeleyn",
         "elves/montsilvar",
+        "elves/nael_tae",
         "humans/hizhina-lesnika",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona"
       ],
-      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг"
+      "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг, Дикие Пегасы"
     },
     {
       "n": "Дьяволовы Стопы",
@@ -72,7 +74,7 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени"
     },
     {
       "n": "Лиственная Туника",
@@ -87,9 +89,10 @@
         "humans/sredinnoe-poberezhe",
         "humans/tannervill",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Волк, Снеговик, Вепрь, Дикий Варг, Зверь, Эль Контрабандист (Тайник Контрабандистов), Варг"
     },
     {
       "n": "Кровавые Перчатки",

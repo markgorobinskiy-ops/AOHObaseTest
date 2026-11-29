@@ -24,9 +24,11 @@
       "rarity": "Особый",
       "img": "Elf_Perchatki.jpg",
       "locs": [
+        "humans/korneyl/peschery-vargov",
+        "humans/perekreste",
         "orcs/orochya_step"
       ],
-      "m": "Кровожадные Варги"
+      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора"
     }
   ]
 }

@@ -60,10 +60,11 @@
       "locs": [
         "demons/ashtumh",
         "demons/uohatumh",
+        "dwarves/malye-tonneli",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры"
+      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны"
     },
     {
       "n": "Кровавые Перчатки",

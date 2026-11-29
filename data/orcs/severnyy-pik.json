@@ -16,6 +16,17 @@
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
       "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов"
+    },
+    {
+      "n": "Жало",
+      "name": "Жало",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jalo.jpg",
+      "locs": [
+        "orcs/severnyy-pik"
+      ],
+      "m": "Дикий Волк"
     }
   ]
 }

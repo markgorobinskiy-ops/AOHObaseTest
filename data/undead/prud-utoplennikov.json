@@ -41,10 +41,11 @@
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Страж Подземелий"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий"
     },
     {
       "n": "Тисовый Колчан",
@@ -74,11 +75,12 @@
       "rarity": "Особый",
       "img": "Dospeh_Polkovodca.jpg",
       "locs": [
+        "dwarves/malye-tonneli",
         "elves/yordenskie-polya",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/prud-utoplennikov"
       ],
-      "m": "Старший Сын, Утопленник, Труп"
+      "m": "Старший Сын, Утопленник, Труп, Проклятые Големы"
     },
     {
       "n": "Хрустальный Доспех",
@@ -144,10 +146,11 @@
         "elves/montsilvar",
         "elves/nael_tae",
         "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/prud-utoplennikov"
       ],
-      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня"
+      "m": "Снеговик, Утопленники, Тень, Страж, Привратник, Дикие Пегасы, Пещеры Наг (Наги), Питомец Эстера, Зверь, Дух Огня, Страж Подземелий"
     },
     {
       "n": "Метательный Топорик",

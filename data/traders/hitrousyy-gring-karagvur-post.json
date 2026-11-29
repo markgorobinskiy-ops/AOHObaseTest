@@ -15,10 +15,11 @@
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/prud-utoplennikov"
       ],
-      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Страж Подземелий"
+      "m": "Утопленник, Холодное Железо, Отряд, Охрана Торговца, Хитроусый Гринг (Карагвур Пост), Глядящий в Воду, Хранители Подземелий, Страж Подземелий"
     },
     {
       "n": "Тяжелый Деревянный Щит",
@@ -45,7 +46,7 @@
         "humans/reyden",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост), Разбойники"
+      "m": "Разбойник, Холодное Железо, Хитроусый Гринг (Карагвур Пост), Разбойники с Топором"
     },
     {
       "n": "Топор Ревенанта",
