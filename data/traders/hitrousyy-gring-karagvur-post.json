@@ -98,9 +98,10 @@
       "rarity": "Эпический",
       "img": "Moroznaja_Pripravka.png",
       "locs": [
-        "traders/hitrousyy-gring-karagvur-post"
+        "traders/hitrousyy-gring-karagvur-post",
+        "traders/skupoe-puzo-bazarnaya-ploschad"
       ],
-      "m": "Хитроусый Гринг (Карагвур Пост)"
+      "m": "Хитроусый Гринг (Карагвур Пост), Скупое Пузо (Базарная Площадь)"
     },
     {
       "n": "Леденеющий Посох",

@@ -180,6 +180,21 @@
         "undead/topi"
       ],
       "m": "Энт, Тень, Страж, Привратник, Болотные Шаманы, Минотавр, Викарии, Эль Контрабандист (Тайник Контрабандистов), Разбойники, Стражи Подземелий"
+    },
+    {
+      "n": "Жезл Утренней Звезды",
+      "name": "Жезл Утренней Звезды",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Utrenney_Zvezdy.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/uohatumh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/sredinnoe-poberezhe",
+        "orcs/zabroshennaya-stoyanka-orkov"
+      ],
+      "m": "Снеговик, Миссионеры, Дух Огня, Труп, Разбойники"
     }
   ]
 }

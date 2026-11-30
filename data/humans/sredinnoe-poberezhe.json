@@ -33,10 +33,11 @@
       "locs": [
         "demons/ashtumh",
         "demons/uohatumh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Снеговик, Миссионеры, Дух Огня, Труп"
+      "m": "Снеговик, Миссионеры, Дух Огня, Труп, Разбойники"
     },
     {
       "n": "Инеевая Кираса",
@@ -131,9 +132,10 @@
       "rarity": "Особый",
       "img": "Led_Koja_Dospeh.jpg",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe"
       ],
-      "m": "Снеговик"
+      "m": "Снеговик, Охрана Торговца"
     },
     {
       "n": "Гизарма Ужаса",

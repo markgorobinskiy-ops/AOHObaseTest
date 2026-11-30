@@ -616,6 +616,18 @@
         "humans/korneyl/peschery"
       ],
       "m": "Послушники Смерти"
+    },
+    {
+      "n": "Посох с Сапфиром",
+      "name": "Посох с Сапфиром",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_s_Sapfirom.png",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев), Послушники Смерти"
     }
   ]
 }

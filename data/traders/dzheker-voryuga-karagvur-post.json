@@ -302,13 +302,14 @@
       "name": "Драконий Ошейник",
       "r": "Особый",
       "rarity": "Особый",
-      "img": "",
+      "img": "Dragon_Osheinik.png",
       "locs": [
         "traders/dzheker-voryuga-karagvur-post",
         "traders/dzheks-alleya-geroev",
-        "traders/esfir-prytkie-palchiki"
+        "traders/esfir-prytkie-palchiki",
+        "traders/skupoe-puzo-bazarnaya-ploschad"
       ],
-      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Джекер Ворюга (Карагвур Пост)"
+      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Джекер Ворюга (Карагвур Пост), Скупое Пузо (Базарная Площадь)"
     }
   ]
 }

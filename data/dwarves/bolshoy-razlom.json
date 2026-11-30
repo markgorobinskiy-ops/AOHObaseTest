@@ -191,9 +191,10 @@
       "img": "Drakon_Posoh.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Повелитель Разлома, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Повелитель Разлома, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
     },
     {
       "n": "Секира Древнего Ужаса",

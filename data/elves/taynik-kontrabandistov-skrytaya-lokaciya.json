@@ -148,9 +148,10 @@
       "img": "Kristall_Zemli.jpg",
       "locs": [
         "elves/reniol",
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Охрана Торговца, Безумные Грифоны"
+      "m": "Охрана Торговца, Безумные Грифоны, Джекс (Аллея Героев)"
     },
     {
       "n": "Каменные сапоги",
@@ -368,6 +369,31 @@
         "undead/topi"
       ],
       "m": "Болотные Шаманы, Дух Огня, Викарии, Голем, Каратели, Демоны, Цербер Тени, Тень, Страж, Привратник, Минотавры, Исчадие Ада, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца, Стражи Подземелий"
+    },
+    {
+      "n": "Леденеющий Кожанный Доспех",
+      "name": "Леденеющий Кожанный Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Led_Koja_Dospeh.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/sredinnoe-poberezhe"
+      ],
+      "m": "Снеговик, Охрана Торговца"
+    },
+    {
+      "n": "Драконий Посох",
+      "name": "Драконий Посох",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Drakon_Posoh.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Повелитель Разлома, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
     }
   ]
 }

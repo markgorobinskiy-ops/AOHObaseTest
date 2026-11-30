@@ -142,9 +142,10 @@
       "img": "Kristall_Zemli.jpg",
       "locs": [
         "elves/reniol",
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Охрана Торговца, Безумные Грифоны"
+      "m": "Охрана Торговца, Безумные Грифоны, Джекс (Аллея Героев)"
     },
     {
       "n": "Щит из Кожи Мертвеца",

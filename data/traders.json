@@ -36,6 +36,11 @@
       "name": "Аурит (Наэль Таэ)",
       "id": "traders/aurit-nael-tae",
       "data": "data/traders/aurit-nael-tae.json"
+    },
+    {
+      "name": "Скупое Пузо (Базарная Площадь)",
+      "id": "traders/skupoe-puzo-bazarnaya-ploschad",
+      "data": "data/traders/skupoe-puzo-bazarnaya-ploschad.json"
     }
   ],
   "items": []

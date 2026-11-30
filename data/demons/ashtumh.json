@@ -346,10 +346,11 @@
       "locs": [
         "demons/ashtumh",
         "demons/uohatumh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Снеговик, Миссионеры, Дух Огня, Труп"
+      "m": "Снеговик, Миссионеры, Дух Огня, Труп, Разбойники"
     },
     {
       "n": "Жемчужный Посох",

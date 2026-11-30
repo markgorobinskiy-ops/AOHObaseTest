@@ -136,6 +136,7 @@
       "rarity": "Особый",
       "img": "Zolotoi_Kaftan.jpg",
       "locs": [
+        "elves/lordeleyn",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "humans/tannervill",
@@ -144,7 +145,7 @@
         "traders/esfir-prytkie-palchiki",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Глядящий в Воду, Дикий Цербер, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Волк, Вепрь, Глядящий в Воду, Дикий Цербер, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост), Изгнанники"
     },
     {
       "n": "Нефритовый Щит",
