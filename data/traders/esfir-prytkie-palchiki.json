@@ -413,6 +413,53 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров), Беглец, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Золотой Кафтан",
+      "name": "Золотой Кафтан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Zolotoi_Kaftan.jpg",
+      "locs": [
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/tannervill",
+        "orcs/derevnya_burevestnikov",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Волк, Вепрь, Глядящий в Воду, Дикий Цербер, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Ореховая Шляпа",
+      "name": "Ореховая Шляпа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Oreh_Shljapa.jpg",
+      "locs": [
+        "elves/ilvir",
+        "humans/korneyl",
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Древний Каменный Голем, Толпа Зомби, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Танцующая Шляпа",
+      "name": "Танцующая Шляпа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dancing_Shljapa.jpg",
+      "locs": [
+        "demons/ubezhische-skitalca-portalnaya-lokaciya/kelya-otstupnika",
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Обитатель Разлома, Толпа Зомби, Толпы Скелетов, Послушники Тьмы, Мёртвый Рудокоп, Монах, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     }
   ]
 }

@@ -237,9 +237,10 @@
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Обитатель Разлома, Толпа Зомби, Толпы Скелетов, Послушники Тьмы, Мёртвый Рудокоп, Монах, Охрана Торговца"
+      "m": "Обитатель Разлома, Толпа Зомби, Толпы Скелетов, Послушники Тьмы, Мёртвый Рудокоп, Монах, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Колчан Тьмы",

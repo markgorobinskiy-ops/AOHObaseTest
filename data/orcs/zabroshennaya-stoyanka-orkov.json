@@ -52,9 +52,10 @@
       "rarity": "Особый",
       "img": "Obojudoostriy_Orochiy_Topor.jpg",
       "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Труп"
+      "m": "Труп, Стражи Подземелий"
     },
     {
       "n": "Метательный Топорик",

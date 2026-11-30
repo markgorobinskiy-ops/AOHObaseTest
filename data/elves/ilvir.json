@@ -32,9 +32,10 @@
       "locs": [
         "elves/ilvir",
         "humans/korneyl",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Древний Каменный Голем, Толпа Зомби, Толпы Скелетов"
+      "m": "Древний Каменный Голем, Толпа Зомби, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост)"
     },
     {
       "n": "Эльфийский Крылатый Шлем",

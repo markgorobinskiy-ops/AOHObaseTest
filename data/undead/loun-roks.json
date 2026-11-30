@@ -78,9 +78,10 @@
       "rarity": "Особый",
       "img": "Pei_Krov.jpg",
       "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/loun-roks"
       ],
-      "m": "Степняк"
+      "m": "Степняк, Стражи Подземелий"
     }
   ]
 }

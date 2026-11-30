@@ -650,6 +650,30 @@
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
       "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий"
+    },
+    {
+      "n": "Обоюдоострый Орочий Топор",
+      "name": "Обоюдоострый Орочий Топор",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Obojudoostriy_Orochiy_Topor.jpg",
+      "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "orcs/zabroshennaya-stoyanka-orkov"
+      ],
+      "m": "Труп, Стражи Подземелий"
+    },
+    {
+      "n": "Пьющий Кровь",
+      "name": "Пьющий Кровь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pei_Krov.jpg",
+      "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/loun-roks"
+      ],
+      "m": "Степняк, Стражи Подземелий"
     }
   ]
 }
