@@ -409,12 +409,13 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "humans/velikie-luki/igmortir",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени, Минотавр"
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени, Минотавр, Корень"
     },
     {
       "n": "Жезл Часовщика",
@@ -427,9 +428,10 @@
         "demons/uohatumh",
         "dwarves/malye-tonneli",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/velikie-luki/igmortir",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны"
+      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны, Демон"
     },
     {
       "n": "Гоблинский Лук",

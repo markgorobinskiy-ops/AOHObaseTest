@@ -22,9 +22,10 @@
       "rarity": "Особый",
       "img": "Plasch_3_Stihiy.jpg",
       "locs": [
-        "demons/unkhu"
+        "demons/unkhu",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейдер"
+      "m": "Рейдер, Джекс (Аллея Героев)"
     },
     {
       "n": "Рысья Кожанка",

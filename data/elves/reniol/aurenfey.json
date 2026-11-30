@@ -85,6 +85,22 @@
         "elves/reniol/aurenfey"
       ],
       "m": "Рейнджеры Изгои"
+    },
+    {
+      "n": "Гномий Колчан",
+      "name": "Гномий Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Kolchan.jpg",
+      "locs": [
+        "elves/ilvir",
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "orcs/severnyy-pik",
+        "traders/esfir-prytkie-palchiki",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои"
     }
   ]
 }

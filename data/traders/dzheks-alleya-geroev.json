@@ -98,6 +98,31 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Каменные сапоги",
+      "name": "Каменные сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamen_Sapogi.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/korneyl/peschery-vargov",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Королевская Свора, Охрана Торговца, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Плащ Трёх Стихий",
+      "name": "Плащ Трёх Стихий",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Plasch_3_Stihiy.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейдер, Джекс (Аллея Героев)"
     }
   ]
 }

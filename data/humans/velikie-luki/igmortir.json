@@ -1,0 +1,72 @@
+{
+  "id": "humans/velikie-luki/igmortir",
+  "name": "Иг'Мор'Тир",
+  "sections": [],
+  "items": [
+    {
+      "n": "Сфера Шепотов",
+      "name": "Сфера Шепотов",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sphere_Shopot.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/khoraat",
+        "demons/uohatumh",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/velikie-luki/igmortir",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
+      ],
+      "m": "Энт, Болотные Шаманы, Гидра, Тень, Страж, Привратник, Пещеры Наг (Наги), Труп, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Исчадие Ада, Дух Огня, Цербер Тени, Минотавр, Корень"
+    },
+    {
+      "n": "Жезл Часовщика",
+      "name": "Жезл Часовщика",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Chasovshika.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/uohatumh",
+        "dwarves/malye-tonneli",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/velikie-luki/igmortir",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны, Демон"
+    },
+    {
+      "n": "Секира Древнего Ужаса",
+      "name": "Секира Древнего Ужаса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sekira_Drevnego_Ujasa.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/velikie-luki/igmortir",
+        "undead/derevnya-umalishennyh"
+      ],
+      "m": "Святоша, Мёртвый Рудокоп, Обитатель Разлома, Гора Трупов, Нежить"
+    },
+    {
+      "n": "Перчатки Метателя Молний",
+      "name": "Перчатки Метателя Молний",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glowes_Metatelja_Molniy.jpg",
+      "locs": [
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/velikie-luki/igmortir"
+      ],
+      "m": "Дикий Цербер, Питомец Эстера, Корень"
+    }
+  ]
+}

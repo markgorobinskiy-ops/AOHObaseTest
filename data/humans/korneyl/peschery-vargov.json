@@ -23,9 +23,10 @@
       "img": "Kamen_Sapogi.jpg",
       "locs": [
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "humans/korneyl/peschery-vargov"
+        "humans/korneyl/peschery-vargov",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Королевская Свора, Охрана Торговца"
+      "m": "Королевская Свора, Охрана Торговца, Джекс (Аллея Героев)"
     },
     {
       "n": "Перчатки из Рыбьей Чешуи",

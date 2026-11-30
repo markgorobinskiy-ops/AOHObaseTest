@@ -277,6 +277,7 @@
       "rarity": "Особый",
       "img": "Lazorievii_Orb.jpg",
       "locs": [
+        "elves/kilch",
         "humans/korneyl/peschery",
         "orcs/derevnya_burevestnikov/peschera-golemov"
       ],
@@ -477,12 +478,13 @@
       "img": "Gnomiy_Kolchan.jpg",
       "locs": [
         "elves/ilvir",
+        "elves/reniol/aurenfey",
         "humans/korneyl/peschery",
         "orcs/severnyy-pik",
         "traders/esfir-prytkie-palchiki",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои"
     },
     {
       "n": "Пиратский Короткий Лук",

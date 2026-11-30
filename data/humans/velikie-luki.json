@@ -1,0 +1,12 @@
+{
+  "id": "humans/velikie-luki",
+  "name": "Великие Луки",
+  "sections": [
+    {
+      "name": "Иг'Мор'Тир",
+      "id": "humans/velikie-luki/igmortir",
+      "data": "data/humans/velikie-luki/igmortir.json"
+    }
+  ],
+  "items": []
+}

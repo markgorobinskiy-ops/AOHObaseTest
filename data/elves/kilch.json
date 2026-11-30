@@ -2,5 +2,19 @@
   "id": "elves/7",
   "name": "Кильч",
   "sections": [],
-  "items": []
+  "items": [
+    {
+      "n": "Лазоревый Орб",
+      "name": "Лазоревый Орб",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Lazorievii_Orb.jpg",
+      "locs": [
+        "elves/kilch",
+        "humans/korneyl/peschery",
+        "orcs/derevnya_burevestnikov/peschera-golemov"
+      ],
+      "m": "Толпа Зомби, Големы"
+    }
+  ]
 }

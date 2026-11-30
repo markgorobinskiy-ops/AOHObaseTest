@@ -89,6 +89,11 @@
       "name": "Родник Сиверхэлл (Портальная Зона)",
       "id": "humans/rodnik-siverhell-portalnaya-zona",
       "data": "data/humans/rodnik-siverhell-portalnaya-zona.json"
+    },
+    {
+      "name": "Великие Луки",
+      "id": "humans/velikie-luki",
+      "data": "data/humans/velikie-luki.json"
     }
   ],
   "items": []

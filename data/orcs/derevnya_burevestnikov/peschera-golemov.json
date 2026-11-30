@@ -27,6 +27,7 @@
       "rarity": "Особый",
       "img": "Lazorievii_Orb.jpg",
       "locs": [
+        "elves/kilch",
         "humans/korneyl/peschery",
         "orcs/derevnya_burevestnikov/peschera-golemov"
       ],
