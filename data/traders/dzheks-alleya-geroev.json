@@ -48,6 +48,19 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Драконий Ошейник",
+      "name": "Драконий Ошейник",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "",
+      "locs": [
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/dzheks-alleya-geroev",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Джекер Ворюга (Карагвур Пост)"
     }
   ]
 }

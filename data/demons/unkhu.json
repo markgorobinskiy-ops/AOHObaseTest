@@ -92,9 +92,10 @@
       "img": "Fire_Nakidka.png",
       "locs": [
         "demons/unkhu",
+        "traders/aurit-nael-tae",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Аурит (Наэль Таэ)"
     },
     {
       "n": "Рыжий Плащ",
@@ -192,6 +193,17 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya"
       ],
       "m": "Охрана Торговца, Рейдер"
+    },
+    {
+      "n": "Серебряные Сапоги",
+      "name": "Серебряные Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Sapogi.jpg",
+      "locs": [
+        "demons/unkhu"
+      ],
+      "m": "Рейдер"
     }
   ]
 }

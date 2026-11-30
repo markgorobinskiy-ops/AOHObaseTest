@@ -1,0 +1,20 @@
+{
+  "id": "traders/aurit-nael-tae",
+  "name": "Аурит (Наэль Таэ)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Огненная Накидка",
+      "name": "Огненная Накидка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Nakidka.png",
+      "locs": [
+        "demons/unkhu",
+        "traders/aurit-nael-tae",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Аурит (Наэль Таэ)"
+    }
+  ]
+}
