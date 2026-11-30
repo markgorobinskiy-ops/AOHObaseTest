@@ -26,6 +26,28 @@
         "traders/hitrousyy-gring-karagvur-post"
       ],
       "m": "Хитроусый Гринг (Карагвур Пост), Вандалы, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Щит из Льда",
+      "name": "Щит из Льда",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ice_Shield",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Стальной Щит",
+      "name": "Стальной Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Iron_Shieldik.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
     }
   ]
 }
