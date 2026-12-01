@@ -1043,7 +1043,7 @@ async function renderUpgrades(app){
   let total = 0, found = 0;
   let html = '<a class="back" href="#/">← Все расы</a>'
            + '<h2>🛡 Улучшенные синие артефакты</h2>'
-           + '<div class="tagline">Что и где улучшать: 20 пар АП1 и АП2</div>'
+           + '<div class="tagline">Так же для первого улучшения требуются обычные версии предметов, только при улучшении АП1</div>'
            + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
   data.forEach(a => {
     const hit = byName[mkt2Key(a.name)] || null;
