@@ -493,6 +493,34 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев), Служители Тьмы"
+    },
+    {
+      "n": "Грозовые Сапоги",
+      "name": "Грозовые Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Groza_Sapog.jpg",
+      "locs": [
+        "humans/korneyl",
+        "humans/reyden",
+        "traders/dzheks-alleya-geroev",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Шляпа Мастера",
+      "name": "Шляпа Мастера",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shljapa_Mastera.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Толпа Зомби, Проклятый Энт, Мёртвый Маг, Джекс (Аллея Героев)"
     }
   ]
 }
