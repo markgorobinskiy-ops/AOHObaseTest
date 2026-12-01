@@ -1,0 +1,21 @@
+{
+  "id": "traders/ner-ilvir",
+  "name": "Ньер (Ильвир)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Спринтерские Сапоги",
+      "name": "Спринтерские Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sprinter_Sapogi.jpg",
+      "locs": [
+        "demons/unkhu",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov",
+        "traders/ner-ilvir"
+      ],
+      "m": "Варг Гримгольда, Рейдер, Эстер (Колдовской Остров), Ньер (Ильвир)"
+    }
+  ]
+}

@@ -72,9 +72,10 @@
       "locs": [
         "demons/unkhu",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "traders/ner-ilvir"
       ],
-      "m": "Варг Гримгольда, Рейдер, Эстер (Колдовской Остров)"
+      "m": "Варг Гримгольда, Рейдер, Эстер (Колдовской Остров), Ньер (Ильвир)"
     },
     {
       "n": "Перчатки с Серебряными Шипами",

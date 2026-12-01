@@ -41,6 +41,11 @@
       "name": "Скупое Пузо (Базарная Площадь)",
       "id": "traders/skupoe-puzo-bazarnaya-ploschad",
       "data": "data/traders/skupoe-puzo-bazarnaya-ploschad.json"
+    },
+    {
+      "name": "Ньер (Ильвир)",
+      "id": "traders/ner-ilvir",
+      "data": "data/traders/ner-ilvir.json"
     }
   ],
   "items": []
