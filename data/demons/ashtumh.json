@@ -76,10 +76,11 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
+        "traders/kalle-staraya-zastava",
         "undead/medilanskoe_nagore/labirint/logovo-minotavra",
         "undead/topi"
       ],
-      "m": "Дух Огня, Страж, Привратник, Труп, Гидра, Энт, Изгнанники, Стражи Подземелий, Загубленная Душа, Зверь, Дикие Пегасы, Хранители Подземелий"
+      "m": "Дух Огня, Страж, Привратник, Труп, Гидра, Энт, Изгнанники, Стражи Подземелий, Загубленная Душа, Зверь, Дикие Пегасы, Хранители Подземелий, Каллэ (Старая Застава)"
     },
     {
       "n": "Сфера Фей",
@@ -256,9 +257,10 @@
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Серебряный Желудь",

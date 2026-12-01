@@ -1,0 +1,36 @@
+{
+  "id": "traders/klerik-din-libresbey",
+  "name": "Клерик Дин (Либресбей)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Кольцо Небесной Мудрости",
+      "name": "Кольцо Небесной Мудрости",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "KNM.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov",
+        "traders/klerik-din-libresbey"
+      ],
+      "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров), Клерик Дин (Либресбей)"
+    },
+    {
+      "n": "Перчатки из Рыбьей Чешуи",
+      "name": "Перчатки из Рыбьей Чешуи",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fish_Glowes.jpg",
+      "locs": [
+        "dwarves/dvarfhill_post",
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "humans/korneyl/peschery-vargov",
+        "traders/klerik-din-libresbey"
+      ],
+      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов, Клерик Дин (Либресбей)"
+    }
+  ]
+}

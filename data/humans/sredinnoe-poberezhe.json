@@ -247,9 +247,10 @@
       "img": "Shield_HellFire.jpg",
       "locs": [
         "humans/sredinnoe-poberezhe",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Снеговик, Стражи Подземелий"
+      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев)"
     },
     {
       "n": "Лазурная Шляпа",
@@ -265,9 +266,10 @@
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Накидка Попутного Ветра",

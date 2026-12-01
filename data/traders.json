@@ -46,6 +46,31 @@
       "name": "Ньер (Ильвир)",
       "id": "traders/ner-ilvir",
       "data": "data/traders/ner-ilvir.json"
+    },
+    {
+      "name": "Бьющий в Бубен (Стойбище Пьющих Ветер)",
+      "id": "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
+      "data": "data/traders/byuschiy-v-buben-stoybische-pyuschih-veter.json"
+    },
+    {
+      "name": "Бродячий Роберт (Таннервилль)",
+      "id": "traders/brodyachiy-robert-tannervill",
+      "data": "data/traders/brodyachiy-robert-tannervill.json"
+    },
+    {
+      "name": "Клерик Дин (Либресбей)",
+      "id": "traders/klerik-din-libresbey",
+      "data": "data/traders/klerik-din-libresbey.json"
+    },
+    {
+      "name": "Кромдех (Кильч)",
+      "id": "traders/kromdeh-kilch",
+      "data": "data/traders/kromdeh-kilch.json"
+    },
+    {
+      "name": "Каллэ (Старая Застава)",
+      "id": "traders/kalle-staraya-zastava",
+      "data": "data/traders/kalle-staraya-zastava.json"
     }
   ],
   "items": []

@@ -30,9 +30,10 @@
       "rarity": "Особый",
       "img": "Kostjanoi_Shlem.jpg",
       "locs": [
-        "humans/lok-tarian"
+        "humans/lok-tarian",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Холодное Железо"
+      "m": "Холодное Железо, Джекс (Аллея Героев)"
     },
     {
       "n": "Железный Щит",

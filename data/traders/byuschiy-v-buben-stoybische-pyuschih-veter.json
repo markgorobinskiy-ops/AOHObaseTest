@@ -1,0 +1,34 @@
+{
+  "id": "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
+  "name": "Бьющий в Бубен (Стойбище Пьющих Ветер)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Боевой Топор",
+      "name": "Боевой Топор",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Battle_Axe.jpg",
+      "locs": [
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Павший Воин, Мёртвый Орк, Стражи Подземелий, Бьющий в Бубен (Стойбище Пьющих Ветер)"
+    },
+    {
+      "n": "Серебряный Лабрис",
+      "name": "Серебряный Лабрис",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Labris.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Павший Войн, Проклятые Големы, Бьющий в Бубен (Стойбище Пьющих Ветер)"
+    }
+  ]
+}

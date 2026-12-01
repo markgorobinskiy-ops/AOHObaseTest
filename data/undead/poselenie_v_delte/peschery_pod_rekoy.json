@@ -42,9 +42,10 @@
       "img": "Kamen_Topor.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "traders/dzheks-alleya-geroev",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Мёртвый Рудокоп, Страж"
+      "m": "Мёртвый Рудокоп, Страж, Джекс (Аллея Героев)"
     },
     {
       "n": "Жезл Горящего Разума",

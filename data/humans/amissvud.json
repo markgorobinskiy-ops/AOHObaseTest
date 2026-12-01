@@ -92,9 +92,10 @@
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев)"
     },
     {
       "n": "Обсидиановая Сфера",
@@ -299,9 +300,10 @@
         "humans/reyden",
         "humans/tannervill",
         "orcs/stoybische_hodyaschih_po_ognyu",
+        "traders/dzheks-alleya-geroev",
         "undead/nizhnee-boloto-skrytaya-lokaciya"
       ],
-      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны, Вепрь"
+      "m": "Дикий Цербер, Энт, Тролль, Волк, Вепрь Гримгольда, Зверь, Скелеты, Кабан, Дикий Варг, Жестокие Демоны, Вепрь, Джекс (Аллея Героев)"
     },
     {
       "n": "Колчан из Рога",
@@ -480,10 +482,11 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
+        "traders/kalle-staraya-zastava",
         "undead/medilanskoe_nagore/labirint/logovo-minotavra",
         "undead/topi"
       ],
-      "m": "Дух Огня, Страж, Привратник, Труп, Гидра, Энт, Изгнанники, Стражи Подземелий, Загубленная Душа, Зверь, Дикие Пегасы, Хранители Подземелий"
+      "m": "Дух Огня, Страж, Привратник, Труп, Гидра, Энт, Изгнанники, Стражи Подземелий, Загубленная Душа, Зверь, Дикие Пегасы, Хранители Подземелий, Каллэ (Старая Застава)"
     },
     {
       "n": "Глаз Мантикоры",

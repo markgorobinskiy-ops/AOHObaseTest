@@ -26,9 +26,10 @@
       "locs": [
         "humans/korneyl/peschery-vargov",
         "humans/perekreste",
-        "orcs/orochya_step"
+        "orcs/orochya_step",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора"
+      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора, Джекс (Аллея Героев)"
     }
   ]
 }

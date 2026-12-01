@@ -11,9 +11,10 @@
       "img": "Axe_of_Berserk.jpg",
       "locs": [
         "humans/korneyl/peschery",
-        "humans/mikrorayon-portalnaya-lokaciya"
+        "humans/mikrorayon-portalnaya-lokaciya",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Зомби, Гопник"
+      "m": "Толпа Зомби, Гопник, Джекс (Аллея Героев)"
     },
     {
       "n": "Рунический Стилет",

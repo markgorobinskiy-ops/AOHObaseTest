@@ -81,9 +81,10 @@
       "rarity": "Особый",
       "img": "Druidskiy_Plasch.png",
       "locs": [
-        "demons/unkhu"
+        "demons/unkhu",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейдер"
+      "m": "Рейдер, Джекс (Аллея Героев)"
     },
     {
       "n": "Огненная Накидка",
@@ -192,9 +193,10 @@
       "img": "Pauk_Plasch.png",
       "locs": [
         "demons/unkhu",
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Охрана Торговца, Рейдер"
+      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев)"
     },
     {
       "n": "Серебряные Сапоги",

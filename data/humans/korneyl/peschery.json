@@ -10,9 +10,10 @@
       "rarity": "Особый",
       "img": "Veseliy_Luk.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/brodyachiy-robert-tannervill"
       ],
-      "m": "Банда Скелетов"
+      "m": "Банда Скелетов, Бродячий Роберт (Таннервилль)"
     },
     {
       "n": "Капюшон Алой Стрелы",
@@ -219,9 +220,10 @@
       "locs": [
         "elves/reniol",
         "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Толпа Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Проклятый Энт"
+      "m": "Толпа Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Проклятый Энт, Джекс (Аллея Героев)"
     },
     {
       "n": "Мизерикорд",
@@ -303,9 +305,10 @@
       "img": "Luna_Serp.jpg",
       "locs": [
         "humans/korneyl/peschery",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост)"
+      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Перстень Святоши",
@@ -326,9 +329,10 @@
       "img": "Axe_of_Berserk.jpg",
       "locs": [
         "humans/korneyl/peschery",
-        "humans/mikrorayon-portalnaya-lokaciya"
+        "humans/mikrorayon-portalnaya-lokaciya",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Зомби, Гопник"
+      "m": "Толпа Зомби, Гопник, Джекс (Аллея Героев)"
     },
     {
       "n": "Друидический Посох",
@@ -338,9 +342,10 @@
       "img": "Druid_Posoh.jpg",
       "locs": [
         "humans/korneyl/peschery",
+        "traders/kalle-staraya-zastava",
         "undead/leyk-villazh"
       ],
-      "m": "Послушники Тьмы, Мёртвый Епископ"
+      "m": "Послушники Тьмы, Мёртвый Епископ, Каллэ (Старая Застава)"
     },
     {
       "n": "Ритуальный Клинок",
@@ -431,9 +436,10 @@
         "humans/korneyl",
         "humans/korneyl/peschery",
         "humans/reyden",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Секира Семи Лун",
@@ -558,9 +564,10 @@
         "dwarves/dvarfhill_post",
         "elves/reniol/aurenfey",
         "humans/korneyl/peschery",
-        "humans/korneyl/peschery-vargov"
+        "humans/korneyl/peschery-vargov",
+        "traders/klerik-din-libresbey"
       ],
-      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов"
+      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов, Клерик Дин (Либресбей)"
     },
     {
       "n": "Жезл Изумрудной Розы",
@@ -593,9 +600,10 @@
       "rarity": "Особый",
       "img": "Ring_Archer.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Зомби"
+      "m": "Толпа Зомби, Джекс (Аллея Героев)"
     },
     {
       "n": "Сапфировый Амулет",
@@ -615,9 +623,10 @@
       "rarity": "Особый",
       "img": "Posoh_Jug_Vetra.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Послушники Смерти"
+      "m": "Послушники Смерти, Джекс (Аллея Героев)"
     },
     {
       "n": "Посох с Сапфиром",
@@ -630,6 +639,31 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев), Послушники Смерти"
+    },
+    {
+      "n": "Орб Иллюзий",
+      "name": "Орб Иллюзий",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orb_Illjuzii.png",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев), Толпа Зомби, Толпы Скелетов, Служители Тьмы"
+    },
+    {
+      "n": "Сфера Страха",
+      "name": "Сфера Страха",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sphere_Straha.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
+        "traders/ner-ilvir"
+      ],
+      "m": "Толпа Зомби, Толпы Скелетов, Служители Тьмы, Джекс (Аллея Героев), Ньер (Ильвир)"
     }
   ]
 }

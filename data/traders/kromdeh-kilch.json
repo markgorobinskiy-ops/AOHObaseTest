@@ -1,0 +1,19 @@
+{
+  "id": "traders/kromdeh-kilch",
+  "name": "Кромдех (Кильч)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Кожанка Скаута",
+      "name": "Кожанка Скаута",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kojanka_Skauta.png",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/kromdeh-kilch"
+      ],
+      "m": "Охрана Торговца, Кромдех (Кильч)"
+    }
+  ]
+}

@@ -80,9 +80,10 @@
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Клеймор",
@@ -127,10 +128,11 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
+        "traders/kalle-staraya-zastava",
         "undead/medilanskoe_nagore/labirint/logovo-minotavra",
         "undead/topi"
       ],
-      "m": "Дух Огня, Страж, Привратник, Труп, Гидра, Энт, Изгнанники, Стражи Подземелий, Загубленная Душа, Зверь, Дикие Пегасы, Хранители Подземелий"
+      "m": "Дух Огня, Страж, Привратник, Труп, Гидра, Энт, Изгнанники, Стражи Подземелий, Загубленная Душа, Зверь, Дикие Пегасы, Хранители Подземелий, Каллэ (Старая Застава)"
     },
     {
       "n": "Искрящийся Орб",
@@ -233,9 +235,10 @@
       "img": "Shield_HellFire.jpg",
       "locs": [
         "humans/sredinnoe-poberezhe",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Снеговик, Стражи Подземелий"
+      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев)"
     },
     {
       "n": "Костяной Нож",
@@ -371,9 +374,10 @@
       "img": "Bow_Sea_Human.png",
       "locs": [
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/kalle-staraya-zastava"
       ],
-      "m": "Джекер Ворюга (Карагвур Пост), Страж Подземелий"
+      "m": "Джекер Ворюга (Карагвур Пост), Страж Подземелий, Каллэ (Старая Застава)"
     },
     {
       "n": "Щит Семи Громов",

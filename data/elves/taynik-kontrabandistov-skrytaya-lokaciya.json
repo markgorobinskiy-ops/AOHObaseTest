@@ -200,9 +200,10 @@
       "rarity": "Особый",
       "img": "Kojanka_Skauta.png",
       "locs": [
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/kromdeh-kilch"
       ],
-      "m": "Охрана Торговца"
+      "m": "Охрана Торговца, Кромдех (Кильч)"
     },
     {
       "n": "Грозовой Панцирь",
@@ -299,9 +300,10 @@
       "img": "Pauk_Plasch.png",
       "locs": [
         "demons/unkhu",
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Охрана Торговца, Рейдер"
+      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев)"
     },
     {
       "n": "Каменная Коса",

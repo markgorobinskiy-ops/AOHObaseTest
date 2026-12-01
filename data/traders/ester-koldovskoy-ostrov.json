@@ -37,9 +37,10 @@
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев)"
     },
     {
       "n": "Красный Кафтан",
@@ -729,9 +730,10 @@
       "rarity": "Особый",
       "img": "Kaftan_Iz_Roz.png",
       "locs": [
+        "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев)"
     },
     {
       "n": "Кольцо Небесной Мудрости",
@@ -742,9 +744,10 @@
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "traders/klerik-din-libresbey"
       ],
-      "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров)"
+      "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров), Клерик Дин (Либресбей)"
     },
     {
       "n": "Эльфийская Сабля",
@@ -834,9 +837,10 @@
       "img": "Luk_Semi_Lun.png",
       "locs": [
         "elves/lordeleyn",
+        "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров), Изгнанники"
+      "m": "Эстер (Колдовской Остров), Изгнанники, Джекс (Аллея Героев)"
     },
     {
       "n": "Трезубец",

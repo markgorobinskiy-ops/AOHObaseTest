@@ -38,9 +38,10 @@
         "dwarves/dvarfhill_post",
         "elves/reniol/aurenfey",
         "humans/korneyl/peschery",
-        "humans/korneyl/peschery-vargov"
+        "humans/korneyl/peschery-vargov",
+        "traders/klerik-din-libresbey"
       ],
-      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов"
+      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов, Клерик Дин (Либресбей)"
     },
     {
       "n": "Теневой Капюшон",
@@ -52,9 +53,10 @@
         "elves/ilvir/peschery_elfov",
         "humans/korneyl",
         "humans/korneyl/peschery-vargov",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти"
+      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти, Джекс (Аллея Героев)"
     },
     {
       "n": "Эльфийские Перчатки",
@@ -65,9 +67,10 @@
       "locs": [
         "humans/korneyl/peschery-vargov",
         "humans/perekreste",
-        "orcs/orochya_step"
+        "orcs/orochya_step",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора"
+      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора, Джекс (Аллея Героев)"
     }
   ]
 }

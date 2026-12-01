@@ -94,9 +94,10 @@
       "img": "Druid_Posoh.jpg",
       "locs": [
         "humans/korneyl/peschery",
+        "traders/kalle-staraya-zastava",
         "undead/leyk-villazh"
       ],
-      "m": "Послушники Тьмы, Мёртвый Епископ"
+      "m": "Послушники Тьмы, Мёртвый Епископ, Каллэ (Старая Застава)"
     },
     {
       "n": "Жезл Семи Лун",

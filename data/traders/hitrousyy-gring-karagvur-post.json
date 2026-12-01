@@ -110,9 +110,10 @@
       "rarity": "Особый",
       "img": "Ledenejushiy_Posoh.png",
       "locs": [
+        "traders/dzheks-alleya-geroev",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Хитроусый Гринг (Карагвур Пост)"
+      "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Карающий Клинок",

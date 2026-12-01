@@ -73,9 +73,10 @@
         "humans/korneyl",
         "humans/korneyl/peschery",
         "humans/reyden",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Кричащее Лезвие",
@@ -98,9 +99,10 @@
       "img": "Tunika_iz_Vetra.jpg",
       "locs": [
         "humans/korneyl",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Бешенные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Бешенные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Теневой Капюшон",
@@ -112,9 +114,10 @@
         "elves/ilvir/peschery_elfov",
         "humans/korneyl",
         "humans/korneyl/peschery-vargov",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти"
+      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти, Джекс (Аллея Героев)"
     },
     {
       "n": "Капюшон Убийцы",

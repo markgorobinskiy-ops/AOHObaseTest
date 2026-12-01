@@ -14,9 +14,10 @@
         "humans/korneyl",
         "humans/korneyl/peschery",
         "humans/reyden",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Сторожевые Варги, Лесной Волк, Толпы Скелетов, Бешенные Черные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Перчатки из Рыбьей Чешуи",
@@ -28,9 +29,10 @@
         "dwarves/dvarfhill_post",
         "elves/reniol/aurenfey",
         "humans/korneyl/peschery",
-        "humans/korneyl/peschery-vargov"
+        "humans/korneyl/peschery-vargov",
+        "traders/klerik-din-libresbey"
       ],
-      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов"
+      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов, Клерик Дин (Либресбей)"
     }
   ]
 }

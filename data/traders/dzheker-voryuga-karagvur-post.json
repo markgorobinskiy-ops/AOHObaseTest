@@ -122,9 +122,10 @@
       "img": "Luna_Serp.jpg",
       "locs": [
         "humans/korneyl/peschery",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост)"
+      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Теневой Капюшон",
@@ -136,9 +137,10 @@
         "elves/ilvir/peschery_elfov",
         "humans/korneyl",
         "humans/korneyl/peschery-vargov",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти"
+      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти, Джекс (Аллея Героев)"
     },
     {
       "n": "Каменный Нож",
@@ -163,9 +165,10 @@
       "img": "Bow_Sea_Human.png",
       "locs": [
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/kalle-staraya-zastava"
       ],
-      "m": "Джекер Ворюга (Карагвур Пост), Страж Подземелий"
+      "m": "Джекер Ворюга (Карагвур Пост), Страж Подземелий, Каллэ (Старая Застава)"
     },
     {
       "n": "Лук-Призрак",

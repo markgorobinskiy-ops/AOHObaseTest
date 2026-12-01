@@ -48,9 +48,10 @@
         "dwarves/dvarfhill_post",
         "elves/reniol/aurenfey",
         "humans/korneyl/peschery",
-        "humans/korneyl/peschery-vargov"
+        "humans/korneyl/peschery-vargov",
+        "traders/klerik-din-libresbey"
       ],
-      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов"
+      "m": "Королевская Свора, Лесной Волк, Рейнджеры Изгои, Толпы Скелетов, Клерик Дин (Либресбей)"
     },
     {
       "n": "Лук Мертвеца",

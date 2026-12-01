@@ -1,0 +1,19 @@
+{
+  "id": "traders/brodyachiy-robert-tannervill",
+  "name": "Бродячий Роберт (Таннервилль)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Веселый Лук",
+      "name": "Веселый Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Veseliy_Luk.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/brodyachiy-robert-tannervill"
+      ],
+      "m": "Банда Скелетов, Бродячий Роберт (Таннервилль)"
+    }
+  ]
+}
