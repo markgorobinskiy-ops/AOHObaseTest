@@ -388,10 +388,11 @@
       "rarity": "Особый",
       "img": "Naginata_Flying_Sokol.png",
       "locs": [
+        "elves/tallen",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Стража"
     },
     {
       "n": "Жемчужный Посох",
@@ -770,10 +771,11 @@
       "locs": [
         "elves/lordeleyn",
         "humans/kromelvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Изгнанники, Аскер"
+      "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Изгнанники, Аскер, Глядящий в Воду"
     },
     {
       "n": "Огненная Накидка",

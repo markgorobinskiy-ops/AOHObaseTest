@@ -17,6 +17,19 @@
         "undead/pograniche-yug"
       ],
       "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники"
+    },
+    {
+      "n": "Нагината Летящий Сокол",
+      "name": "Нагината Летящий Сокол",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Naginata_Flying_Sokol.png",
+      "locs": [
+        "elves/tallen",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Стража"
     }
   ]
 }

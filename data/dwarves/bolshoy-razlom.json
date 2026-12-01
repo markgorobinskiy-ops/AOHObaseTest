@@ -95,9 +95,10 @@
       "img": "Fire_Cap.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Скелетов, Повелитель Разлома"
+      "m": "Толпа Скелетов, Повелитель Разлома, Джекс (Аллея Героев)"
     },
     {
       "n": "Искрящийся Орб",

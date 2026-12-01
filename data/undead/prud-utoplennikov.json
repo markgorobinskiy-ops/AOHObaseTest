@@ -81,11 +81,12 @@
       "img": "Dospeh_Polkovodca.jpg",
       "locs": [
         "dwarves/malye-tonneli",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/yordenskie-polya",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/prud-utoplennikov"
       ],
-      "m": "Старший Сын, Утопленник, Труп, Проклятые Големы"
+      "m": "Старший Сын, Утопленник, Труп, Проклятые Големы, Тиран"
     },
     {
       "n": "Хрустальный Доспех",

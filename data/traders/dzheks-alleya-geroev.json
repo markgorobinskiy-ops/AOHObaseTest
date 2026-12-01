@@ -521,6 +521,30 @@
         "undead/leyk-villazh"
       ],
       "m": "Толпа Зомби, Проклятый Энт, Мёртвый Маг, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Огненный Капюшон",
+      "name": "Огненный Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Cap.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Толпа Скелетов, Повелитель Разлома, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Щит с Клыками Виверны",
+      "name": "Щит с Клыками Виверны",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_Kiliki_Viverni.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
     }
   ]
 }

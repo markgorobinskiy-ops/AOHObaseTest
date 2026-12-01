@@ -556,10 +556,11 @@
       "rarity": "Особый",
       "img": "Naginata_Flying_Sokol.png",
       "locs": [
+        "elves/tallen",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Стража"
     },
     {
       "n": "Корабелла",

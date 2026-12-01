@@ -138,6 +138,21 @@
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
       "m": "Страж, Нежить, (Склепы), Бьющий в Бубен (Стойбище Пьющих Ветер), Тиран"
+    },
+    {
+      "n": "Доспех Полководца",
+      "name": "Доспех Полководца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dospeh_Polkovodca.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/yordenskie-polya",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Старший Сын, Утопленник, Труп, Проклятые Големы, Тиран"
     }
   ]
 }
