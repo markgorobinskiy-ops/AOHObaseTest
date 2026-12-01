@@ -585,6 +585,30 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Злые Разбойники, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Лук Барда",
+      "name": "Лук Барда",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Luk_Barda.jpg",
+      "locs": [
+        "elves/reniol/aurenfey",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Серебряные Сапоги",
+      "name": "Серебряные Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Sapogi.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейдер, Джекс (Аллея Героев)"
     }
   ]
 }

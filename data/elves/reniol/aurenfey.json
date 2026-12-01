@@ -83,9 +83,10 @@
       "rarity": "Особый",
       "img": "Luk_Barda.jpg",
       "locs": [
-        "elves/reniol/aurenfey"
+        "elves/reniol/aurenfey",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейнджеры Изгои"
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев)"
     },
     {
       "n": "Гномий Колчан",
