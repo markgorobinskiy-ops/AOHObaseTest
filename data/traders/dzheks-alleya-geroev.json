@@ -609,6 +609,31 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Рейдер, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Жезл Семи Лун",
+      "name": "Жезл Семи Лун",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Semi_Lun.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Послушники Тьмы, Мёртвый Епископ, Безумные Монахи, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Жезл Хранителей",
+      "name": "Жезл Хранителей",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Hranitelei.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
     }
   ]
 }
