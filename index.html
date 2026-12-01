@@ -441,6 +441,14 @@ async function subsPreview(path){
   return html + '</div>';
 }
 
+ /* — заполнение бейджей с количеством предметов — */
+function fillBadges(){
+  document.querySelectorAll('[data-badge]').forEach(el => {
+    const p = el.getAttribute('data-badge');
+    walkStats(p).then(st => { el.innerHTML = badge(st.items); });
+  });
+}
+
 /* ——— сбор предметов всей расы (с дедупликацией по имени) ——— */
 async function raceItemIndex(raceId){
   const out = [];
