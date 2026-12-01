@@ -65,6 +65,21 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Хранители Подземелий, Злые Пограничники"
+    },
+    {
+      "n": "Глефа Молний",
+      "name": "Глефа Молний",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glefa_Molniy.png",
+      "locs": [
+        "elves/tallen",
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/pograniche-yug"
+      ],
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники"
     }
   ]
 }

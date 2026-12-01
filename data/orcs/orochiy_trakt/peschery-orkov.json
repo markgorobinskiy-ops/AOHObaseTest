@@ -12,9 +12,10 @@
       "locs": [
         "elves/reniol",
         "humans/korneyl/peschery",
-        "orcs/orochiy_trakt/peschery-orkov"
+        "orcs/orochiy_trakt/peschery-orkov",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Пещерные Шаманы, Послушники Тьмы, Безумные Монахи"
+      "m": "Пещерные Шаманы, Послушники Тьмы, Безумные Монахи, Джекс (Аллея Героев)"
     }
   ]
 }

@@ -905,6 +905,21 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Глефа Молний",
+      "name": "Глефа Молний",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glefa_Molniy.png",
+      "locs": [
+        "elves/tallen",
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/pograniche-yug"
+      ],
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники"
     }
   ]
 }

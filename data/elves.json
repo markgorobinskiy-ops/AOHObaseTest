@@ -68,6 +68,11 @@
       "name": "Чаща Духов (Скрытая локация)",
       "id": "elves/chascha-duhov-skrytaya-lokaciya",
       "data": "data/elves/chascha-duhov-skrytaya-lokaciya.json"
+    },
+    {
+      "name": "Таллен",
+      "id": "elves/tallen",
+      "data": "data/elves/tallen.json"
     }
   ],
   "items": []

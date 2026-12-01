@@ -578,9 +578,10 @@
       "locs": [
         "elves/reniol",
         "humans/korneyl/peschery",
-        "orcs/orochiy_trakt/peschery-orkov"
+        "orcs/orochiy_trakt/peschery-orkov",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Пещерные Шаманы, Послушники Тьмы, Безумные Монахи"
+      "m": "Пещерные Шаманы, Послушники Тьмы, Безумные Монахи, Джекс (Аллея Героев)"
     },
     {
       "n": "Шаманская Палица",
@@ -664,6 +665,18 @@
         "traders/ner-ilvir"
       ],
       "m": "Толпа Зомби, Толпы Скелетов, Служители Тьмы, Джекс (Аллея Героев), Ньер (Ильвир)"
+    },
+    {
+      "n": "Посох Снежных Бурь",
+      "name": "Посох Снежных Бурь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_Snej_Buri.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев), Служители Тьмы"
     }
   ]
 }

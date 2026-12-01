@@ -10,9 +10,13 @@
       "rarity": "Особый",
       "img": "Glefa_Molniy.png",
       "locs": [
-        "traders/dzheks-alleya-geroev"
+        "elves/tallen",
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/pograniche-yug"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники"
     },
     {
       "n": "Серебряный Щит",
@@ -463,6 +467,32 @@
         "traders/ner-ilvir"
       ],
       "m": "Толпа Зомби, Толпы Скелетов, Служители Тьмы, Джекс (Аллея Героев), Ньер (Ильвир)"
+    },
+    {
+      "n": "Жезл Изумрудной Розы",
+      "name": "Жезл Изумрудной Розы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Izumrudnoi_Rozi.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery",
+        "orcs/orochiy_trakt/peschery-orkov",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Пещерные Шаманы, Послушники Тьмы, Безумные Монахи, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Посох Снежных Бурь",
+      "name": "Посох Снежных Бурь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_Snej_Buri.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев), Служители Тьмы"
     }
   ]
 }

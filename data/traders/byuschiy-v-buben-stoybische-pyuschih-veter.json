@@ -29,6 +29,19 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Павший Войн, Проклятые Големы, Бьющий в Бубен (Стойбище Пьющих Ветер)"
+    },
+    {
+      "n": "Мерцающий Доспех",
+      "name": "Мерцающий Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Mercajyschiy_Dospeh.jpg",
+      "locs": [
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Страж, Нежить, (Склепы), Бьющий в Бубен (Стойбище Пьющих Ветер), Тиран"
     }
   ]
 }
