@@ -80,6 +80,49 @@
         "undead/pograniche-yug"
       ],
       "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники"
+    },
+    {
+      "n": "Каменный Панцирь",
+      "name": "Каменный Панцирь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamenniy_Pancir.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/lordeleyn",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "humans/pograniche_sever",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта, Труп, Злой Пограничник"
+    },
+    {
+      "n": "Крикет",
+      "name": "Крикет",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kriket.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/pograniche_sever",
+        "orcs/zabroshennaya-stoyanka-orkov"
+      ],
+      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник"
+    },
+    {
+      "n": "Топор Немоты",
+      "name": "Топор Немоты",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Topor_Nemoti.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Обитатель Разлома, Хранители Подземелий, Стражи Подземелий, Злой Пограничник"
     }
   ]
 }

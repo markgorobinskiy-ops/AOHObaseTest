@@ -13,11 +13,12 @@
         "elves/ilvir",
         "elves/reniol/aurenfey",
         "humans/korneyl/peschery",
+        "humans/reyden/forvud",
         "orcs/severnyy-pik",
         "traders/esfir-prytkie-palchiki",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои"
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои, Нежить (Пещера Форвуда)"
     },
     {
       "n": "Меховые Перчатки",
@@ -87,6 +88,20 @@
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
       "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Изгнанники, Аскер, Глядящий в Воду"
+    },
+    {
+      "n": "Грозовой Панцирь",
+      "name": "Грозовой Панцирь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Grozoboi_Pancir.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/prud-utoplennikov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Утопленник, Труп, Охрана Торговца, Илль"
     }
   ]
 }

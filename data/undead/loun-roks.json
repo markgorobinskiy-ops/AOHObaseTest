@@ -79,9 +79,10 @@
       "img": "Pei_Krov.jpg",
       "locs": [
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "undead/loun-roks"
+        "undead/loun-roks",
+        "undead/pograniche-yug"
       ],
-      "m": "Степняк, Стражи Подземелий"
+      "m": "Степняк, Стражи Подземелий, Злой Пограничник"
     }
   ]
 }

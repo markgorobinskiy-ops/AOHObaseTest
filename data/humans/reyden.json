@@ -327,6 +327,31 @@
         "humans/reyden"
       ],
       "m": "Разбойники"
+    },
+    {
+      "n": "Кольцо Зоркого Лучника",
+      "name": "Кольцо Зоркого Лучника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ring_Archer.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "humans/reyden",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Толпа Зомби, Джекс (Аллея Героев), Нежить"
+    },
+    {
+      "n": "Орочий Топор",
+      "name": "Орочий Топор",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orki_Topor.png",
+      "locs": [
+        "humans/reyden",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Злые Разбойники, Джекс (Аллея Героев)"
     }
   ]
 }

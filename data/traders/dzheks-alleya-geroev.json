@@ -416,9 +416,10 @@
       "img": "Ring_Archer.jpg",
       "locs": [
         "humans/korneyl/peschery",
+        "humans/reyden",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Зомби, Джекс (Аллея Героев)"
+      "m": "Толпа Зомби, Джекс (Аллея Героев), Нежить"
     },
     {
       "n": "Посох Южного Ветра",
@@ -545,6 +546,45 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Поющий Клинок",
+      "name": "Поющий Клинок",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Song_Klinok.png",
+      "locs": [
+        "elves/reniol",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Жезл Горящего Разума",
+      "name": "Жезл Горящего Разума",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Fire_Razum.jpg",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Страж, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Орочий Топор",
+      "name": "Орочий Топор",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orki_Topor.png",
+      "locs": [
+        "humans/reyden",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Злые Разбойники, Джекс (Аллея Героев)"
     }
   ]
 }

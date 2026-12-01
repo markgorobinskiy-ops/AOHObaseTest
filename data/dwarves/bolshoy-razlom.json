@@ -159,9 +159,10 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/pograniche_sever",
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп"
+      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник"
     },
     {
       "n": "Обсидиановая Сфера",
@@ -221,9 +222,10 @@
       "img": "Topor_Nemoti.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Обитатель Разлома, Хранители Подземелий, Стражи Подземелий"
+      "m": "Обитатель Разлома, Хранители Подземелий, Стражи Подземелий, Злой Пограничник"
     },
     {
       "n": "Перчатки Саламандры",

@@ -215,9 +215,10 @@
       "img": "Topor_Nemoti.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Обитатель Разлома, Хранители Подземелий, Стражи Подземелий"
+      "m": "Обитатель Разлома, Хранители Подземелий, Стражи Подземелий, Злой Пограничник"
     },
     {
       "n": "Короткий Лук Всадника",
@@ -675,9 +676,10 @@
       "img": "Pei_Krov.jpg",
       "locs": [
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "undead/loun-roks"
+        "undead/loun-roks",
+        "undead/pograniche-yug"
       ],
-      "m": "Степняк, Стражи Подземелий"
+      "m": "Степняк, Стражи Подземелий, Злой Пограничник"
     }
   ]
 }

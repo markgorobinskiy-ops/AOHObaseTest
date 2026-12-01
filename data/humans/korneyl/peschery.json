@@ -488,11 +488,12 @@
         "elves/ilvir",
         "elves/reniol/aurenfey",
         "humans/korneyl/peschery",
+        "humans/reyden/forvud",
         "orcs/severnyy-pik",
         "traders/esfir-prytkie-palchiki",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои"
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои, Нежить (Пещера Форвуда)"
     },
     {
       "n": "Пиратский Короткий Лук",
@@ -604,9 +605,10 @@
       "img": "Ring_Archer.jpg",
       "locs": [
         "humans/korneyl/peschery",
+        "humans/reyden",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Зомби, Джекс (Аллея Героев)"
+      "m": "Толпа Зомби, Джекс (Аллея Героев), Нежить"
     },
     {
       "n": "Сапфировый Амулет",

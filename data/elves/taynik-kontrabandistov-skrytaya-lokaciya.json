@@ -214,9 +214,10 @@
       "locs": [
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/zabroshennaya-stoyanka-orkov",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Утопленник, Труп, Охрана Торговца"
+      "m": "Утопленник, Труп, Охрана Торговца, Илль"
     },
     {
       "n": "Изумрудные Латы",

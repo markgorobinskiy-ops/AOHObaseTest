@@ -28,6 +28,23 @@
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Ужас Подземелий, Эстер (Колдовской Остров), Разбойники, Изгнанники"
+    },
+    {
+      "n": "Гномий Колчан",
+      "name": "Гномий Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Kolchan.jpg",
+      "locs": [
+        "elves/ilvir",
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "humans/reyden/forvud",
+        "orcs/severnyy-pik",
+        "traders/esfir-prytkie-palchiki",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои, Нежить (Пещера Форвуда)"
     }
   ]
 }

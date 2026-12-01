@@ -54,9 +54,10 @@
       "rarity": "Особый",
       "img": "Jezl_Fire_Razum.jpg",
       "locs": [
+        "traders/dzheks-alleya-geroev",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Страж"
+      "m": "Страж, Джекс (Аллея Героев)"
     },
     {
       "n": "Мерцающий Доспех",

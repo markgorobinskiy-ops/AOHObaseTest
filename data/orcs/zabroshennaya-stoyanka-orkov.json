@@ -97,9 +97,10 @@
       "locs": [
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/zabroshennaya-stoyanka-orkov",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Утопленник, Труп, Охрана Торговца"
+      "m": "Утопленник, Труп, Охрана Торговца, Илль"
     },
     {
       "n": "Глаз Мантикоры",
@@ -193,10 +194,11 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "elves/lordeleyn",
         "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "humans/pograniche_sever",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта, Труп"
+      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта, Труп, Злой Пограничник"
     },
     {
       "n": "Крикет",
@@ -207,9 +209,10 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/pograniche_sever",
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
-      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп"
+      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник"
     }
   ]
 }
