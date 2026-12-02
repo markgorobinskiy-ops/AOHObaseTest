@@ -278,6 +278,20 @@
         "undead/pograniche-yug"
       ],
       "m": "Степняк, Стражи Подземелий, Злой Пограничник, Демоны, Проклятые Големы"
+    },
+    {
+      "n": "Инеевая Кираса",
+      "name": "Инеевая Кираса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ineevaja_Kirassa.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/malye-tonneli",
+        "dwarves/ubezhische-zortana",
+        "humans/sredinnoe-poberezhe"
+      ],
+      "m": "Снеговик, Обитатель Разлома, Слуга, Демоны, Проклятые Големы"
     }
   ]
 }

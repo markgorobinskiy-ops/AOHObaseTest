@@ -63,9 +63,10 @@
       "locs": [
         "elves/reniol",
         "humans/korneyl",
-        "humans/perekreste"
+        "humans/perekreste",
+        "humans/pograniche_sever"
       ],
-      "m": "Разбойники, Злые Разбойники, Злодеи"
+      "m": "Разбойники, Злые Разбойники, Злодеи, Беглец"
     },
     {
       "n": "Рунический Меч",

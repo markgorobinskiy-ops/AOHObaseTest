@@ -1,0 +1,21 @@
+{
+  "id": "traders/gromfirr-skitalec-podzemnyy-garrgrin",
+  "name": "Громфирр Скиталец (Подземный Гарргрин)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Паучий Плащ",
+      "name": "Паучий Плащ",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pauk_Plasch.png",
+      "locs": [
+        "demons/unkhu",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/dzheks-alleya-geroev",
+        "traders/gromfirr-skitalec-podzemnyy-garrgrin"
+      ],
+      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев), Громфирр Скиталец (Подземный Гарргрин)"
+    }
+  ]
+}

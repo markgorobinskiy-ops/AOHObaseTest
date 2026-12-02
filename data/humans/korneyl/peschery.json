@@ -150,9 +150,10 @@
       "rarity": "Особый",
       "img": "Plamen_Ring.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "undead/leyk-villazh"
       ],
-      "m": "Толпа Зомби"
+      "m": "Толпа Зомби, Мёртвый Маг"
     },
     {
       "n": "Вычурная Шляпа",
@@ -598,9 +599,10 @@
       "rarity": "Особый",
       "img": "Shaman_Palica.jpg",
       "locs": [
+        "elves/reniol",
         "humans/korneyl/peschery"
       ],
-      "m": "Послушники Тьмы"
+      "m": "Послушники Тьмы, Темные Монахи"
     },
     {
       "n": "Кольцо Зоркого Лучника",

@@ -143,9 +143,33 @@
       "rarity": "Особый",
       "img": "Jezl_s_Rubinom.jpg",
       "locs": [
+        "humans/pograniche_sever",
         "undead/leyk-villazh"
       ],
-      "m": "Инквизитор"
+      "m": "Инквизитор, Беглец"
+    },
+    {
+      "n": "Пламенеющее Кольцо",
+      "name": "Пламенеющее Кольцо",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Plamen_Ring.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "undead/leyk-villazh"
+      ],
+      "m": "Толпа Зомби, Мёртвый Маг"
+    },
+    {
+      "n": "Двойная Коса",
+      "name": "Двойная Коса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dvoinaja_Kosa.png",
+      "locs": [
+        "undead/leyk-villazh"
+      ],
+      "m": "Страж Моста, Житель"
     }
   ]
 }

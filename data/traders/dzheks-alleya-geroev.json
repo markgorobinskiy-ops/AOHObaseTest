@@ -370,9 +370,10 @@
       "locs": [
         "demons/unkhu",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "traders/gromfirr-skitalec-podzemnyy-garrgrin"
       ],
-      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев)"
+      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев), Громфирр Скиталец (Подземный Гарргрин)"
     },
     {
       "n": "Леденеющий Посох",
@@ -727,6 +728,18 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Рейдер, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Булатный Кинжал",
+      "name": "Булатный Кинжал",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Bulat_Kinjal.jpg",
+      "locs": [
+        "elves/reniol/aurenfey",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев)"
     }
   ]
 }

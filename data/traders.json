@@ -76,6 +76,11 @@
       "name": "СундукОднослотник (Деревня Умалишенных)",
       "id": "traders/sundukodnoslotnik-derevnya-umalishennyh",
       "data": "data/traders/sundukodnoslotnik-derevnya-umalishennyh.json"
+    },
+    {
+      "name": "Громфирр Скиталец (Подземный Гарргрин)",
+      "id": "traders/gromfirr-skitalec-podzemnyy-garrgrin",
+      "data": "data/traders/gromfirr-skitalec-podzemnyy-garrgrin.json"
     }
   ],
   "items": []

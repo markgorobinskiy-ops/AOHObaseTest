@@ -72,9 +72,10 @@
       "rarity": "Особый",
       "img": "Bulat_Kinjal.jpg",
       "locs": [
-        "elves/reniol/aurenfey"
+        "elves/reniol/aurenfey",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейнджеры Изгои"
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев)"
     },
     {
       "n": "Лук Барда",

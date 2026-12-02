@@ -176,9 +176,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian/podzemele-lok-tarian",
         "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Воевода, Гора Трупов, Охрана Торговца, Эстер (Колдовской Остров)"
+      "m": "Воевода, Гора Трупов, Охрана Торговца, Эстер (Колдовской Остров), Страж Лабиринта"
     },
     {
       "n": "Сапоги Ледяных Мостов",
@@ -302,9 +303,10 @@
       "locs": [
         "demons/unkhu",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "traders/gromfirr-skitalec-podzemnyy-garrgrin"
       ],
-      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев)"
+      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев), Громфирр Скиталец (Подземный Гарргрин)"
     },
     {
       "n": "Каменная Коса",

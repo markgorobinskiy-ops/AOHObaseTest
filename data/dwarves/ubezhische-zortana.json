@@ -111,10 +111,11 @@
       "img": "Ineevaja_Kirassa.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "dwarves/malye-tonneli",
         "dwarves/ubezhische-zortana",
         "humans/sredinnoe-poberezhe"
       ],
-      "m": "Снеговик, Обитатель Разлома, Слуга"
+      "m": "Снеговик, Обитатель Разлома, Слуга, Демоны, Проклятые Големы"
     }
   ]
 }

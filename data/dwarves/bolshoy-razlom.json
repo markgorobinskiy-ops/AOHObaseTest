@@ -146,10 +146,11 @@
       "img": "Ineevaja_Kirassa.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
+        "dwarves/malye-tonneli",
         "dwarves/ubezhische-zortana",
         "humans/sredinnoe-poberezhe"
       ],
-      "m": "Снеговик, Обитатель Разлома, Слуга"
+      "m": "Снеговик, Обитатель Разлома, Слуга, Демоны, Проклятые Големы"
     },
     {
       "n": "Крикет",
@@ -272,6 +273,20 @@
         "traders/esfir-prytkie-palchiki"
       ],
       "m": "Бешенный Единорог, Злые Кочевники, Зверь, Медведь, Волк, Тень, Страж, Привратник, Черные Варги, Дикий Варг, Кабан, Обитатель Глубин, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+    },
+    {
+      "n": "Сеющий Ужас",
+      "name": "Сеющий Ужас",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Seyjushiy_Ujas.png",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "elves/lordeleyn",
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Джекер Ворюга (Карагвур Пост), Изгнанники, Страж Лабиринта (Громовержец), Обитатель Разлома"
     }
   ]
 }

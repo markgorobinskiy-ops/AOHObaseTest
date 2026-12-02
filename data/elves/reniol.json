@@ -121,9 +121,10 @@
       "locs": [
         "elves/reniol",
         "humans/korneyl",
-        "humans/perekreste"
+        "humans/perekreste",
+        "humans/pograniche_sever"
       ],
-      "m": "Разбойники, Злые Разбойники, Злодеи"
+      "m": "Разбойники, Злые Разбойники, Злодеи, Беглец"
     },
     {
       "n": "Жезл Изумрудной Розы",
@@ -260,6 +261,33 @@
         "undead/topi"
       ],
       "m": "Болотные Шаманы, Энт, Снеговик, Мёртвый Орк, Беглец, Дух Огня, Тень, Страж, Привратник, Обитатель Разлома, Проклятые Големы, Мёртвый Рудокоп, Бес, Бешенные Грифоны"
+    },
+    {
+      "n": "Лазурный Чешуйчатый Щит",
+      "name": "Лазурный Чешуйчатый Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Lazurnij_Chashuijatii_Shield.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "elves/reniol",
+        "humans/lok-tarian",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "undead/loun-roks"
+      ],
+      "m": "Холодное Железо, Глядящий в Воду, Изгнанники, Степняк, Разбойники"
+    },
+    {
+      "n": "Шаманская Палица",
+      "name": "Шаманская Палица",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shaman_Palica.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery"
+      ],
+      "m": "Послушники Тьмы, Темные Монахи"
     }
   ]
 }

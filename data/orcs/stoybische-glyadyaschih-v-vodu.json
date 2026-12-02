@@ -283,11 +283,12 @@
       "img": "Lazurnij_Chashuijatii_Shield.jpg",
       "locs": [
         "elves/lordeleyn",
+        "elves/reniol",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "undead/loun-roks"
       ],
-      "m": "Холодное Железо, Глядящий в Воду, Изгнанники, Степняк"
+      "m": "Холодное Железо, Глядящий в Воду, Изгнанники, Степняк, Разбойники"
     },
     {
       "n": "Поющий Клинок",

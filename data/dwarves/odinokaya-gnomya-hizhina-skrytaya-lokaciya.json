@@ -135,9 +135,10 @@
       "locs": [
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
-        "undead/poselenie_v_delte/peschery_pod_rekoy"
+        "undead/poselenie_v_delte/peschery_pod_rekoy",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Страж, Нежить, (Склепы), Бьющий в Бубен (Стойбище Пьющих Ветер), Тиран"
+      "m": "Страж, Нежить, (Склепы), Бьющий в Бубен (Стойбище Пьющих Ветер), Тиран, Илль"
     },
     {
       "n": "Доспех Полководца",

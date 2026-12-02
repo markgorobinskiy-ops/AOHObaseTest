@@ -391,11 +391,12 @@
       "img": "Lazurnij_Chashuijatii_Shield.jpg",
       "locs": [
         "elves/lordeleyn",
+        "elves/reniol",
         "humans/lok-tarian",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "undead/loun-roks"
       ],
-      "m": "Холодное Железо, Глядящий в Воду, Изгнанники, Степняк"
+      "m": "Холодное Железо, Глядящий в Воду, Изгнанники, Степняк, Разбойники"
     },
     {
       "n": "Гладиус",
@@ -466,10 +467,12 @@
       "rarity": "Особый",
       "img": "Seyjushiy_Ujas.png",
       "locs": [
+        "dwarves/bolshoy-razlom",
         "elves/lordeleyn",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Джекер Ворюга (Карагвур Пост), Изгнанники"
+      "m": "Джекер Ворюга (Карагвур Пост), Изгнанники, Страж Лабиринта (Громовержец), Обитатель Разлома"
     }
   ]
 }

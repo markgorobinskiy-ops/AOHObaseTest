@@ -148,6 +148,32 @@
         "humans/pograniche_sever"
       ],
       "m": "Беглец"
+    },
+    {
+      "n": "Кричащее Лезвие",
+      "name": "Кричащее Лезвие",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Krik_Lezvie.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl",
+        "humans/perekreste",
+        "humans/pograniche_sever"
+      ],
+      "m": "Разбойники, Злые Разбойники, Злодеи, Беглец"
+    },
+    {
+      "n": "Жезл с Рубином",
+      "name": "Жезл с Рубином",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_s_Rubinom.jpg",
+      "locs": [
+        "humans/pograniche_sever",
+        "undead/leyk-villazh"
+      ],
+      "m": "Инквизитор, Беглец"
     }
   ]
 }

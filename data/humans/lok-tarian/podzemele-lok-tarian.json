@@ -38,9 +38,10 @@
       "img": "Runniy_Molot.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
-        "orcs/zabroshennaya-stoyanka-orkov"
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Гора Трупов, Труп"
+      "m": "Гора Трупов, Труп, Страж Лабиринта"
     },
     {
       "n": "Копьё Скорости",
@@ -77,9 +78,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian/podzemele-lok-tarian",
         "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Воевода, Гора Трупов, Охрана Торговца, Эстер (Колдовской Остров)"
+      "m": "Воевода, Гора Трупов, Охрана Торговца, Эстер (Колдовской Остров), Страж Лабиринта"
     },
     {
       "n": "Серебряный Клеймор",

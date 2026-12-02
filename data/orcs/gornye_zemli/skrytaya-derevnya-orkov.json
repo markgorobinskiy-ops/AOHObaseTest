@@ -13,6 +13,28 @@
         "orcs/gornye_zemli/skrytaya-derevnya-orkov"
       ],
       "m": "Волк, Кабан, Грифон"
+    },
+    {
+      "n": "Церемониальная Булава",
+      "name": "Церемониальная Булава",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ceremon_bulava.jpg",
+      "locs": [
+        "orcs/gornye_zemli/skrytaya-derevnya-orkov"
+      ],
+      "m": "Волк, Кабан, Грифон"
+    },
+    {
+      "n": "Кровавая Коса",
+      "name": "Кровавая Коса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Blood_KOSA.jpg",
+      "locs": [
+        "orcs/gornye_zemli/skrytaya-derevnya-orkov"
+      ],
+      "m": "Волк, Кабан, Грифон"
     }
   ]
 }

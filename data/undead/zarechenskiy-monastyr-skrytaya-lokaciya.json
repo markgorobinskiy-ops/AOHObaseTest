@@ -102,6 +102,34 @@
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
       "m": "Утопленник, Труп, Охрана Торговца, Илль"
+    },
+    {
+      "n": "Керамический Лук",
+      "name": "Керамический Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Keramika_Bow.png",
+      "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий, Аскер"
+    },
+    {
+      "n": "Мерцающий Доспех",
+      "name": "Мерцающий Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Mercajyschiy_Dospeh.jpg",
+      "locs": [
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
+        "undead/poselenie_v_delte/peschery_pod_rekoy",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Страж, Нежить, (Склепы), Бьющий в Бубен (Стойбище Пьющих Ветер), Тиран, Илль"
     }
   ]
 }

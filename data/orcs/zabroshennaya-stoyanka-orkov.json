@@ -152,9 +152,10 @@
       "img": "Runniy_Molot.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
-        "orcs/zabroshennaya-stoyanka-orkov"
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Гора Трупов, Труп"
+      "m": "Гора Трупов, Труп, Страж Лабиринта"
     },
     {
       "n": "Посох Перепутья",

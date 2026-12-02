@@ -196,9 +196,10 @@
       "locs": [
         "demons/unkhu",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "traders/gromfirr-skitalec-podzemnyy-garrgrin"
       ],
-      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев)"
+      "m": "Охрана Торговца, Рейдер, Джекс (Аллея Героев), Громфирр Скиталец (Подземный Гарргрин)"
     },
     {
       "n": "Серебряные Сапоги",

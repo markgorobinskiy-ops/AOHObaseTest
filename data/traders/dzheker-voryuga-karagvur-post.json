@@ -285,9 +285,10 @@
       "locs": [
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий, Аскер"
     },
     {
       "n": "Сеющий Ужас",
@@ -296,10 +297,12 @@
       "rarity": "Особый",
       "img": "Seyjushiy_Ujas.png",
       "locs": [
+        "dwarves/bolshoy-razlom",
         "elves/lordeleyn",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Джекер Ворюга (Карагвур Пост), Изгнанники"
+      "m": "Джекер Ворюга (Карагвур Пост), Изгнанники, Страж Лабиринта (Громовержец), Обитатель Разлома"
     },
     {
       "n": "Драконий Ошейник",
