@@ -59,6 +59,7 @@
         "demons/potuhshiy-vulkan-portalnaya-zona",
         "demons/thahashsh",
         "dwarves/koldstoun-post",
+        "dwarves/medvezhiy-les",
         "elves/montsilvar",
         "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
@@ -106,12 +107,13 @@
         "dwarves/yuzhnyy_pik",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "humans/tannervill",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь, Зверь"
     }
   ]
 }

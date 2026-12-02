@@ -46,6 +46,18 @@
         "undead/medilanskoe_nagore"
       ],
       "m": "Рейдер, Джекс (Аллея Героев), Горец"
+    },
+    {
+      "n": "Накидка Морских Брызг",
+      "name": "Накидка Морских Брызг",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nakidka_More_Brizg.png",
+      "locs": [
+        "demons/unkhu",
+        "undead/medilanskoe_nagore"
+      ],
+      "m": "Рейдер, Горцы"
     }
   ]
 }

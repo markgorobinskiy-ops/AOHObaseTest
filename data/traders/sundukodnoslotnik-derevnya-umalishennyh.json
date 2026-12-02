@@ -76,6 +76,65 @@
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
       "m": "Свирепые Орки, СундукОднослотник (Деревня Умалишенных), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Гномья Руна",
+      "name": "Гномья Руна",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomja_Runa.jpg",
+      "locs": [
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/yuzhnyy_pik",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "elves/nael_tae",
+        "elves/reniol",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
+        "undead/topi"
+      ],
+      "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы, Эстер (Колдовской Остров), Стражи Подземелий, Хранители Подземелий, Пещеры Наг, СундукОднослотник (Деревня Умалишенных)"
+    },
+    {
+      "n": "Панцирь Теней",
+      "name": "Панцирь Теней",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pancir_Tenei.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "Охрана Торговца, СундукОднослотник (Деревня Умалишенных)"
+    },
+    {
+      "n": "Рысья Кожанка",
+      "name": "Рысья Кожанка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Risja_Kojanka.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
+    },
+    {
+      "n": "Рунная Рубашка",
+      "name": "Рунная Рубашка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Runnaja_Rubaha.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
     }
   ]
 }

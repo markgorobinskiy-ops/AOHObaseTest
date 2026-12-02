@@ -301,9 +301,10 @@
       "locs": [
         "demons/ashtumh",
         "demons/uohatumh",
+        "orcs/zabroshennaya-stoyanka-orkov",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Дух Огня, Миссионеры, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Дух Огня, Миссионеры, Эль Контрабандист (Тайник Контрабандистов), Труп"
     },
     {
       "n": "Сфера Фей",

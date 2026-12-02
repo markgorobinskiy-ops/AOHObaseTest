@@ -70,9 +70,10 @@
       "locs": [
         "elves/lordeleyn",
         "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Изгнанники, Стражи Подземелий, Боец"
+      "m": "Изгнанники, Стражи Подземелий, Боец, Хранители Подземелий"
     }
   ]
 }

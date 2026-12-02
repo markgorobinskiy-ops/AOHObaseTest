@@ -74,6 +74,7 @@
         "demons/potuhshiy-vulkan-portalnaya-zona",
         "demons/thahashsh",
         "dwarves/koldstoun-post",
+        "dwarves/medvezhiy-les",
         "elves/montsilvar",
         "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
@@ -121,9 +122,10 @@
         "elves/reniol",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/topi"
       ],
-      "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы, Эстер (Колдовской Остров), Стражи Подземелий, Хранители Подземелий, Пещеры Наг"
+      "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы, Эстер (Колдовской Остров), Стражи Подземелий, Хранители Подземелий, Пещеры Наг, СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Колчан Аристократа",

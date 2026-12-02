@@ -86,6 +86,7 @@
         "demons/potuhshiy-vulkan-portalnaya-zona",
         "demons/thahashsh",
         "dwarves/koldstoun-post",
+        "dwarves/medvezhiy-les",
         "elves/montsilvar",
         "elves/nael_tae",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
@@ -196,6 +197,20 @@
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Джекер Ворюга (Карагвур Пост), Изгнанники, Страж Лабиринта (Громовержец), Обитатель Разлома"
+    },
+    {
+      "n": "Малая Боевая Коса",
+      "name": "Малая Боевая Коса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Malaja_Boevaja_Kosa.jpg",
+      "locs": [
+        "elves/lordeleyn",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Изгнанники, Стражи Подземелий, Боец, Хранители Подземелий"
     }
   ]
 }

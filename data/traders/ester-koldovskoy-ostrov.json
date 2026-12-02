@@ -387,12 +387,13 @@
         "dwarves/yuzhnyy_pik",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "humans/tannervill",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь, Зверь"
     },
     {
       "n": "Амулет Боевого Мага",
@@ -438,9 +439,10 @@
       "rarity": "Особый",
       "img": "Runnaja_Rubaha.png",
       "locs": [
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Крылатый Меч",
@@ -533,9 +535,10 @@
       "locs": [
         "demons/unkhu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Гладиус",
@@ -792,9 +795,10 @@
         "elves/reniol",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/topi"
       ],
-      "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы, Эстер (Колдовской Остров), Стражи Подземелий, Хранители Подземелий, Пещеры Наг"
+      "m": "Мёртвый Рудокоп, Стражи Подземелий, Тень, Страж, Привратник, Цербер Тени, Дух, Гидра, Древний, Одержимые, Дикие Пегасы, Эстер (Колдовской Остров), Стражи Подземелий, Хранители Подземелий, Пещеры Наг, СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Кавалерийский Меч",
@@ -924,7 +928,7 @@
         "traders/ester-koldovskoy-ostrov",
         "undead/pograniche-yug"
       ],
-      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники"
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник"
     }
   ]
 }

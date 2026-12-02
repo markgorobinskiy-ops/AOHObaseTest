@@ -36,9 +36,10 @@
       "locs": [
         "demons/unkhu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Плащ Вечного Бродяги",
@@ -118,9 +119,10 @@
       "rarity": "Особый",
       "img": "Nakidka_More_Brizg.png",
       "locs": [
-        "demons/unkhu"
+        "demons/unkhu",
+        "undead/medilanskoe_nagore"
       ],
-      "m": "Рейдер"
+      "m": "Рейдер, Горцы"
     },
     {
       "n": "Спринтерские Сапоги",

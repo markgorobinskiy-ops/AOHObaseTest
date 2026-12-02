@@ -108,9 +108,10 @@
       "rarity": "Особый",
       "img": "Pancir_Tenei.jpg",
       "locs": [
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Охрана Торговца"
+      "m": "Охрана Торговца, СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Туника Духа Грозы",
@@ -346,12 +347,13 @@
         "dwarves/yuzhnyy_pik",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
+        "humans/hizhina-lesnika",
         "humans/tannervill",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь"
+      "m": "Горный Кабан, Волк, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Кабан, Охрана Торговца, Цербер, Медведь, Зверь"
     },
     {
       "n": "Малахитовая Сфера",
