@@ -47,9 +47,10 @@
       "rarity": "Особый",
       "img": "Plasch_Vechnogo_Brodjagi.jpg",
       "locs": [
-        "demons/unkhu"
+        "demons/unkhu",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейдер"
+      "m": "Рейдер, Джекс (Аллея Героев)"
     },
     {
       "n": "Плащ с Капюшоном",

@@ -1,0 +1,18 @@
+{
+  "id": "orcs/gornye_zemli/skrytaya-derevnya-orkov",
+  "name": "Скрытая Деревня Орков",
+  "sections": [],
+  "items": [
+    {
+      "n": "Шестопер",
+      "name": "Шестопер",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shestoper.png",
+      "locs": [
+        "orcs/gornye_zemli/skrytaya-derevnya-orkov"
+      ],
+      "m": "Волк, Кабан, Грифон"
+    }
+  ]
+}

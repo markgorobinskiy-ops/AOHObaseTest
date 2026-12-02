@@ -1,6 +1,12 @@
 {
   "id": "orcs/9",
   "name": "Горные земли",
-  "sections": [],
+  "sections": [
+    {
+      "name": "Скрытая Деревня Орков",
+      "id": "orcs/gornye_zemli/skrytaya-derevnya-orkov",
+      "data": "data/orcs/gornye_zemli/skrytaya-derevnya-orkov.json"
+    }
+  ],
   "items": []
 }

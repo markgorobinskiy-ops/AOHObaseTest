@@ -715,6 +715,18 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Рейдер, Аурит (Наэль Таэ), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Плащ Вечного Бродяги",
+      "name": "Плащ Вечного Бродяги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Plasch_Vechnogo_Brodjagi.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейдер, Джекс (Аллея Героев)"
     }
   ]
 }
