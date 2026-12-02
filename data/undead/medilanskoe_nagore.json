@@ -33,6 +33,19 @@
         "undead/medilanskoe_nagore"
       ],
       "m": "Горцы"
+    },
+    {
+      "n": "Серебряные Сапоги",
+      "name": "Серебряные Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Sapogi.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/dzheks-alleya-geroev",
+        "undead/medilanskoe_nagore"
+      ],
+      "m": "Рейдер, Джекс (Аллея Героев), Горец"
     }
   ]
 }

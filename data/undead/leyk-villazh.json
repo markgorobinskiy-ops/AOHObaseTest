@@ -135,6 +135,17 @@
         "undead/leyk-villazh"
       ],
       "m": "Мёртвый Маг"
+    },
+    {
+      "n": "Жезл с Рубином",
+      "name": "Жезл с Рубином",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_s_Rubinom.jpg",
+      "locs": [
+        "undead/leyk-villazh"
+      ],
+      "m": "Инквизитор"
     }
   ]
 }

@@ -112,10 +112,11 @@
       "rarity": "Особый",
       "img": "Drobitel.jpg",
       "locs": [
+        "elves/tallen",
         "humans/lok-tarian/podzemele-lok-tarian",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Гора Трупов, Хранители Подземелий"
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы"
     },
     {
       "n": "Топор Ревенанта",

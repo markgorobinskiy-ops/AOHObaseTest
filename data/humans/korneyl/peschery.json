@@ -453,9 +453,10 @@
       "rarity": "Особый",
       "img": "Sekira_7_Lun.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Зомби"
+      "m": "Толпа Зомби, Джекс (Аллея Героев)"
     },
     {
       "n": "Кость Прорицателя",

@@ -207,9 +207,23 @@
       "img": "Serebro_Sapogi.jpg",
       "locs": [
         "demons/unkhu",
+        "traders/dzheks-alleya-geroev",
+        "undead/medilanskoe_nagore"
+      ],
+      "m": "Рейдер, Джекс (Аллея Героев), Горец"
+    },
+    {
+      "n": "Накидка Небесного Грома",
+      "name": "Накидка Небесного Грома",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nakidka_Nebesnogo_Groma.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/aurit-nael-tae",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейдер, Джекс (Аллея Героев)"
+      "m": "Рейдер, Аурит (Наэль Таэ), Джекс (Аллея Героев)"
     }
   ]
 }

@@ -79,11 +79,12 @@
       "rarity": "Особый",
       "img": "Pei_Krov.jpg",
       "locs": [
+        "dwarves/malye-tonneli",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/loun-roks",
         "undead/pograniche-yug"
       ],
-      "m": "Степняк, Стражи Подземелий, Злой Пограничник"
+      "m": "Степняк, Стражи Подземелий, Злой Пограничник, Демоны, Проклятые Големы"
     }
   ]
 }

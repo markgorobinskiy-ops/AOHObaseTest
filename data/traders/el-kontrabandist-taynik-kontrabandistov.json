@@ -836,9 +836,10 @@
       "rarity": "Особый",
       "img": "Black_Koja_Dospeh.png",
       "locs": [
+        "traders/aurit-nael-tae",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Аурит (Наэль Таэ)"
     },
     {
       "n": "Накидка Ордена",

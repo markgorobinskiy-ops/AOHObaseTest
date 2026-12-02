@@ -51,6 +51,19 @@
         "undead/topi"
       ],
       "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра, Стража"
+    },
+    {
+      "n": "Дробитель",
+      "name": "Дробитель",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Drobitel.jpg",
+      "locs": [
+        "elves/tallen",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы"
     }
   ]
 }

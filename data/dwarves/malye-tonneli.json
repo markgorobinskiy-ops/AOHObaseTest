@@ -264,6 +264,20 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны, Демон"
+    },
+    {
+      "n": "Пьющий Кровь",
+      "name": "Пьющий Кровь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pei_Krov.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/loun-roks",
+        "undead/pograniche-yug"
+      ],
+      "m": "Степняк, Стражи Подземелий, Злой Пограничник, Демоны, Проклятые Големы"
     }
   ]
 }

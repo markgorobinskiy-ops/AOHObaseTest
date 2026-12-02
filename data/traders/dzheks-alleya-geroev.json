@@ -99,9 +99,10 @@
       "rarity": "Особый",
       "img": "Jezl_Dead_Ploti.png",
       "locs": [
+        "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Беглец"
     },
     {
       "n": "Каменные сапоги",
@@ -608,9 +609,10 @@
       "img": "Serebro_Sapogi.jpg",
       "locs": [
         "demons/unkhu",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/medilanskoe_nagore"
       ],
-      "m": "Рейдер, Джекс (Аллея Героев)"
+      "m": "Рейдер, Джекс (Аллея Героев), Горец"
     },
     {
       "n": "Жезл Семи Лун",
@@ -635,7 +637,7 @@
       "locs": [
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Беглец"
     },
     {
       "n": "Веселый Лук",
@@ -688,6 +690,31 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Секира Семи Лун",
+      "name": "Секира Семи Лун",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sekira_7_Lun.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Толпа Зомби, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Накидка Небесного Грома",
+      "name": "Накидка Небесного Грома",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nakidka_Nebesnogo_Groma.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/aurit-nael-tae",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейдер, Аурит (Наэль Таэ), Джекс (Аллея Героев)"
     }
   ]
 }

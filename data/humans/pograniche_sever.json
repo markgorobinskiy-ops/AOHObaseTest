@@ -125,6 +125,29 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Обитатель Разлома, Хранители Подземелий, Стражи Подземелий, Злой Пограничник"
+    },
+    {
+      "n": "Жезл Мёртвой Плоти",
+      "name": "Жезл Мёртвой Плоти",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Dead_Ploti.png",
+      "locs": [
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев), Беглец"
+    },
+    {
+      "n": "Вино Богов",
+      "name": "Вино Богов",
+      "r": "Легендарный",
+      "rarity": "Легендарный",
+      "img": "Vine_of_God.jpg",
+      "locs": [
+        "humans/pograniche_sever"
+      ],
+      "m": "Беглец"
     }
   ]
 }

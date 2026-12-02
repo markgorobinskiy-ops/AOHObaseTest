@@ -15,6 +15,31 @@
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
       "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Аурит (Наэль Таэ)"
+    },
+    {
+      "n": "Чёрный Кожаный Доспех",
+      "name": "Чёрный Кожаный Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Black_Koja_Dospeh.png",
+      "locs": [
+        "traders/aurit-nael-tae",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Аурит (Наэль Таэ)"
+    },
+    {
+      "n": "Накидка Небесного Грома",
+      "name": "Накидка Небесного Грома",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nakidka_Nebesnogo_Groma.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/aurit-nael-tae",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейдер, Аурит (Наэль Таэ), Джекс (Аллея Героев)"
     }
   ]
 }
