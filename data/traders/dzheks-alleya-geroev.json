@@ -135,12 +135,13 @@
       "rarity": "Особый",
       "img": "Elf_Perchatki.jpg",
       "locs": [
+        "elves/reniol/aurenfey",
         "humans/korneyl/peschery-vargov",
         "humans/perekreste",
         "orcs/orochya_step",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора, Джекс (Аллея Героев)"
+      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора, Джекс (Аллея Героев), Предатели"
     },
     {
       "n": "Перчатки с Серебряными Шипами",
@@ -634,6 +635,58 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Веселый Лук",
+      "name": "Веселый Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Veseliy_Luk.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/brodyachiy-robert-tannervill",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Банда Скелетов, Бродячий Роберт (Таннервилль), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Перстень Глубинного Ужаса",
+      "name": "Перстень Глубинного Ужаса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perst_Glubinnogo_Ujasa.jpg",
+      "locs": [
+        "dwarves/sangard_post/peschery-pod-sangardom",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Банда Скелетов, Разбойники, Друиды, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Серебряная Лорика",
+      "name": "Серебряная Лорика",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Lorika.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Злодеи, Толпы Скелетов, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Эльфийская Сабля",
+      "name": "Эльфийская Сабля",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Elf_Sablja.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев)"
     }
   ]
 }

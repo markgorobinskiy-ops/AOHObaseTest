@@ -117,12 +117,13 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae",
+        "elves/tallen",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/topi"
       ],
-      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра"
+      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра, Стража"
     },
     {
       "n": "Глаз Мантикоры",
@@ -138,9 +139,10 @@
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
         "orcs/zabroshennaya-stoyanka-orkov",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Дикий Цербер, Минотавр, Страж, Привратник, Древний, Энт, Труп, Страж Души, Эль Контрабандист (Тайник Контрабандистов), Миссионеры"
+      "m": "Дикий Цербер, Минотавр, Страж, Привратник, Древний, Энт, Труп, Страж Души, Эль Контрабандист (Тайник Контрабандистов), Миссионеры, СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Колчан Аристократа",

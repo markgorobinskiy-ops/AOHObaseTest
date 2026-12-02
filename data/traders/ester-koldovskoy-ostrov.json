@@ -82,9 +82,10 @@
         "dwarves/garrgrin/chumnye-katakomby",
         "orcs/solonchaki",
         "traders/el-kontrabandist-taynik-kontrabandistov",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Страж Лабиринта, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Страж Лабиринта, Злые Кочевники, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Палаческий Меч",
@@ -758,9 +759,10 @@
       "rarity": "Особый",
       "img": "Elf_Sablja.png",
       "locs": [
+        "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев)"
     },
     {
       "n": "Дыхание Льда",

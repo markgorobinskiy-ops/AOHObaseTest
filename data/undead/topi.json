@@ -295,10 +295,11 @@
       "img": "Topor_Glubinnogo_Holoda.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/loun-roks",
         "undead/topi"
       ],
-      "m": "Гора Трупов, Гидра, Степняк"
+      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Радужный Жезл",
@@ -374,12 +375,13 @@
         "dwarves/sangard_post/kilmaat-13-yarus",
         "dwarves/yuzhnyy_pik",
         "elves/nael_tae",
+        "elves/tallen",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/topi"
       ],
-      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра"
+      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра, Стража"
     },
     {
       "n": "Каменная Коса",

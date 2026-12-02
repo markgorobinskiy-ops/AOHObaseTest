@@ -188,6 +188,18 @@
         "undead/topi"
       ],
       "m": "Болотные Шаманы, Викарии, Охрана Торговца"
+    },
+    {
+      "n": "Пепельный Жезл",
+      "name": "Пепельный Жезл",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Pepel_Jezl.png",
+      "locs": [
+        "demons/utahatt",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Викарии"
     }
   ]
 }

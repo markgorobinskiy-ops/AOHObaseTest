@@ -16,9 +16,10 @@
       "img": "Serebro_Lorika.jpg",
       "locs": [
         "elves/reniol",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Злодеи, Толпы Скелетов"
+      "m": "Злодеи, Толпы Скелетов, Джекс (Аллея Героев)"
     },
     {
       "n": "Шляпа Мастера",
@@ -76,9 +77,10 @@
       "img": "Run_Sword.jpg",
       "locs": [
         "elves/reniol",
-        "humans/perekreste"
+        "humans/perekreste",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Жестокие Разбойники, Грозные Разбойники"
+      "m": "Жестокие Разбойники, Грозные Разбойники, СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Каменный Нож",

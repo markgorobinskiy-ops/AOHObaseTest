@@ -11,9 +11,10 @@
       "img": "Veseliy_Luk.jpg",
       "locs": [
         "humans/korneyl/peschery",
-        "traders/brodyachiy-robert-tannervill"
+        "traders/brodyachiy-robert-tannervill",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Банда Скелетов, Бродячий Роберт (Таннервилль)"
+      "m": "Банда Скелетов, Бродячий Роберт (Таннервилль), Джекс (Аллея Героев)"
     },
     {
       "n": "Капюшон Алой Стрелы",
@@ -60,9 +61,10 @@
       "locs": [
         "dwarves/sangard_post/peschery-pod-sangardom",
         "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Банда Скелетов, Разбойники, Друиды, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Банда Скелетов, Разбойники, Друиды, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Перчатки Легендарного Рыцаря",
@@ -540,9 +542,10 @@
       "img": "Serebro_Lorika.jpg",
       "locs": [
         "elves/reniol",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Злодеи, Толпы Скелетов"
+      "m": "Злодеи, Толпы Скелетов, Джекс (Аллея Героев)"
     },
     {
       "n": "Ореховая Шляпа",

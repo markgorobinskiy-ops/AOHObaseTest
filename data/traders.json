@@ -71,6 +71,11 @@
       "name": "Каллэ (Старая Застава)",
       "id": "traders/kalle-staraya-zastava",
       "data": "data/traders/kalle-staraya-zastava.json"
+    },
+    {
+      "name": "СундукОднослотник (Деревня Умалишенных)",
+      "id": "traders/sundukodnoslotnik-derevnya-umalishennyh",
+      "data": "data/traders/sundukodnoslotnik-derevnya-umalishennyh.json"
     }
   ],
   "items": []

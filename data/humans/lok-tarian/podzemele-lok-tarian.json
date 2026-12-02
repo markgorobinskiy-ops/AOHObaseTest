@@ -11,10 +11,11 @@
       "img": "Topor_Glubinnogo_Holoda.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/loun-roks",
         "undead/topi"
       ],
-      "m": "Гора Трупов, Гидра, Степняк"
+      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Полумесяц",

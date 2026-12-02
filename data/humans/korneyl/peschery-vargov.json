@@ -65,12 +65,13 @@
       "rarity": "Особый",
       "img": "Elf_Perchatki.jpg",
       "locs": [
+        "elves/reniol/aurenfey",
         "humans/korneyl/peschery-vargov",
         "humans/perekreste",
         "orcs/orochya_step",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора, Джекс (Аллея Героев)"
+      "m": "Кровожадные Варги, Свирепые Варги, Королевская Свора, Джекс (Аллея Героев), Предатели"
     }
   ]
 }

@@ -296,9 +296,10 @@
       "rarity": "Особый",
       "img": "Seyjushiy_Ujas.png",
       "locs": [
+        "elves/lordeleyn",
         "traders/dzheker-voryuga-karagvur-post"
       ],
-      "m": "Джекер Ворюга (Карагвур Пост)"
+      "m": "Джекер Ворюга (Карагвур Пост), Изгнанники"
     },
     {
       "n": "Драконий Ошейник",
