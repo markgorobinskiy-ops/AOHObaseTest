@@ -97,9 +97,10 @@
       "img": "Hrustalniy_Dospeh.jpg",
       "locs": [
         "humans/reyden",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Утопленник, Безумные Разбойники"
+      "m": "Утопленник, Безумные Разбойники, Павший Воин"
     },
     {
       "n": "Искрящийся Орб",
@@ -174,9 +175,10 @@
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/pograniche-yug",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник, Павший Воин"
     }
   ]
 }

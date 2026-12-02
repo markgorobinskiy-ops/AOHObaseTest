@@ -15,9 +15,10 @@
         "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы"
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы, Павший Воин"
     },
     {
       "n": "Обсидиановая Сфера",
@@ -107,9 +108,10 @@
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "humans/pograniche_sever",
-        "orcs/zabroshennaya-stoyanka-orkov"
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник"
+      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник, Павший Воин"
     },
     {
       "n": "Топор Немоты",

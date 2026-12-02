@@ -21,9 +21,10 @@
         "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы"
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы, Павший Воин"
     },
     {
       "n": "Медный Доспех",
@@ -49,9 +50,10 @@
       "locs": [
         "dwarves/ubezhische-zortana",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Слуга, Злой Пограничник, Стражи Подземелий"
+      "m": "Слуга, Злой Пограничник, Стражи Подземелий, Павший Воин"
     },
     {
       "n": "Огненный Доспех",
@@ -79,9 +81,10 @@
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/pograniche-yug",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник, Павший Воин"
     },
     {
       "n": "Шлем Слепого Ужаса",

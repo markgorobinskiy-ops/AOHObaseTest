@@ -29,6 +29,150 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Павший Войн, Проклятые Големы, Бьющий в Бубен (Стойбище Пьющих Ветер)"
+    },
+    {
+      "n": "Каменный Топор",
+      "name": "Каменный Топор",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamen_Topor.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "traders/dzheks-alleya-geroev",
+        "undead/poselenie_v_delte/peschery_pod_rekoy",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Мёртвый Рудокоп, Страж, Джекс (Аллея Героев), Павший Воин"
+    },
+    {
+      "n": "Молот Бедствий",
+      "name": "Молот Бедствий",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Bedstviy.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/medilanskoe_nagore/labirint",
+        "undead/pograniche-yug",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы, Павший Воин"
+    },
+    {
+      "n": "Ледяной Панцирь",
+      "name": "Ледяной Панцирь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ice_Pancir.jpg",
+      "locs": [
+        "dwarves/ubezhische-zortana",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "undead/pograniche-yug",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Слуга, Злой Пограничник, Стражи Подземелий, Павший Воин"
+    },
+    {
+      "n": "Хрустальный Доспех",
+      "name": "Хрустальный Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Hrustalniy_Dospeh.jpg",
+      "locs": [
+        "humans/reyden",
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Утопленник, Безумные Разбойники, Павший Воин"
+    },
+    {
+      "n": "Метательный Топорик",
+      "name": "Метательный Топорик",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Metatelniy_Toporik.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/pograniche-yug",
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник, Павший Воин"
+    },
+    {
+      "n": "Обоюдоострый Орочий Топор",
+      "name": "Обоюдоострый Орочий Топор",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Obojudoostriy_Orochiy_Topor.jpg",
+      "locs": [
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Труп, Стражи Подземелий, Павший Воин"
+    },
+    {
+      "n": "Обсидиановая Чешуя",
+      "name": "Обсидиановая Чешуя",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Obsidian_Cheshuja.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty/glubinnye-zaly",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Мёртвый Рудокоп, Проклятые Големы, Стражи Подземелий, Глядящий в Воду, Павший Воин"
+    },
+    {
+      "n": "Топор Неугасимого Огня",
+      "name": "Топор Неугасимого Огня",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Axe_Neugasimogo_Ognja.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Гора Трупов, Обитатель Разлома, Хранители Подземелий, Павший Воин"
+    },
+    {
+      "n": "Крикет",
+      "name": "Крикет",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kriket.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/pograniche_sever",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник, Павший Воин"
+    },
+    {
+      "n": "Плащ из Кожи Келпи",
+      "name": "Плащ из Кожи Келпи",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Plasch_iz_Koji_Kelpi.png",
+      "locs": [
+        "demons/unkhu",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Рейдер, Павший Воин"
     }
   ]
 }

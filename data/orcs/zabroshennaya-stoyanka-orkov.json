@@ -54,9 +54,10 @@
       "img": "Obojudoostriy_Orochiy_Topor.jpg",
       "locs": [
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "orcs/zabroshennaya-stoyanka-orkov"
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Труп, Стражи Подземелий"
+      "m": "Труп, Стражи Подземелий, Павший Воин"
     },
     {
       "n": "Метательный Топорик",
@@ -69,9 +70,10 @@
         "dwarves/malye-tonneli",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/pograniche-yug",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник"
+      "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник, Павший Воин"
     },
     {
       "n": "Доспех Полководца",
@@ -211,9 +213,10 @@
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "humans/pograniche_sever",
-        "orcs/zabroshennaya-stoyanka-orkov"
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник"
+      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник, Павший Воин"
     }
   ]
 }

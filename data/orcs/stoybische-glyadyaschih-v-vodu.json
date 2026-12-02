@@ -362,9 +362,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty/glubinnye-zaly"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty/glubinnye-zaly",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Мёртвый Рудокоп, Проклятые Големы, Стражи Подземелий, Глядящий в Воду"
+      "m": "Мёртвый Рудокоп, Проклятые Големы, Стражи Подземелий, Глядящий в Воду, Павший Воин"
     },
     {
       "n": "Кровавые Перчатки",

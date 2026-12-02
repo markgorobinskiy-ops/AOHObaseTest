@@ -150,9 +150,10 @@
       "img": "Hrustalniy_Dospeh.jpg",
       "locs": [
         "humans/reyden",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Утопленник, Безумные Разбойники"
+      "m": "Утопленник, Безумные Разбойники, Павший Воин"
     },
     {
       "n": "Горящий Топор",

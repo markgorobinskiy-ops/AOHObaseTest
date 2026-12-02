@@ -83,9 +83,10 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Гора Трупов, Обитатель Разлома, Хранители Подземелий"
+      "m": "Гора Трупов, Обитатель Разлома, Хранители Подземелий, Павший Воин"
     },
     {
       "n": "Огненный Капюшон",
@@ -160,9 +161,10 @@
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "humans/pograniche_sever",
-        "orcs/zabroshennaya-stoyanka-orkov"
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник"
+      "m": "Обитатель Разлома, Мёртвый Рудокоп, Труп, Злой Пограничник, Павший Воин"
     },
     {
       "n": "Обсидиановая Сфера",

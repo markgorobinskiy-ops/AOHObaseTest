@@ -43,9 +43,10 @@
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "traders/dzheks-alleya-geroev",
-        "undead/poselenie_v_delte/peschery_pod_rekoy"
+        "undead/poselenie_v_delte/peschery_pod_rekoy",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Мёртвый Рудокоп, Страж, Джекс (Аллея Героев)"
+      "m": "Мёртвый Рудокоп, Страж, Джекс (Аллея Героев), Павший Воин"
     },
     {
       "n": "Жезл Горящего Разума",

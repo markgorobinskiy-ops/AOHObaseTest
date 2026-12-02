@@ -152,9 +152,10 @@
         "humans/pograniche_sever",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "undead/medilanskoe_nagore/labirint",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы"
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы, Павший Воин"
     },
     {
       "n": "Серебряный Желудь",
@@ -339,9 +340,10 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Гора Трупов, Обитатель Разлома, Хранители Подземелий"
+      "m": "Гора Трупов, Обитатель Разлома, Хранители Подземелий, Павший Воин"
     },
     {
       "n": "Посох Лиса",
@@ -665,9 +667,10 @@
       "img": "Obojudoostriy_Orochiy_Topor.jpg",
       "locs": [
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "orcs/zabroshennaya-stoyanka-orkov"
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Труп, Стражи Подземелий"
+      "m": "Труп, Стражи Подземелий, Павший Воин"
     },
     {
       "n": "Пьющий Кровь",

@@ -224,9 +224,10 @@
       "locs": [
         "dwarves/ubezhische-zortana",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Слуга, Злой Пограничник, Стражи Подземелий"
+      "m": "Слуга, Злой Пограничник, Стражи Подземелий, Павший Воин"
     },
     {
       "n": "Щит Адского Пламени",

@@ -181,9 +181,10 @@
       "img": "Plasch_iz_Koji_Kelpi.png",
       "locs": [
         "demons/unkhu",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов), Рейдер"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Рейдер, Павший Воин"
     },
     {
       "n": "Паучий Плащ",
