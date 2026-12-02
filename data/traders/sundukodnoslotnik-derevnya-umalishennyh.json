@@ -72,9 +72,10 @@
       "img": "Magic_Shield.jpg",
       "locs": [
         "humans/perekreste",
+        "traders/dzheks-alleya-geroev",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Свирепые Орки, СундукОднослотник (Деревня Умалишенных)"
+      "m": "Свирепые Орки, СундукОднослотник (Деревня Умалишенных), Джекс (Аллея Героев)"
     }
   ]
 }
