@@ -236,9 +236,10 @@
       "rarity": "Особый",
       "img": "Sekira_Dobroi_Slavi.jpg",
       "locs": [
-        "humans/reyden"
+        "humans/reyden",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Одержимые Разбойники"
+      "m": "Одержимые Разбойники, Джекс (Аллея Героев)"
     },
     {
       "n": "Капюшон Алой Стрелы",

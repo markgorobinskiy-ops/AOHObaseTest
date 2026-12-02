@@ -754,6 +754,18 @@
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
       "m": "Свирепые Орки, СундукОднослотник (Деревня Умалишенных), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Секира Доброй Славы",
+      "name": "Секира Доброй Славы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sekira_Dobroi_Slavi.jpg",
+      "locs": [
+        "humans/reyden",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Одержимые Разбойники, Джекс (Аллея Героев)"
     }
   ]
 }
