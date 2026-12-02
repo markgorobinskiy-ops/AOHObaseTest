@@ -369,7 +369,7 @@ function setBgFor(raceId){
 
 /* ——— тема: меняется ТОЛЬКО кнопкой, навигация её не трогает ——— */
 function applyTheme(themeId){
-  if(!RACES[themeId] || themeId === 'market' || themeId === 'traders') themeId = Object.keys(RACES)[0];
+  if(!RACES[themeId] || themeId === 'market' || themeId === 'traders' || themeId === 'blueart' || themeId === 'memart' || themeId === 'memartup') themeId = Object.keys(RACES)[0];
   document.body.dataset.theme = themeId;
   setBgFor(themeId);
   try { localStorage.setItem('aoho_theme', themeId); } catch(e){}
@@ -380,7 +380,7 @@ function applyTheme(themeId){
 function buildRaceButton(){
   const box = document.getElementById('chips');
   box.innerHTML = '';
-  const ids = Object.keys(RACES).filter(id => id !== 'market' && id !== 'traders');
+  const ids = Object.keys(RACES).filter(id => id !== 'market' && id !== 'traders' && id !== 'blueart' && id !== 'memart' && id !== 'memartup');
   const cur = RACES[document.body.dataset.theme] ? document.body.dataset.theme : ids[0];
   const next = ids[(ids.indexOf(cur) + 1) % ids.length];
   const b = document.createElement('button');
