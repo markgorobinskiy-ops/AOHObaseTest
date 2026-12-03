@@ -66,6 +66,19 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Рунная Рубашка",
+      "name": "Рунная Рубашка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Runnaja_Rubaha.png",
+      "locs": [
+        "orcs/derevnya_burevestnikov",
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных), Волк"
     }
   ]
 }

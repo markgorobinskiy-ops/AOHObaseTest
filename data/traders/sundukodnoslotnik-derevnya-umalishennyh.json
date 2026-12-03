@@ -131,10 +131,11 @@
       "rarity": "Особый",
       "img": "Runnaja_Rubaha.png",
       "locs": [
+        "orcs/derevnya_burevestnikov",
         "traders/ester-koldovskoy-ostrov",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
+      "m": "Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных), Волк"
     }
   ]
 }
