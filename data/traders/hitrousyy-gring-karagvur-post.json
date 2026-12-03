@@ -133,9 +133,10 @@
       "rarity": "Особый",
       "img": "Palach_Mask.png",
       "locs": [
+        "traders/dzheks-alleya-geroev",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Хитроусый Гринг (Карагвур Пост)"
+      "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
     },
     {
       "n": "Серебряный Щит",

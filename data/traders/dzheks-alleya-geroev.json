@@ -791,6 +791,18 @@
         "undead/pograniche-yug"
       ],
       "m": "Утопленник, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Маска Палача",
+      "name": "Маска Палача",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Palach_Mask.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
     }
   ]
 }
