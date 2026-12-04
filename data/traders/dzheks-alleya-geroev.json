@@ -814,6 +814,18 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Живой Щит",
+      "name": "Живой Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jivoy_Shield.jpg",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/topi"
+      ],
+      "m": "Гидра, Джекс (Аллея Героев)"
     }
   ]
 }

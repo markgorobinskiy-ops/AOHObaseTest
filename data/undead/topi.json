@@ -322,9 +322,10 @@
       "rarity": "Особый",
       "img": "Jivoy_Shield.jpg",
       "locs": [
+        "traders/dzheks-alleya-geroev",
         "undead/topi"
       ],
-      "m": "Гидра"
+      "m": "Гидра, Джекс (Аллея Героев)"
     },
     {
       "n": "Гоблинский Колчан",
