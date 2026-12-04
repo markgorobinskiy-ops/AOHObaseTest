@@ -803,6 +803,17 @@
         "traders/hitrousyy-gring-karagvur-post"
       ],
       "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Разбойничий Кинжал",
+      "name": "Разбойничий Кинжал",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Razboi_Kingal.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
     }
   ]
 }
