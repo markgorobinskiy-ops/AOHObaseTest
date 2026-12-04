@@ -264,11 +264,12 @@ body{position:relative}
 #tree{position:absolute;bottom:0;left:2vw;z-index:5;pointer-events:auto;cursor:pointer;transform-origin:50% 100%;height:44vh;filter:drop-shadow(0 0 24px rgba(255,200,80,.25))}
 
  /* — тест: подарки с ёлки — */
-.loot-drop{position:absolute;z-index:6;pointer-events:none;animation:loot-fall 2.4s ease-in forwards}
-@keyframes loot-fall{0%{transform:translate(0,0) rotate(-6deg);opacity:1}70%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
+.loot-drop{position:absolute;z-index:6;pointer-events:none;animation:loot-fall 5s ease-in forwards}
+@keyframes loot-fall{0%{transform:translate(0,0) rotate(-6deg);opacity:1}15%{transform:translate(calc(var(--dx)*.2),calc(var(--dy)*.08)) rotate(0deg)}80%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
 .loot-card{min-width:160px;max-width:220px;background:rgba(20,16,10,.92);border:1px solid #b9a94e;border-radius:8px;padding:8px 12px;box-shadow:0 4px 18px rgba(0,0,0,.55);font-family:Georgia,'Times New Roman',serif}
-.loot-card .lr{font-size:11px;letter-spacing:.5px;text-align:center;opacity:.9}
-.loot-card .ln{font-weight:bold;font-size:14px;text-align:center;margin:2px 0 6px}
+.loot-card img{width:56px;height:56px;object-fit:contain;display:block;margin:0 auto 4px}
+ .loot-card .lr{font-size:11px;letter-spacing:.5px;text-align:center;opacity:.9}
+.loot-card .ln{font-weight:bold;font-size:14px;text-align:center;margin:2px 0 6px;display:flex;align-items:center;justify-content:center;gap:8px}
 .loot-card .lst{font-size:12px;line-height:1.5;color:#e8e0c8}
 .loot-card .lst span{float:right;font-weight:bold}
 
@@ -433,6 +434,7 @@ function buildRaceButton(){
 
 /* ——— счётчики: уникальные предметы поддерева (с кэшем) ——— */
 const STATS = {};
+const ICONS = { };  // заполняется после загрузки картинок, пример ниже
 async function walkStats(path){
   if(STATS[path]) return STATS[path];
   let node;
@@ -1508,6 +1510,7 @@ for(let i = 0; i < n; i++){
   const SLOTS = ["Сапоги","Броня","Шлем","Кольцо","Плащ","Меч"];
   const STATS = ["Сила","Ловкость","Интеллект","Удача","Выносливость"];
   const STATS_PER_ITEM = 3; // характеристик на одном предмете
+  const ICONS = { };  // заполняется после загрузки картинок
 
   const rnd = a => a[Math.floor(Math.random()*a.length)];
   const randStat = () => Math.floor(Math.random()*201)-100; // −100..100
@@ -1515,6 +1518,11 @@ for(let i = 0; i < n; i++){
   function dropGift(){
     const r = t.getBoundingClientRect();
     const card = document.createElement('div');
+    const slot = rnd(SLOTS);
+    const nick = rnd(NICKS);
+    const icon = ICONS[slot] || '';
+    const iconHtml = icon ? '<img src="'+icon+'" alt="">' : '';
+
     card.className = 'loot-drop';
 
     let sum = 0, rows = '';
@@ -1533,7 +1541,7 @@ for(let i = 0; i < n; i++){
 
     card.innerHTML =
       '<div class="loot-card" style="border-color:'+color+'">'+
-      '<div class="lr" style="color:'+color+'">'+rarity+'</div>'+
+      '<div class="ln" style="color:'+color+'">'+iconHtml+slot+' '+nick+'</div>'+
       '<div class="ln" style="color:'+color+'">'+rnd(SLOTS)+' '+rnd(NICKS)+'</div>'+
       '<div class="lst">'+rows+'</div></div>';
 
