@@ -262,7 +262,17 @@ body{padding-top:30px}
  /* — новогодняя ёлка — */
 body{position:relative}
 #tree{position:absolute;bottom:0;left:2vw;z-index:5;pointer-events:auto;cursor:pointer;transform-origin:50% 100%;height:44vh;filter:drop-shadow(0 0 24px rgba(255,200,80,.25))}
-#tree.wobble{animation:wobble 1.4s ease-in-out}
+
+ /* — тест: подарки с ёлки — */
+.loot-drop{position:absolute;z-index:6;pointer-events:none;animation:loot-fall 2.4s ease-in forwards}
+@keyframes loot-fall{0%{transform:translate(0,0) rotate(-6deg);opacity:1}70%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
+.loot-card{min-width:160px;max-width:220px;background:rgba(20,16,10,.92);border:1px solid #b9a94e;border-radius:8px;padding:8px 12px;box-shadow:0 4px 18px rgba(0,0,0,.55);font-family:Georgia,'Times New Roman',serif}
+.loot-card .lr{font-size:11px;letter-spacing:.5px;text-align:center;opacity:.9}
+.loot-card .ln{font-weight:bold;font-size:14px;text-align:center;margin:2px 0 6px}
+.loot-card .lst{font-size:12px;line-height:1.5;color:#e8e0c8}
+.loot-card .lst span{float:right;font-weight:bold}
+
+ #tree.wobble{animation:wobble 1.4s ease-in-out}
 @keyframes wobble{0%{transform:rotate(0)}20%{transform:rotate(3deg)}40%{transform:rotate(-3deg)}60%{transform:rotate(2deg)}80%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}
 @media (max-width:1250px){#tree{height:30vh}}
 
@@ -1482,8 +1492,8 @@ for(let i = 0; i < n; i++){
   }
 })();
 </script>
-<!-- 🎄 Ёлка: кликни — качнётся. Гаснет после 14 января -->
-<img id="tree" src="images/tree.png" alt="Новогодняя ёлка">
+<!-- 🎄 Ёлка: кликни — качнётся и (в тесте) дарит подарок. Гаснет после 14 января -->
+<img id="tree" src="images/tree.png?v=4" alt="Новогодняя ёлка">
 <script>
 (function(){
   const t = document.getElementById('tree');
@@ -1491,13 +1501,69 @@ for(let i = 0; i < n; i++){
   const d = new Date(), m = d.getMonth(), day = d.getDate();
   const on = (m === 11) || (m === 0 && day <= 14);
   if(!on){ t.style.display = 'none'; return; }
+
+  /* ——— НАСТРОЙКИ ТЕСТА ——— */
+  const LOOT_TEST = true;   // true — подарки падают, false — только качается
+  const NICKS = ["Марк","Эстер","Тёмный Лорд","Драконид","Гном Грум"];
+  const SLOTS = ["Сапоги","Броня","Шлем","Кольцо","Плащ","Меч"];
+  const STATS = ["Сила","Ловкость","Интеллект","Удача","Выносливость"];
+  const STATS_PER_ITEM = 3; // характеристик на одном предмете
+
+  const rnd = a => a[Math.floor(Math.random()*a.length)];
+  const randStat = () => Math.floor(Math.random()*201)-100; // −100..100
+
+  function dropGift(){
+    const r = t.getBoundingClientRect();
+    const card = document.createElement('div');
+    card.className = 'loot-drop';
+
+    let sum = 0, rows = '';
+    const picked = STATS.slice().sort(() => Math.random()-.5).slice(0, STATS_PER_ITEM);
+    picked.forEach(s => {
+      const v = randStat(); sum += v;
+      rows += '<div>'+s+'<span>'+(v>0?'+':'')+v+'</span></div>';
+    });
+
+    let rarity, color;
+    if(sum < 0){ rarity='Проклятая'; color='#ff6b6b'; }
+    else if(sum>=120){ rarity='Легендарная'; color='#ffb347'; }
+    else if(sum>=50){ rarity='Уникальная'; color='#c78bff'; }
+    else if(sum>=20){ rarity='Редкая'; color='#6ec2ff'; }
+    else { rarity='Обычная'; color='#e8e0c8'; }
+
+    card.innerHTML =
+      '<div class="loot-card" style="border-color:'+color+'">'+
+      '<div class="lr" style="color:'+color+'">'+rarity+'</div>'+
+      '<div class="ln" style="color:'+color+'">'+rnd(SLOTS)+' '+rnd(NICKS)+'</div>'+
+      '<div class="lst">'+rows+'</div></div>';
+
+    document.body.appendChild(card);
+
+    const docH = document.documentElement.scrollHeight;
+    const startX = r.left + r.width/2 - 90 + (Math.random()*40-20);
+    const startY = r.top + window.scrollY;
+    const dist = Math.max(docH - startY - r.height*0.5, 200);
+
+    card.style.left = startX+'px';
+    card.style.top  = startY+'px';
+    card.style.setProperty('--dx', (Math.random()*160-80)+'px');
+    card.style.setProperty('--dy', dist+'px');
+    card.style.setProperty('--rot', (Math.random()*40-20)+'deg');
+
+    card.addEventListener('animationend', () => card.remove());
+  }
+
   t.addEventListener('click', function(){
     if(t.classList.contains('wobble')) return;
     t.classList.add('wobble');
-    t.addEventListener('animationend', function h(){ t.classList.remove('wobble'); t.removeEventListener('animationend', h); });
+    if(LOOT_TEST) dropGift();
+    t.addEventListener('animationend', function h(){
+      t.classList.remove('wobble'); t.removeEventListener('animationend', h);
+    });
   });
 })();
 </script>
+
 
 </body>
 </html>
