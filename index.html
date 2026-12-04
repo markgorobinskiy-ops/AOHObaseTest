@@ -246,7 +246,8 @@
  
  /* — гирлянда и снег (автоотключение после 14 января) — */
 #garland{position:fixed;top:0;left:0;right:0;height:36px;z-index:9998;pointer-events:none;display:flex;overflow:hidden;align-items:flex-start}
-#garland .gs{font-size:36px;line-height:1;margin:-14px -9px 0;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+#garland .gs{font-size:36px;line-height:1;margin:-14px -9px 0;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3));animation:sway 4.5s infinite ease-in-out;}
+ @keyframes sway{0%,100%{margin-top:-14px}50%{margin-top:-9px}}
 #garland .or{flex:none;width:17px;height:17px;border-radius:50%;margin:14px 2px 0;position:relative;background:radial-gradient(circle at 30% 28%,#ff8a7a,#d63031 55%,#7c1a10);box-shadow:0 2px 3px rgba(0,0,0,.4)}
 #garland .or::before{content:'';position:absolute;top:-4px;left:50%;transform:translateX(-50%);width:7px;height:4px;background:#d4a017;border-radius:1px}
 #garland .or.w{background:radial-gradient(circle at 30% 28%,#ffffff,#dfe6e9 55%,#a4b0be)}
@@ -1455,7 +1456,7 @@ for(let i = 0; i < n; i++){
   const cls = pattern[i % pattern.length];
   const el = document.createElement(cls === 'or' || cls === 'or w' ? 'div' : 'span');
   el.className = cls === 'gs' ? 'gs' : cls;
-  if(cls === 'gs'){ el.textContent = '🌿'; el.style.transform = (i % 2 ? 'rotate(10deg)' : 'rotate(-10deg)'); }
+  if(cls === 'gs'){ el.textContent = '🌿'; el.style.transform = (i % 2 ? 'rotate(10deg)' : 'rotate(-10deg)'); el.style.animationDelay = (i % 4) * 1.1 + 's'; }
   if(cls === 'bow') el.textContent = '🎀';
  if(cls !== 'gs' && cls !== 'bow') el.style.animationDelay = (i % 5) * 0.6 + 's';
   gl.appendChild(el);
