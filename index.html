@@ -434,14 +434,7 @@ function buildRaceButton(){
 
 /* ——— счётчики: уникальные предметы поддерева (с кэшем) ——— */
 const STATS = {};
-const ICONS = {
-  "Сапоги": "images/loot/boots.png",
-  "Броня": "images/loot/armor.png",
-  "Шлем": "images/loot/helmet.png",
-  "Кольцо": "images/loot/ring.png",
-  "Плащ": "images/loot/cloak.png",
-  "Меч": "images/loot/sword.png"
-};
+
 // заполняется после загрузки картинок, пример ниже
 async function walkStats(path){
   if(STATS[path]) return STATS[path];
@@ -1518,7 +1511,15 @@ for(let i = 0; i < n; i++){
   const SLOTS = ["Сапоги","Броня","Шлем","Кольцо","Плащ","Меч"];
   const STATS = ["Сила","Ловкость","Интеллект","Удача","Выносливость"];
   const STATS_PER_ITEM = 3; // характеристик на одном предмете
-  const ICONS = { };  // заполняется после загрузки картинок
+  const ICONS = {
+    "Сапоги": "images/loot/boots.png",
+    "Броня": "images/loot/armor.png",
+    "Шлем": "images/loot/helmet.png",
+    "Кольцо": "images/loot/ring.png",
+    "Плащ": "images/loot/cloak.png",
+    "Меч": "images/loot/sword.png"
+  };
+// заполняется после загрузки картинок
 
   const rnd = a => a[Math.floor(Math.random()*a.length)];
   const randStat = () => Math.floor(Math.random()*201)-100; // −100..100
