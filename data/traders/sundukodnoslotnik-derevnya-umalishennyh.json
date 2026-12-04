@@ -136,6 +136,17 @@
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
       "m": "Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных), Волк"
+    },
+    {
+      "n": "Кожанка Утопленника",
+      "name": "Кожанка Утопленника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kojanka_Utoplennika.png",
+      "locs": [
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "СундукОднослотник (Деревня Умалишенных)"
     }
   ]
 }
