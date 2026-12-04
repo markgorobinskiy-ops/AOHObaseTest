@@ -251,6 +251,8 @@
 #garland .or::before{content:'';position:absolute;top:-4px;left:50%;transform:translateX(-50%);width:7px;height:4px;background:#d4a017;border-radius:1px}
 #garland .or.w{background:radial-gradient(circle at 30% 28%,#ffffff,#dfe6e9 55%,#a4b0be)}
 #garland .bow{flex:none;font-size:15px;margin:10px 1px 0}
+ @keyframes glow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.3) drop-shadow(0 0 6px rgba(255,215,120,.7))}}
+#garland .or{animation:glow 3s infinite ease-in-out}
 #snow{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9997;pointer-events:none;overflow:hidden}
 #snow span{position:absolute;top:-5%;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
 @keyframes fall{to{transform:translateY(110vh)}}
@@ -1455,6 +1457,7 @@ for(let i = 0; i < n; i++){
   el.className = cls === 'gs' ? 'gs' : cls;
   if(cls === 'gs'){ el.textContent = '🌿'; el.style.transform = (i % 2 ? 'rotate(10deg)' : 'rotate(-10deg)'); }
   if(cls === 'bow') el.textContent = '🎀';
+ if(cls !== 'gs' && cls !== 'bow') el.style.animationDelay = (i % 5) * 0.6 + 's';
   gl.appendChild(el);
 }
   const sn = document.getElementById('snow');
