@@ -242,6 +242,16 @@
   #panel .pimg img { width:100%; height:100%; object-fit:contain; }
   #panel .pname { font-size:1.25rem; font-weight:bold; margin-top:14px; }
   #panel .pmeta { font-size:.85rem; opacity:.85; margin-top:10px; line-height:1.5; }
+
+ 
+ /* — гирлянда и снег (автоотключение после 14 января) — */
+#garland{position:fixed;top:0;left:0;right:0;height:12px;z-index:9998;pointer-events:none;display:flex;overflow:hidden;padding:0 6px;gap:4px}
+#garland i{flex:1;border-radius:0 0 50% 50%/0 0 100% 100%;margin-top:-4px;animation:blink 2.2s infinite ease-in-out}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+#snow{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9997;pointer-events:none;overflow:hidden}
+#snow span{position:absolute;top:-5%;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+
 </style>
 </head>
 <body data-theme="elves">
@@ -1423,5 +1433,36 @@ async function render(){
 })();
 </script>
  <script src="styles/loader.js"></script>
+
+ <!-- 🎄 Новогодняя гирлянда и снег: светятся с 1 декабря по 14 января -->
+<div id="garland"></div>
+<div id="snow"></div>
+<script>
+(function(){
+  const d = new Date(), m = d.getMonth(), day = d.getDate();
+  const on = (m === 11) || (m === 0 && day <= 14);
+  if(!on) return;
+  const gl = document.getElementById('garland');
+  const colors = ['#e74c3c','#f1c40f','#2ecc71','#3498db','#9b59b6','#ff8c00'];
+  for(let i = 0; i < 40; i++){
+    const b = document.createElement('i');
+    b.style.background = colors[i % colors.length];
+    b.style.animationDelay = (i % 6) * 0.35 + 's';
+    gl.appendChild(b);
+  }
+  const sn = document.getElementById('snow');
+  for(let i = 0; i < 40; i++){
+    const f = document.createElement('span');
+    f.textContent = '❄';
+    f.style.left = Math.random() * 100 + '%';
+    f.style.fontSize = (8 + Math.random() * 12) + 'px';
+    f.style.opacity = 0.4 + Math.random() * 0.6;
+    f.style.animationDuration = (6 + Math.random() * 8) + 's';
+    f.style.animationDelay = (-Math.random() * 10) + 's';
+    sn.appendChild(f);
+  }
+})();
+</script>
+
 </body>
 </html>
