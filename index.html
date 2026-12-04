@@ -254,6 +254,7 @@
 #snow{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9997;pointer-events:none;overflow:hidden}
 #snow span{position:absolute;top:-5%;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
 @keyframes fall{to{transform:translateY(110vh)}}
+body{padding-top:30px}
 
 </style>
 </head>
@@ -1447,7 +1448,8 @@ async function render(){
   if(!on) return;
   const gl = document.getElementById('garland');
  const pattern = ['gs','gs','or','gs','gs','or w','gs','gs','bow','gs'];
-for(let i = 0; i < 56; i++){
+const n = Math.ceil(window.innerWidth / 20) + 4;
+for(let i = 0; i < n; i++){
   const cls = pattern[i % pattern.length];
   const el = document.createElement(cls === 'or' || cls === 'or w' ? 'div' : 'span');
   el.className = cls === 'gs' ? 'gs' : cls;
