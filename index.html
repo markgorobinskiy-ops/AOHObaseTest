@@ -434,7 +434,15 @@ function buildRaceButton(){
 
 /* ——— счётчики: уникальные предметы поддерева (с кэшем) ——— */
 const STATS = {};
-const ICONS = { };  // заполняется после загрузки картинок, пример ниже
+const ICONS = {
+  "Сапоги": "images/loot/boots.png",
+  "Броня": "images/loot/armor.png",
+  "Шлем": "images/loot/helm.png",
+  "Кольцо": "images/loot/ring.png",
+  "Плащ": "images/loot/cloak.png",
+  "Меч": "images/loot/sword.png"
+};
+ };  // заполняется после загрузки картинок, пример ниже
 async function walkStats(path){
   if(STATS[path]) return STATS[path];
   let node;
