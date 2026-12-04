@@ -245,9 +245,12 @@
 
  
  /* — гирлянда и снег (автоотключение после 14 января) — */
-#garland{position:fixed;top:0;left:0;right:0;height:12px;z-index:9998;pointer-events:none;display:flex;overflow:hidden;padding:0 6px;gap:4px}
-#garland i{flex:1;border-radius:0 0 50% 50%/0 0 100% 100%;margin-top:-4px;animation:blink 2.2s infinite ease-in-out}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+#garland{position:fixed;top:0;left:0;right:0;height:36px;z-index:9998;pointer-events:none;display:flex;overflow:hidden;align-items:flex-start}
+#garland .gs{font-size:36px;line-height:1;margin:-14px -9px 0;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+#garland .or{flex:none;width:17px;height:17px;border-radius:50%;margin:14px 2px 0;position:relative;background:radial-gradient(circle at 30% 28%,#ff8a7a,#d63031 55%,#7c1a10);box-shadow:0 2px 3px rgba(0,0,0,.4)}
+#garland .or::before{content:'';position:absolute;top:-4px;left:50%;transform:translateX(-50%);width:7px;height:4px;background:#d4a017;border-radius:1px}
+#garland .or.w{background:radial-gradient(circle at 30% 28%,#ffffff,#dfe6e9 55%,#a4b0be)}
+#garland .bow{flex:none;font-size:15px;margin:10px 1px 0}
 #snow{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9997;pointer-events:none;overflow:hidden}
 #snow span{position:absolute;top:-5%;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
 @keyframes fall{to{transform:translateY(110vh)}}
@@ -1443,13 +1446,14 @@ async function render(){
   const on = (m === 11) || (m === 0 && day <= 14);
   if(!on) return;
   const gl = document.getElementById('garland');
-  const colors = ['#e74c3c','#f1c40f','#2ecc71','#3498db','#9b59b6','#ff8c00'];
-  for(let i = 0; i < 40; i++){
-    const b = document.createElement('i');
-    b.style.background = colors[i % colors.length];
-    b.style.animationDelay = (i % 6) * 0.35 + 's';
-    gl.appendChild(b);
-  }
+ const pattern = ['gs','gs','or','gs','gs','or w','gs','gs','bow','gs'];
+for(let i = 0; i < 56; i++){
+  const cls = pattern[i % pattern.length];
+  const el = document.createElement(cls === 'or' || cls === 'or w' ? 'div' : 'span');
+  el.className = cls === 'gs' ? 'gs' : cls;
+  if(cls === 'gs') el.style.transform = (i % 2 ? 'rotate(10deg)' : 'rotate(-10deg)');
+  gl.appendChild(el);
+}
   const sn = document.getElementById('snow');
   for(let i = 0; i < 40; i++){
     const f = document.createElement('span');
