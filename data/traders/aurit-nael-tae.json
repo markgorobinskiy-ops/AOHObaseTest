@@ -40,6 +40,42 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Рейдер, Аурит (Наэль Таэ), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Перчатки Саламандры",
+      "name": "Перчатки Саламандры",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perchatki_Salamandri.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/medvezhiy-les",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/lordeleyn",
+        "elves/montsilvar",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/amissvud",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/aurit-nael-tae",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Энт, Стражи Подземелий, Мёртвый Рудокоп, Охрана Торговца, Волк, Изгнанники, Глядящий в Воду, Бандит, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Обитатель Глубин, Медведь, Джекер Ворюга (Карагвур Пост), Аурит (Наэль Таэ)"
+    },
+    {
+      "n": "Нефритовый Щит",
+      "name": "Нефритовый Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nefrit_Shield.jpg",
+      "locs": [
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/aurit-nael-tae"
+      ],
+      "m": "Глядящий в Воду, Аурит (Наэль Таэ)"
     }
   ]
 }

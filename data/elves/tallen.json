@@ -64,6 +64,18 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
       "m": "Гора Трупов, Хранители Подземелий, Лесорубы"
+    },
+    {
+      "n": "Кусаригама",
+      "name": "Кусаригама",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kusarigama.jpg",
+      "locs": [
+        "elves/tallen",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+      ],
+      "m": "Страж Подземелий, Стражи"
     }
   ]
 }
