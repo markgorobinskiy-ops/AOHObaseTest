@@ -584,9 +584,10 @@
       "rarity": "Особый",
       "img": "Molot_Jreca.jpg",
       "locs": [
+        "dwarves/malye-tonneli",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
       ],
-      "m": "Стражи Подземелий"
+      "m": "Стражи Подземелий, Демоны, Проклятые Големы"
     },
     {
       "n": "Амулет Лекаря",

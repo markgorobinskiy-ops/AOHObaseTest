@@ -281,6 +281,18 @@
         "humans/sredinnoe-poberezhe"
       ],
       "m": "Снеговик, Обитатель Разлома, Слуга, Демоны, Проклятые Големы"
+    },
+    {
+      "n": "Молот Жреца",
+      "name": "Молот Жреца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Jreca.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+      ],
+      "m": "Стражи Подземелий, Демоны, Проклятые Големы"
     }
   ]
 }
