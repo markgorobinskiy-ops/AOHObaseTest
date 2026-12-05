@@ -288,6 +288,31 @@
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Джекер Ворюга (Карагвур Пост), Изгнанники, Страж Лабиринта (Громовержец), Обитатель Разлома"
+    },
+    {
+      "n": "Нефритовый Щит",
+      "name": "Нефритовый Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nefrit_Shield.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/aurit-nael-tae"
+      ],
+      "m": "Глядящий в Воду, Аурит (Наэль Таэ), Повелитель Разлома"
+    },
+    {
+      "n": "Амулет Священной Ярости",
+      "name": "Амулет Священной Ярости",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Amulet_Yarosti.png",
+      "locs": [
+        "demons/ashtumh",
+        "dwarves/bolshoy-razlom"
+      ],
+      "m": "Дух Огня, Обитатель Разлома"
     }
   ]
 }

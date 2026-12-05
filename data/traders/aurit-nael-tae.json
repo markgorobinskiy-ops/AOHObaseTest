@@ -72,10 +72,11 @@
       "rarity": "Особый",
       "img": "Nefrit_Shield.jpg",
       "locs": [
+        "dwarves/bolshoy-razlom",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "traders/aurit-nael-tae"
       ],
-      "m": "Глядящий в Воду, Аурит (Наэль Таэ)"
+      "m": "Глядящий в Воду, Аурит (Наэль Таэ), Повелитель Разлома"
     }
   ]
 }

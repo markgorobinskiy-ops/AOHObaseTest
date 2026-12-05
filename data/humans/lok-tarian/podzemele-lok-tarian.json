@@ -127,11 +127,12 @@
       "rarity": "Особый",
       "img": "Revenant_Axe.jpg",
       "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "humans/lok-tarian/podzemele-lok-tarian",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы"
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп"
     },
     {
       "n": "Копьё Миротворца",
