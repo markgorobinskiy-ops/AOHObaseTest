@@ -147,6 +147,17 @@
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
       "m": "СундукОднослотник (Деревня Умалишенных)"
+    },
+    {
+      "n": "Орочий Тесак",
+      "name": "Орочий Тесак",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orc_Tesac.jpg",
+      "locs": [
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "СундукОднослотник (Деревня Умалишенных)"
     }
   ]
 }

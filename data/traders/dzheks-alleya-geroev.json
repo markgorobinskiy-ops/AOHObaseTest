@@ -838,6 +838,17 @@
         "traders/klerik-din-libresbey"
       ],
       "m": "Клерик Дин (Либресбей), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Узорный Щит",
+      "name": "Узорный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Uzor_Shield.jpg",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
     }
   ]
 }
