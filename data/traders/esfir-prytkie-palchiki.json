@@ -240,10 +240,12 @@
       "rarity": "Особый",
       "img": "Sokol_Kap.png",
       "locs": [
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/reniol/aurenfey",
         "orcs/voennyy_lager",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Дикий Грифон"
+      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Дикий Грифон, Предатели, Миносы, Цербер Тени"
     },
     {
       "n": "Гномий Колчан",

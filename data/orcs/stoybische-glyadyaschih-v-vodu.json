@@ -124,11 +124,12 @@
       "img": "Ork_Jatagan.jpg",
       "locs": [
         "dwarves/ubezhische-zortana",
+        "elves/reniol",
         "humans/lenino-portalnaya-zona/ploschad-imgorkogo",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
-      "m": "Слуга, Шпана, Глядящий в Воду, Стражи Подземелий"
+      "m": "Слуга, Шпана, Глядящий в Воду, Стражи Подземелий, Жестокие Разбойники"
     },
     {
       "n": "Золотой Кафтан",

@@ -290,6 +290,21 @@
         "traders/klerik-din-libresbey"
       ],
       "m": "Послушники Тьмы, Темные Монахи, Клерик Дин (Либресбей)"
+    },
+    {
+      "n": "Орочий Ятаган",
+      "name": "Орочий Ятаган",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ork_Jatagan.jpg",
+      "locs": [
+        "dwarves/ubezhische-zortana",
+        "elves/reniol",
+        "humans/lenino-portalnaya-zona/ploschad-imgorkogo",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
+      ],
+      "m": "Слуга, Шпана, Глядящий в Воду, Стражи Подземелий, Жестокие Разбойники"
     }
   ]
 }
