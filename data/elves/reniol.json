@@ -286,9 +286,10 @@
       "img": "Shaman_Palica.jpg",
       "locs": [
         "elves/reniol",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/klerik-din-libresbey"
       ],
-      "m": "Послушники Тьмы, Темные Монахи"
+      "m": "Послушники Тьмы, Темные Монахи, Клерик Дин (Либресбей)"
     }
   ]
 }

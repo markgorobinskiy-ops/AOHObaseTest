@@ -121,9 +121,10 @@
       "rarity": "Особый",
       "img": "Posoh_Lesnih_Druzei.jpg",
       "locs": [
+        "traders/klerik-din-libresbey",
         "undead/leyk-villazh"
       ],
-      "m": "Мёртвый Маг"
+      "m": "Мёртвый Маг, Клерик Дин (Либресбей)"
     },
     {
       "n": "Жезл Морской Волны",

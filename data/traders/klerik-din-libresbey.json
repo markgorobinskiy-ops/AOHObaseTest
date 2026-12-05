@@ -45,6 +45,31 @@
         "traders/klerik-din-libresbey"
       ],
       "m": "Бешенные Варги, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Клерик Дин (Либресбей)"
+    },
+    {
+      "n": "Посох Лесных Друзей",
+      "name": "Посох Лесных Друзей",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Posoh_Lesnih_Druzei.jpg",
+      "locs": [
+        "traders/klerik-din-libresbey",
+        "undead/leyk-villazh"
+      ],
+      "m": "Мёртвый Маг, Клерик Дин (Либресбей)"
+    },
+    {
+      "n": "Шаманская Палица",
+      "name": "Шаманская Палица",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shaman_Palica.jpg",
+      "locs": [
+        "elves/reniol",
+        "humans/korneyl/peschery",
+        "traders/klerik-din-libresbey"
+      ],
+      "m": "Послушники Тьмы, Темные Монахи, Клерик Дин (Либресбей)"
     }
   ]
 }
