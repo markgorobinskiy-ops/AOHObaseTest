@@ -832,7 +832,7 @@
       "name": "Посох Советника",
       "r": "Особый",
       "rarity": "Особый",
-      "img": "",
+      "img": "Sovet_Staff.png",
       "locs": [
         "traders/dzheks-alleya-geroev",
         "traders/klerik-din-libresbey"
