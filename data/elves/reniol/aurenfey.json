@@ -135,6 +135,20 @@
         "traders/esfir-prytkie-palchiki"
       ],
       "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Дикий Грифон, Предатели, Миносы, Цербер Тени"
+    },
+    {
+      "n": "Веселый Лук",
+      "name": "Веселый Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Veseliy_Luk.jpg",
+      "locs": [
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "traders/brodyachiy-robert-tannervill",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Банда Скелетов, Бродячий Роберт (Таннервилль), Джекс (Аллея Героев), Изгнанники"
     }
   ]
 }

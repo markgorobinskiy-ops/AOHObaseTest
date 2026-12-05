@@ -95,6 +95,43 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Павший Воин, Мёртвый Орк, Стражи Подземелий, Бьющий в Бубен (Стойбище Пьющих Ветер)"
+    },
+    {
+      "n": "Грозовой Панцирь",
+      "name": "Грозовой Панцирь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Grozoboi_Pancir.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/prud-utoplennikov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Утопленник, Труп, Охрана Торговца, Илль, Мёртвый Орк"
+    },
+    {
+      "n": "Гизарма Ужаса",
+      "name": "Гизарма Ужаса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gizarma_Ujasa.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/sangard_post/kilmaat-13-yarus",
+        "dwarves/yuzhnyy_pik",
+        "elves/nael_tae",
+        "elves/tallen",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/topi"
+      ],
+      "m": "Дикие Пегасы, Страж, Привратник, Стражи Подземелий, Древний, Снеговик, Цербер Тени, Мёртвый Рудокоп, Дух Огня, Гидра, Стража, Мёртвый Орк"
     }
   ]
 }
