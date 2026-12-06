@@ -103,6 +103,21 @@
         "undead/loun-roks"
       ],
       "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти, Джекс (Аллея Героев), Степняк"
+    },
+    {
+      "n": "Веселый Лук",
+      "name": "Веселый Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Veseliy_Luk.jpg",
+      "locs": [
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "traders/brodyachiy-robert-tannervill",
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks"
+      ],
+      "m": "Банда Скелетов, Бродячий Роберт (Таннервилль), Джекс (Аллея Героев), Изгнанники, Степняк"
     }
   ]
 }
