@@ -1,0 +1,19 @@
+{
+  "id": "elves/ilvir/peschery_elfov/peschery-shepotov",
+  "name": "Пещеры Шепотов",
+  "sections": [],
+  "items": [
+    {
+      "n": "Разбойничий Кинжал",
+      "name": "Разбойничий Кинжал",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Razboi_Kingal.png",
+      "locs": [
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
+    }
+  ]
+}

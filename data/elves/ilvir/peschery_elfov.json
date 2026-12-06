@@ -1,7 +1,13 @@
 {
   "id": "elves/4/0",
   "name": "Пещеры Эльфов",
-  "sections": [],
+  "sections": [
+    {
+      "name": "Пещеры Шепотов",
+      "id": "elves/ilvir/peschery_elfov/peschery-shepotov",
+      "data": "data/elves/ilvir/peschery_elfov/peschery-shepotov.json"
+    }
+  ],
   "items": [
     {
       "n": "Ритуальный Клинок",
