@@ -690,6 +690,19 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев), Служители Тьмы"
+    },
+    {
+      "n": "Булатный Кинжал",
+      "name": "Булатный Кинжал",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Bulat_Kinjal.jpg",
+      "locs": [
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев), Толпа Зомби, Толпа Скелетов"
     }
   ]
 }

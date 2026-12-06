@@ -174,6 +174,33 @@
         "undead/leyk-villazh"
       ],
       "m": "Инквизитор, Беглец"
+    },
+    {
+      "n": "Варварский Доспех из Шкур",
+      "name": "Варварский Доспех из Шкур",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Vararian_Dospeh_iz_Shkur.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/pograniche_sever"
+      ],
+      "m": "Охрана Торговца, Пограничники"
+    },
+    {
+      "n": "Топор Глубинного Холода",
+      "name": "Топор Глубинного Холода",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Topor_Glubinnogo_Holoda.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
+        "undead/loun-roks",
+        "undead/topi"
+      ],
+      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных), Злые Пограничники"
     }
   ]
 }

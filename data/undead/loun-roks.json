@@ -52,11 +52,12 @@
       "img": "Topor_Glubinnogo_Holoda.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
         "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/loun-roks",
         "undead/topi"
       ],
-      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных)"
+      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных), Злые Пограничники"
     },
     {
       "n": "Лазурный Чешуйчатый Щит",

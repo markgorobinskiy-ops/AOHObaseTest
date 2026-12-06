@@ -198,6 +198,19 @@
         "orcs/zabroshennaya-stoyanka-orkov"
       ],
       "m": "Снеговик, Миссионеры, Дух Огня, Труп, Разбойники"
+    },
+    {
+      "n": "Жезл Призыва",
+      "name": "Жезл Призыва",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Priziva.jpg",
+      "locs": [
+        "demons/uohatumh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "undead/topi"
+      ],
+      "m": "Болотные Шаманы, Миссионеры, Разбойники"
     }
   ]
 }

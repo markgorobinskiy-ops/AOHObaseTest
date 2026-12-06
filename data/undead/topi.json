@@ -158,9 +158,10 @@
       "img": "Jezl_Priziva.jpg",
       "locs": [
         "demons/uohatumh",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "undead/topi"
       ],
-      "m": "Болотные Шаманы, Миссионеры"
+      "m": "Болотные Шаманы, Миссионеры, Разбойники"
     },
     {
       "n": "Колчан Аристократа",
@@ -296,11 +297,12 @@
       "img": "Topor_Glubinnogo_Holoda.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
         "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/loun-roks",
         "undead/topi"
       ],
-      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных)"
+      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных), Злые Пограничники"
     },
     {
       "n": "Радужный Жезл",

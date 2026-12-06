@@ -67,9 +67,10 @@
       "rarity": "Особый",
       "img": "Vararian_Dospeh_iz_Shkur.jpg",
       "locs": [
-        "elves/taynik-kontrabandistov-skrytaya-lokaciya"
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/pograniche_sever"
       ],
-      "m": "Охрана Торговца"
+      "m": "Охрана Торговца, Пограничники"
     },
     {
       "n": "Сфера Фей",

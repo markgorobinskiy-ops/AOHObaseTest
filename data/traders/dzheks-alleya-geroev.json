@@ -741,9 +741,10 @@
       "img": "Bulat_Kinjal.jpg",
       "locs": [
         "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейнджеры Изгои, Джекс (Аллея Героев)"
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев), Толпа Зомби, Толпа Скелетов"
     },
     {
       "n": "Магический Щит",
