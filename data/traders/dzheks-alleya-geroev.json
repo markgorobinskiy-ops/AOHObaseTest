@@ -612,9 +612,10 @@
       "locs": [
         "demons/unkhu",
         "traders/dzheks-alleya-geroev",
+        "undead/issohshee_ozero",
         "undead/medilanskoe_nagore"
       ],
-      "m": "Рейдер, Джекс (Аллея Героев), Горец"
+      "m": "Рейдер, Джекс (Аллея Героев), Горец, Квест Мечника Бордюгова"
     },
     {
       "n": "Жезл Семи Лун",
@@ -815,7 +816,7 @@
         "elves/ilvir/peschery_elfov/peschery-shepotov",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Все мобы нежити"
     },
     {
       "n": "Живой Щит",

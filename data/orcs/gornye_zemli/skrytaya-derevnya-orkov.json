@@ -32,9 +32,10 @@
       "rarity": "Особый",
       "img": "Blood_KOSA.jpg",
       "locs": [
+        "elves/tallen",
         "orcs/gornye_zemli/skrytaya-derevnya-orkov"
       ],
-      "m": "Волк, Кабан, Грифон"
+      "m": "Волк, Кабан, Грифон, Страж"
     }
   ]
 }

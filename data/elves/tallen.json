@@ -77,6 +77,18 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta"
       ],
       "m": "Страж Подземелий, Стражи"
+    },
+    {
+      "n": "Кровавая Коса",
+      "name": "Кровавая Коса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Blood_KOSA.jpg",
+      "locs": [
+        "elves/tallen",
+        "orcs/gornye_zemli/skrytaya-derevnya-orkov"
+      ],
+      "m": "Волк, Кабан, Грифон, Страж"
     }
   ]
 }

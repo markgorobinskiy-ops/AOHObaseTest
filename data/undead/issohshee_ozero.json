@@ -2,5 +2,20 @@
   "id": "undead/1",
   "name": "Иссохшее озеро",
   "sections": [],
-  "items": []
+  "items": [
+    {
+      "n": "Серебряные Сапоги",
+      "name": "Серебряные Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Sapogi.jpg",
+      "locs": [
+        "demons/unkhu",
+        "traders/dzheks-alleya-geroev",
+        "undead/issohshee_ozero",
+        "undead/medilanskoe_nagore"
+      ],
+      "m": "Рейдер, Джекс (Аллея Героев), Горец, Квест Мечника Бордюгова"
+    }
+  ]
 }
