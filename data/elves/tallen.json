@@ -89,6 +89,20 @@
         "orcs/gornye_zemli/skrytaya-derevnya-orkov"
       ],
       "m": "Волк, Кабан, Грифон, Страж"
+    },
+    {
+      "n": "Полумесяц",
+      "name": "Полумесяц",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Polumesjac.jpg",
+      "locs": [
+        "elves/tallen",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/sredinnoe-poberezhe",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Гора Трупов, Снеговик, Эль Контрабандист (Тайник Контрабандистов), Страж"
     }
   ]
 }
