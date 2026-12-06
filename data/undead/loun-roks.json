@@ -86,6 +86,22 @@
         "undead/pograniche-yug"
       ],
       "m": "Степняк, Стражи Подземелий, Злой Пограничник, Демоны, Проклятые Големы"
+    },
+    {
+      "n": "Теневой Капюшон",
+      "name": "Теневой Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Tenevoi_Cap.jpg",
+      "locs": [
+        "elves/ilvir/peschery_elfov",
+        "humans/korneyl",
+        "humans/korneyl/peschery-vargov",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks"
+      ],
+      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти, Джекс (Аллея Героев), Степняк"
     }
   ]
 }

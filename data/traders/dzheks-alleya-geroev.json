@@ -321,9 +321,10 @@
         "humans/korneyl",
         "humans/korneyl/peschery-vargov",
         "traders/dzheker-voryuga-karagvur-post",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks"
       ],
-      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти, Джекс (Аллея Героев)"
+      "m": "Королевская Свора, Голодные Варги, Джекер Ворюга (Карагвур Пост), Стая Огненной Пасти, Джекс (Аллея Героев), Степняк"
     },
     {
       "n": "Костяной Шлем",
@@ -848,6 +849,17 @@
       "r": "Особый",
       "rarity": "Особый",
       "img": "Uzor_Shield.jpg",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Молот Вечной Войны",
+      "name": "Молот Вечной Войны",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Hammer_Infinity_War.png",
       "locs": [
         "traders/dzheks-alleya-geroev"
       ],
