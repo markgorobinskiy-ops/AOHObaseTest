@@ -168,14 +168,100 @@ document.getElementById('fyear').textContent = new Date().getFullYear();
 /* ——— ёлка: качание и подарки ——— */
 /* когда база предметов будет готова — замени блок LOOT на настоящие предметы */
 const LOOT_TEST = true;   // true — подарки падают, false — только качается
-const LOOT = {
-  "Сапоги": { img:"images/loot/boots.png",  rarity:"Обычный",   stats:[["Ловкость","+73"],["Удача","+39"],["Сила","-61"]] },
-  "Броня":  { img:"images/loot/armor.png",  rarity:"Обычный",   stats:[["Защита","+44"],["Здоровье","+88"],["Скорость","-2"]] },
-  "Шлем":   { img:"images/loot/helmet.png", rarity:"Редкий",    stats:[["Защита","+31"],["Интеллект","-63"],["Удача","-6"]] },
-  "Кольцо": { img:"images/loot/ring.png",   rarity:"Редкий",    stats:[["Удача","+52"],["Сила","+12"],["Броня","-40"]] },
-  "Плащ":   { img:"images/loot/cloak.png",  rarity:"Улучшенный",stats:[["Сопротивление магии","+25"],["Скорость","+3"]] },
-  "Меч":    { img:"images/loot/sword.png",  rarity:"Легендарный",stats:[["Атака","+95"],["Крит. удар","+15%"]] }
-};
+
+ /* ——— ТЕСТОВЫЙ РЕЖИМ: true = можно крутить бесконечно, кнопка сброса видна ——— */
+const TEST_MODE = true;
+ /* ——— ПУЛЫ ИВЕНТА: предметы и ники ——— */
+const LOOT = [
+  'Клинок зимнего рассвета',
+  'Амулет северного ветра'
+  /* впиши свои предметы, каждый в кавычках, через запятую */
+];
+const NICKS = [
+  'Игрок_один',
+  'Игрок_два'
+  /* впиши свои ники, каждый в кавычках, через запятую */
+];
+
+/* ——— честный рандом на crypto.getRandomValues ——— */
+function cryptoInt(n){
+  const lim = Math.floor(4294967296 / n) * n, a = new Uint32Array(1);
+  do { crypto.getRandomValues(a); } while(a[0] >= lim);
+  return a[0] % n;
+}
+function shuffle(arr){
+  for(let i = arr.length - 1; i > 0; i--){
+    const j = cryptoInt(i + 1);
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+/* ——— пулы с сохранением: вытянутое больше не повторится ——— */
+const POOL_KEY = 'aoho_event_pools_v1';
+let poolItems = null, poolNicks = null;
+function loadPools(){
+  try{
+    const s = JSON.parse(localStorage.getItem(POOL_KEY));
+    if(s && Array.isArray(s.items) && Array.isArray(s.nicks)){ poolItems = s.items; poolNicks = s.nicks; return; }
+  }catch(e){}
+  poolItems = shuffle(LOOT.slice());
+  poolNicks = shuffle(NICKS.slice());
+  savePools();
+}
+function savePools(){
+  try{ localStorage.setItem(POOL_KEY, JSON.stringify({items:poolItems, nicks:poolNicks})); }catch(e){}
+}
+function drawPair(){
+  loadPools();
+  if(!poolItems.length || !poolNicks.length) return null;
+  const pair = { item: poolItems.pop(), nick: poolNicks.pop() };
+  savePools();
+  logPair(pair);
+  return pair;
+}
+function resetPools(){
+  try{ localStorage.removeItem(POOL_KEY); }catch(e){}
+  poolItems = shuffle(LOOT.slice());
+  poolNicks = shuffle(NICKS.slice());
+  savePools();
+}
+
+/* ——— история розыгрыша ——— */
+const LOG_KEY = 'aoho_event_log_v1';
+function logPair(p){
+  let log = [];
+  try{ log = JSON.parse(localStorage.getItem(LOG_KEY)) || []; }catch(e){}
+  log.unshift({ item: p.item, nick: p.nick, t: new Date().toLocaleString('ru-RU') });
+  try{ localStorage.setItem(LOG_KEY, JSON.stringify(log.slice(0, 200))); }catch(e){}
+  renderLog();
+}
+function renderLog(){
+  const box = document.getElementById('evLog');
+  if(!box) return;
+  let log = [];
+  try{ log = JSON.parse(localStorage.getItem(LOG_KEY)) || []; }catch(e){}
+  box.innerHTML = log.length
+    ? log.map(x => '<div class="lh"><b>' + x.item + '</b> → ' + x.nick + ' <i>' + x.t + '</i></div>').join('')
+    : '<div class="lh none">Пока ничего не разыграно — потрогай ёлку!</div>';
+}
+
+/* ——— кнопка сброса (видна только в тестовом режиме) ——— */
+if(TEST_MODE){
+  const btn = document.createElement('div');
+  btn.id = 'evResetBtn';
+  btn.textContent = '🔄 Сбросить и перемешать заново (тест)';
+  btn.onclick = function(){
+    if(!confirm('Сбросить пулы и историю? Все пары вернутся в перемешанном виде.')) return;
+    resetPools();
+    try{ localStorage.removeItem(LOG_KEY); }catch(e){}
+    renderLog();
+    const hint = document.querySelector('#treeHint, .hint, #hint');
+    if(hint) hint.textContent = 'потрогай ёлку';
+  };
+  document.body.appendChild(btn);
+}
+
 const NICKS = ["Сапоги Гном Грум","Панцирь тролля","Шлем стража","Кольцо Эльфа","Плащ тени","Меч Хархара"];
 
 const tree = document.getElementById('tree');
