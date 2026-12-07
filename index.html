@@ -345,6 +345,12 @@ const CACHE = {};
 const STATS = {};
 const TREE_TEST = { loot:false, event:false };
 
+/* Белый список тем: только настоящие расы.
+   Разделы данных (артефакты, рынок, торговцы и т.д.) темами не становятся
+   автоматически — ничего дописывать при добавлении новых разделов не нужно. */
+const RACE_IDS = ['elves','demons','undead','humans','dwarves','orcs'];
+function raceKeys(){ return RACE_IDS.filter(id => RACES[id]); }
+
 /* ============================================================
    УТИЛИТЫ
    ============================================================ */
@@ -410,8 +416,8 @@ function init(){
    ТЕМА
    ============================================================ */
 function resolveTheme(id){
-  if(RACES[id]) return id;
-  return Object.keys(RACES)[0];
+  if(RACES[id] && RACE_IDS.indexOf(id) !== -1) return id;
+  return raceKeys()[0] || Object.keys(RACES)[0];
 }
 function applyTheme(themeId){
   themeId = resolveTheme(themeId);
@@ -436,7 +442,7 @@ function setBgFor(raceId){
 function buildRaceButton(){
   const box = document.getElementById('chips');
   box.innerHTML = '';
-  const ids = Object.keys(RACES);
+  const ids = raceKeys();
   const cur = resolveTheme(document.body.dataset.theme);
   const next = ids[(ids.indexOf(cur) + 1) % ids.length];
   const b = document.createElement('button');
