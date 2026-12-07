@@ -28,6 +28,34 @@
         "humans/mikrorayon-portalnaya-lokaciya"
       ],
       "m": "Гардревар Гирр, Каратели, Гопник"
+    },
+    {
+      "n": "Грозовые Сапоги",
+      "name": "Грозовые Сапоги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Groza_Sapog.jpg",
+      "locs": [
+        "humans/korneyl",
+        "humans/mikrorayon-portalnaya-lokaciya",
+        "humans/reyden",
+        "traders/dzheks-alleya-geroev",
+        "traders/hitrousyy-gring-karagvur-post"
+      ],
+      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев), Гопник"
+    },
+    {
+      "n": "Эльфийская Сабля",
+      "name": "Эльфийская Сабля",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Elf_Sablja.png",
+      "locs": [
+        "humans/mikrorayon-portalnaya-lokaciya",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев), Гопник"
     }
   ]
 }

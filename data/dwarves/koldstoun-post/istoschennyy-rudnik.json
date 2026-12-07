@@ -248,10 +248,12 @@
         "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
         "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Обитатель Разлома, Толпа Зомби, Толпы Скелетов, Послушники Тьмы, Мёртвый Рудокоп, Монах, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост)"
+      "m": "Обитатель Разлома, Толпа Зомби, Толпы Скелетов, Послушники Тьмы, Мёртвый Рудокоп, Монах, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Посланники Бездны"
     },
     {
       "n": "Колчан Тьмы",
@@ -295,9 +297,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "humans/lok-tarian/podzemele-lok-tarian",
         "humans/velikie-luki/igmortir",
-        "undead/derevnya-umalishennyh"
+        "undead/derevnya-umalishennyh",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Святоша, Мёртвый Рудокоп, Обитатель Разлома, Гора Трупов, Нежить"
+      "m": "Святоша, Мёртвый Рудокоп, Обитатель Разлома, Гора Трупов, Нежить, Изгнанники"
     },
     {
       "n": "Перчатки Чернокнижника",

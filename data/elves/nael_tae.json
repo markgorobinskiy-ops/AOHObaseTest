@@ -167,9 +167,10 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/topi"
       ],
-      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост), Дикие Пегасы"
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост), Дикие Пегасы, Гидра"
     },
     {
       "n": "Отравленная Туника",

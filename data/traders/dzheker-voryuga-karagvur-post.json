@@ -87,9 +87,10 @@
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "orcs/zabroshennaya-stoyanka-orkov",
-        "traders/dzheker-voryuga-karagvur-post"
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/topi"
       ],
-      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост), Дикие Пегасы"
+      "m": "Дух Огня, Страж, Привратник, Зверь, Труп, Обитатель Разлома, Огни Реки, Стражи Подземелий, Хранители Подземелий, Питомец Эстера, Джекер Ворюга (Карагвур Пост), Дикие Пегасы, Гидра"
     },
     {
       "n": "Гоблинский Колчан",
@@ -122,11 +123,12 @@
       "rarity": "Особый",
       "img": "Luna_Serp.jpg",
       "locs": [
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
         "humans/korneyl/peschery",
         "traders/dzheker-voryuga-karagvur-post",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост), Джекс (Аллея Героев), Посланники Бездны"
     },
     {
       "n": "Теневой Капюшон",

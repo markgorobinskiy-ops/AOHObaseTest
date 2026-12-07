@@ -116,6 +116,39 @@
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona"
       ],
       "m": "Зверь, Волк, Бешенный Единорог, Дикий Варг, Дикие Пегасы, Вепрь Гримгольда"
+    },
+    {
+      "n": "Дьяволовы Стопы",
+      "name": "Дьяволовы Стопы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Djavol_Stopi.jpg",
+      "locs": [
+        "demons/thahashsh",
+        "dwarves/medvezhiy-les",
+        "elves/lordeleyn",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "humans/tannervill",
+        "orcs/derevnya_burevestnikov",
+        "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев), Варг Гримгольда"
+    },
+    {
+      "n": "Сапоги из Лавы",
+      "name": "Сапоги из Лавы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sapog_iz_Lavi.png",
+      "locs": [
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров), Вепрь Гримгольда"
     }
   ]
 }

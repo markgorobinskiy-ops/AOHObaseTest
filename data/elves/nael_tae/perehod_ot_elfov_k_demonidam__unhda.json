@@ -173,13 +173,14 @@
         "elves/lordeleyn",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев)"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев), Варг Гримгольда"
     },
     {
       "n": "Малахитовая Сфера",
@@ -308,9 +309,10 @@
       "locs": [
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore"
       ],
-      "m": "Охрана Торговца, Эстер (Колдовской Остров), Дикий Цербер"
+      "m": "Охрана Торговца, Эстер (Колдовской Остров), Дикий Цербер, Горец"
     },
     {
       "n": "Сфера Шепотов",

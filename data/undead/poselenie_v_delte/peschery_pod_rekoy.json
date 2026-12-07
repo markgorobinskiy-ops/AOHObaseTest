@@ -73,6 +73,35 @@
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
       "m": "Страж, Нежить, (Склепы), Бьющий в Бубен (Стойбище Пьющих Ветер), Тиран, Илль"
+    },
+    {
+      "n": "Серебряная Глефа",
+      "name": "Серебряная Глефа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Glefa.jpg",
+      "locs": [
+        "dwarves/garrgrin/razvaliny-tigbumortmara",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Древний, Эстер (Колдовской Остров), Изгнанники"
+    },
+    {
+      "n": "Секира Древнего Ужаса",
+      "name": "Секира Древнего Ужаса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sekira_Drevnego_Ujasa.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/velikie-luki/igmortir",
+        "undead/derevnya-umalishennyh",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Святоша, Мёртвый Рудокоп, Обитатель Разлома, Гора Трупов, Нежить, Изгнанники"
     }
   ]
 }

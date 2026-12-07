@@ -160,11 +160,12 @@
       "img": "Groza_Sapog.jpg",
       "locs": [
         "humans/korneyl",
+        "humans/mikrorayon-portalnaya-lokaciya",
         "humans/reyden",
         "traders/dzheks-alleya-geroev",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев), Гопник"
     },
     {
       "n": "Ледяной Камзол",

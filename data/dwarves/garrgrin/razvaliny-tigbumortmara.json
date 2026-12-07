@@ -52,9 +52,10 @@
       "img": "Serebro_Glefa.jpg",
       "locs": [
         "dwarves/garrgrin/razvaliny-tigbumortmara",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Древний, Эстер (Колдовской Остров)"
+      "m": "Древний, Эстер (Колдовской Остров), Изгнанники"
     },
     {
       "n": "Гномья Руна",

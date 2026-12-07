@@ -193,9 +193,10 @@
       "locs": [
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore"
       ],
-      "m": "Охрана Торговца, Эстер (Колдовской Остров), Дикий Цербер"
+      "m": "Охрана Торговца, Эстер (Колдовской Остров), Дикий Цербер, Горец"
     },
     {
       "n": "Кожанка Скаута",

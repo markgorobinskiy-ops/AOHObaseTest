@@ -18,9 +18,10 @@
         "humans/perekreste",
         "humans/reyden",
         "orcs/orochya_step",
+        "undead/leyk-villazh",
         "undead/medilanskoe_nagore"
       ],
-      "m": "Варги, Кровожадные Варги, Бешеные Черные Варги, Горцы"
+      "m": "Варги, Кровожадные Варги, Бешеные Черные Варги, Горцы, Житель Деревни"
     },
     {
       "n": "Колчан Тьмы",
@@ -175,11 +176,12 @@
       "img": "Groza_Sapog.jpg",
       "locs": [
         "humans/korneyl",
+        "humans/mikrorayon-portalnaya-lokaciya",
         "humans/reyden",
         "traders/dzheks-alleya-geroev",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев), Гопник"
     },
     {
       "n": "Кровавая Туника",

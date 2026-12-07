@@ -19,9 +19,10 @@
         "humans/perekreste",
         "humans/reyden",
         "orcs/orochya_step",
+        "undead/leyk-villazh",
         "undead/medilanskoe_nagore"
       ],
-      "m": "Варги, Кровожадные Варги, Бешеные Черные Варги, Горцы"
+      "m": "Варги, Кровожадные Варги, Бешеные Черные Варги, Горцы, Житель Деревни"
     },
     {
       "n": "Сапфировая Накидка",
@@ -72,6 +73,20 @@
         "undead/medilanskoe_nagore"
       ],
       "m": "Охрана Торговца, Кромдех (Кильч), Горец"
+    },
+    {
+      "n": "Сапоги Ледяных Мостов",
+      "name": "Сапоги Ледяных Мостов",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sapog_Led_Mostov.png",
+      "locs": [
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore"
+      ],
+      "m": "Охрана Торговца, Эстер (Колдовской Остров), Дикий Цербер, Горец"
     }
   ]
 }

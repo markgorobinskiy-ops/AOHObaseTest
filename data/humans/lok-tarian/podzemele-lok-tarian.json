@@ -185,9 +185,10 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "humans/lok-tarian/podzemele-lok-tarian",
         "humans/velikie-luki/igmortir",
-        "undead/derevnya-umalishennyh"
+        "undead/derevnya-umalishennyh",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Святоша, Мёртвый Рудокоп, Обитатель Разлома, Гора Трупов, Нежить"
+      "m": "Святоша, Мёртвый Рудокоп, Обитатель Разлома, Гора Трупов, Нежить, Изгнанники"
     },
     {
       "n": "Палаческий Меч",

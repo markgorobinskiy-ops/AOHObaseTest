@@ -14,6 +14,38 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев), Все мобы нежити"
+    },
+    {
+      "n": "Лунный Серп",
+      "name": "Лунный Серп",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Luna_Serp.jpg",
+      "locs": [
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "humans/korneyl/peschery",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост), Джекс (Аллея Героев), Посланники Бездны"
+    },
+    {
+      "n": "Танцующая Шляпа",
+      "name": "Танцующая Шляпа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dancing_Shljapa.jpg",
+      "locs": [
+        "demons/ubezhische-skitalca-portalnaya-lokaciya/kelya-otstupnika",
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Обитатель Разлома, Толпа Зомби, Толпы Скелетов, Послушники Тьмы, Мёртвый Рудокоп, Монах, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Посланники Бездны"
     }
   ]
 }

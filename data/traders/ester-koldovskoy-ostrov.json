@@ -34,13 +34,14 @@
         "elves/lordeleyn",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев)"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев), Варг Гримгольда"
     },
     {
       "n": "Красный Кафтан",
@@ -372,9 +373,10 @@
       "img": "Serebro_Glefa.jpg",
       "locs": [
         "dwarves/garrgrin/razvaliny-tigbumortmara",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Древний, Эстер (Колдовской Остров)"
+      "m": "Древний, Эстер (Колдовской Остров), Изгнанники"
     },
     {
       "n": "Камзол Придворного",
@@ -464,9 +466,10 @@
       "rarity": "Особый",
       "img": "Sapog_iz_Lavi.png",
       "locs": [
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), Вепрь Гримгольда"
     },
     {
       "n": "Атласный Кафтан",
@@ -765,10 +768,11 @@
       "rarity": "Особый",
       "img": "Elf_Sablja.png",
       "locs": [
+        "humans/mikrorayon-portalnaya-lokaciya",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев)"
+      "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев), Гопник"
     },
     {
       "n": "Дыхание Льда",
@@ -825,9 +829,10 @@
       "locs": [
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/medilanskoe_nagore"
       ],
-      "m": "Охрана Торговца, Эстер (Колдовской Остров), Дикий Цербер"
+      "m": "Охрана Торговца, Эстер (Колдовской Остров), Дикий Цербер, Горец"
     },
     {
       "n": "Эльфийская Рапира",

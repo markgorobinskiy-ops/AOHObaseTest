@@ -180,13 +180,14 @@
         "elves/lordeleyn",
         "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
         "humans/amissvud",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев)"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев), Варг Гримгольда"
     },
     {
       "n": "Перстень Ловкого Бойца",
@@ -278,11 +279,12 @@
       "rarity": "Особый",
       "img": "Luna_Serp.jpg",
       "locs": [
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
         "humans/korneyl/peschery",
         "traders/dzheker-voryuga-karagvur-post",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Толпа Скелетов, Джекер Ворюга (Карагвур Пост), Джекс (Аллея Героев), Посланники Бездны"
     },
     {
       "n": "Топор Берсерка",
@@ -459,9 +461,10 @@
       "rarity": "Особый",
       "img": "Utop_Shield.png",
       "locs": [
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Житель Деревни"
     },
     {
       "n": "Сфера Страха",
@@ -510,11 +513,12 @@
       "img": "Groza_Sapog.jpg",
       "locs": [
         "humans/korneyl",
+        "humans/mikrorayon-portalnaya-lokaciya",
         "humans/reyden",
         "traders/dzheks-alleya-geroev",
         "traders/hitrousyy-gring-karagvur-post"
       ],
-      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Сторожевые Варги, Бешенные Варги, Бешенные Черные Варги, Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев), Гопник"
     },
     {
       "n": "Шляпа Мастера",
@@ -694,10 +698,11 @@
       "rarity": "Особый",
       "img": "Elf_Sablja.png",
       "locs": [
+        "humans/mikrorayon-portalnaya-lokaciya",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев)"
+      "m": "Эстер (Колдовской Остров), Джекс (Аллея Героев), Гопник"
     },
     {
       "n": "Секира Семи Лун",
@@ -881,6 +886,35 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Толпа Скелетов, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Танцующая Шляпа",
+      "name": "Танцующая Шляпа",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dancing_Shljapa.jpg",
+      "locs": [
+        "demons/ubezhische-skitalca-portalnaya-lokaciya/kelya-otstupnika",
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Обитатель Разлома, Толпа Зомби, Толпы Скелетов, Послушники Тьмы, Мёртвый Рудокоп, Монах, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Посланники Бездны"
+    },
+    {
+      "n": "Щит со Стальными Пластинами",
+      "name": "Щит со Стальными Пластинами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_Iron_Plast.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
     }
   ]
 }
