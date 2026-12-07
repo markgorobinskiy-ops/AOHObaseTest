@@ -193,6 +193,17 @@
   .g-table th, .g-table td { border:1px solid var(--accent); padding:6px 10px; text-align:left; }
   .g-hr { border:0; height:1px; background:var(--accent); opacity:.5; margin:18px 0; }
   .g-list { padding-left:24px; margin:10px 0; }
+   
+ /* ——— свой фон раздела «Гайды» ——— */
+  #bgG { background-image:url('images/bg_guides.webp'); background-color:#f2ead8; }
+  #bgG::before { background:linear-gradient(rgba(255,255,255,.2), rgba(255,255,255,.3)); }
+  #bgG::after { background:radial-gradient(ellipse at center, transparent 55%, rgba(110,90,55,.3) 100%); }
+  body.view-guides #bgG { opacity:1; }
+  body.view-guides #bgA, body.view-guides #bgB { opacity:0 !important; }
+  body.view-guides main { --accent:#8a6d3b; color:#2e2a22; }
+  body.view-guides main .card, body.view-guides main .itable { background:rgba(255,255,255,.72); }
+  body.view-guides main .card:hover { background:rgba(255,255,255,.92); }
+
 
   /* ——— футер ——— */
   footer {
@@ -283,6 +294,8 @@ body{position:relative}
 <body data-theme="elves">
 <div class="bg" id="bgA"></div>
 <div class="bg" id="bgB"></div>
+<div class="bg" id="bgG"></div>
+
 
 <header>
   <div>
@@ -1350,6 +1363,8 @@ async function render(){
   const rest = (h.indexOf('#/') === 0) ? h.slice(2) : '';
   const parts = rest.split('/').filter(Boolean);
   const kind = parts[0];
+  document.body.classList.toggle('view-guides', kind === 'guides' || kind === 'guide');
+
 
   /* Оркский Рынок — отдельная вкладка */
   if(kind === 'market'){ await renderMarket(app); return; }
