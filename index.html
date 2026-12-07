@@ -13,6 +13,8 @@
     color:var(--text);
     background-color:var(--bg);
     transition: background-color .5s;
+    position:relative;
+    padding-top:30px;
   }
   body[data-theme="elves"] { --bg:#1a2618; --panel:#22301f; --panel2:#2c3d29; --accent:#b8d47a; --text:#eef2e2; }
   body[data-theme="demons"] { --bg:#2a1012; --panel:#3a171a; --panel2:#4b1f22; --accent:#e8a87a; --text:#f5e9e4; }
@@ -211,7 +213,7 @@
   footer .f-orn { display:flex; align-items:center; gap:10px; max-width:420px; margin:12px auto; color:var(--accent); }
   footer .f-orn .line { height:1px; background:var(--accent); flex:1; opacity:.5; }
   footer .f-links { display:flex; gap:18px; justify-content:center; flex-wrap:wrap; }
-  footer .f-links a { color:var(--accent); text-decoration:none; font-size:.85rem; }
+  footer .f-links a { color:var(--accent); text-decoration:none; font-size:.85rem; cursor:pointer; }
   footer .f-links a:hover { text-decoration:underline; }
   footer .f-note { font-size:.75rem; opacity:.6; font-style:italic; margin-top:10px; }
   footer .f-note a { color:var(--accent); text-decoration:none; }
@@ -261,7 +263,6 @@
   #snow{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9997;pointer-events:none;overflow:hidden}
   #snow span{position:absolute;top:-5%;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
   @keyframes fall{to{transform:translateY(110vh)}}
-  body{padding-top:30px}
 
   #tree{position:absolute;bottom:0;left:2vw;z-index:5;pointer-events:auto;cursor:pointer;
     transform-origin:50% 100%;height:44vh;filter:drop-shadow(0 0 24px rgba(255,200,80,.25))}
@@ -283,6 +284,10 @@
 <div class="bg" id="bgA"></div>
 <div class="bg" id="bgB"></div>
 <div class="bg" id="bgG"></div>
+
+<!-- 🎄 Новогодняя гирлянда и снег: светятся с 1 декабря по 14 января -->
+<div id="garland"></div>
+<div id="snow"></div>
 
 <header>
   <div>
@@ -311,7 +316,6 @@
   <div class="f-note">Все права не очень защищены · Все предметы в открытом доступе · <span id="fyear"></span></div>
   <div class="f-note" style="margin-top:6px">Разработал: Марк (Маркусик, Маркуся) совместно с сообществом игры AOHO Revival</div>
   <div class="f-note" style="margin-top:4px">Для связи: Tg. — <a href="https://t.me/markrivenka" target="_blank">@markrivenka</a> · Vk. — <a href="https://vk.ru/markgorobinskiy" target="_blank">vk.ru/markgorobinskiy</a></div>
-  <script>try { document.getElementById('fyear').textContent = new Date().getFullYear() + ' г.'; } catch(e){}</script>
 </footer>
 
 <div id="overlay" onclick="closeItem()"></div>
@@ -323,6 +327,9 @@
 </div>
 
 <div id="lightbox-overlay"><img alt=""></div>
+
+<!-- 🎄 Ёлка: кликни — качнётся и ведёт на ивент. Гаснет после 14 января -->
+<img id="tree" src="images/tree.png" alt="Ёлка" title="Новогодний ивент — Ёлка Айвейла">
 
 <script>
 /* ============================================================
@@ -381,7 +388,7 @@ async function loadNode(path){
 }
 
 /* ============================================================
-   ИНИЦИАЛИЗАЦИЯ
+   ИНИЦИАЛИЗАЦИЯ И РОУТИНГ
    ============================================================ */
 function init(){
   applyTheme(localStorage.getItem('aoho_theme') || 'elves');
@@ -676,13 +683,14 @@ document.addEventListener('keydown', e => {
 });
 
 /* ============================================================
-   ДЕЛЕГИРОВАНИЕ КЛИКОВ
+   ДЕЛЕГИРОВАНИЕ КЛИКОВ И НАВИГАЦИЯ
    ============================================================ */
 document.addEventListener('click', e => {
   const nav = e.target.closest('[data-nav]');
   if(nav){
     e.preventDefault();
-    goTo(nav.getAttribute('href'));
+    const href = nav.getAttribute('href') || nav.getAttribute('data-href');
+    if(href) goTo(href);
     return;
   }
   const loc = e.target.closest('[data-loc]');
@@ -761,7 +769,7 @@ async function nodePage(app, path, isRace){
 }
 
 /* ============================================================
-   ДАННЫЕ РЫНКА / БОССОВ / УЛУЧШЕНИЙ (внутри файла)
+   ДАННЫЕ РЫНКА / БОССОВ / УЛУЧШЕНИЙ
    ============================================================ */
 const MKT = { sections: [
 { name: 'Оркский рынок, восток', traders: [
@@ -1354,13 +1362,6 @@ window.openItem = openItem;
 window.closeItem = closeItem;
 </script>
 
-<!-- 🎄 Новогодняя гирлянда и снег -->
-<div id="garland"></div>
-<div id="snow"></div>
-
-<!-- 🎄 Ёлка: кликни — качнётся и ведёт на ивент. Гаснет после 14 января -->
-<img id="tree" src="images/tree.png" alt="Ёлка" title="Новогодний ивент — Ёлка Айвейла">
-
 <script>
 /* ============================================================
    НОВОГОДНИЕ ЭФФЕКТЫ И ЁЛКА
@@ -1370,6 +1371,7 @@ window.closeItem = closeItem;
   const on = (m === 11) || (m === 0 && day <= 14);
   if(!on) return;
   const gl = document.getElementById('garland');
+  if(!gl) return;
   const pattern = ['gs','gs','or','gs','gs','or w','gs','gs','bow','gs'];
   const n = Math.ceil(window.innerWidth / 20) + 4;
   for(let i = 0; i < n; i++){
@@ -1382,6 +1384,7 @@ window.closeItem = closeItem;
     gl.appendChild(el);
   }
   const sn = document.getElementById('snow');
+  if(!sn) return;
   for(let i = 0; i < 40; i++){
     const f = document.createElement('span');
     f.textContent = '❄';
