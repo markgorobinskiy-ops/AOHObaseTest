@@ -12,13 +12,17 @@
     font-family: Georgia, 'Times New Roman', serif;
     color:#f0ead8;
     /* зимняя ночь: фоновый пейзаж */
-    background: url('images/bg_event.jpg') center/cover no-repeat fixed, #0b1022;
+    background: url('images/bg_ivent.jpg') center/cover no-repeat fixed, #0b1022;
     position:relative;
     overflow-x:hidden;
   }
   /* лёгкое свечение-ореол по центру неба */
   .glow { position:fixed; inset:0; z-index:-1; pointer-events:none;
     background:radial-gradient(ellipse 60% 40% at 50% 0%, rgba(120,150,255,.14), transparent 70%); }
+
+  /* ——— затемнение фона, чтобы ёлка была главным светом ——— */
+  body::before{ content:''; position:fixed; inset:0; z-index:0;
+    background:rgba(6,10,25,.55); pointer-events:none; }
 
   /* ——— снег ——— */
   #snow{position:fixed;top:0;left:0;right:0;bottom:0;z-index:1;pointer-events:none;overflow:hidden}
@@ -72,6 +76,16 @@
   .tree-hint{ position:absolute; bottom:8px; left:0; right:0; text-align:center;
     font-style:italic; font-size:.85rem; opacity:.6; pointer-events:none; }
 
+  /* ——— карточка розыгрыша ——— */
+  .gift-card{ position:fixed; z-index:60; left:50%; top:-160px; transform:translateX(-50%);
+    min-width:300px; max-width:440px; background:rgba(12,16,34,.93); border:1px solid #d8b34a;
+    border-radius:14px; padding:16px 22px; text-align:center; color:#f0ead8;
+    font-family:Georgia,'Times New Roman',serif; box-shadow:0 10px 34px rgba(0,0,0,.55); }
+  .gift-card .gi{ font-size:2.2rem; }
+  .gift-card .gn{ font-variant:small-caps; letter-spacing:1px; font-size:1.2rem; color:#e9c96a; margin:6px 0; }
+  .gift-card .gw{ font-size:.95rem; }
+  .gift-card .gw b{ color:#e9c96a; }
+
   footer{ position:relative; z-index:5; text-align:center; padding:18px; font-size:.78rem;
     border-top:1px solid rgba(212,160,23,.4); background:rgba(5,8,18,.45); }
   footer .f-sub{ font-style:italic; opacity:.8; }
@@ -79,9 +93,9 @@
   footer .f-note a{ color:#d4a017; text-decoration:none; }
 
   /* ——— история розыгрыша ——— */
-  .ev-history{max-width:720px;margin:26px auto 60px;padding:0 16px;}
+  .ev-history{max-width:720px;margin:26px auto 60px;padding:0 16px;position:relative;z-index:5;}
   .ev-history h3{font-variant:small-caps;color:#e9c96a;text-align:center;letter-spacing:2px;}
-  #evLog .lh{background:rgba(10,14,30,.72);border:1px solid rgba(233,201,106,.35);border-radius:10px;padding:8px 14px;margin:6px 0;}
+  #evLog .lh{background:rgba(10,14,30,.72);border:1px solid rgba(233,201,106,.35);border-radius:10px;padding:8px 14px;margin:6px 0;overflow:hidden;}
   #evLog .lh i{opacity:.6;font-size:.8rem;float:right;}
   #evLog .lh.none{text-align:center;opacity:.7;}
 
@@ -111,7 +125,7 @@
 
   <div class="ev-box">
     <h3>Как это работает</h3>
-    <p>Ёлка, которую сообщество ставит на праздник, умеет ронять подарки. Спускайся к ней и потрогай — иногда она отвечает. У каждого подарка свои характеристики и редкость: от Обычной до Легендарной.</p>
+    <p>Ёлка, которую сообщество ставит на праздник, умеет ронять подарки. Спускайся к ней и потрогай — иногда она отвечает. Каждый подарок сразу находит своего получателя: предмет выпадает вместе с ником, и эта пара больше никогда не повторится.</p>
     <p><i>Полные правила ивента появятся к запуску.</i></p>
     <div class="ev-timer" id="evTimer"></div>
     <div class="ev-timer-note" style="text-align:center;font-size:.75rem;opacity:.6;margin-bottom:6px">до Нового года</div>
@@ -177,13 +191,37 @@ const TEST_MODE = true;   /* перед запуском ивента помен
 /* ——— ПУЛЫ ИВЕНТА: предметы и ники ——— */
 const LOOT = [
   'Клинок зимнего рассвета',
-  'Амулет северного ветра'
-  /* впиши свои предметы, каждый в кавычках, через запятую */
+  'Амулет северного ветра',
+  'Меч Хархара',
+  'Панцирь тролля',
+  'Шлем стража',
+  'Кольцо Эльфа',
+  'Плащ тени',
+  'Сапоги Гнома Грума',
+  'Посох снежной бури',
+  'Щит ледяной твердыни',
+  'Лук полночной охоты',
+  'Топор каменного исполина',
+  'Кинжал лунного света',
+  'Корона долгой ночи',
+  'Слеза Айвейла'
 ];
 const NICKS = [
-  'Игрок_один',
-  'Игрок_два'
-  /* впиши свои ники, каждый в кавычках, через запятую */
+  'Маркусик',
+  'СнежныйВолк',
+  'Ледяная_Роза',
+  'НочнойПилигрим',
+  'БагровыйКлык',
+  'СеверныйВетер',
+  'МорозныйВитязь',
+  'ТихаяВьюга',
+  'ЗимнийСтранник',
+  'ПепельныйЛорд',
+  'Среброглас',
+  'ХранительИнея',
+  'ПолуночнаяТень',
+  'ВерныйМолот',
+  'РыжийБарс'
 ];
 
 /* ——— честный рандом на crypto.getRandomValues ——— */
@@ -248,7 +286,6 @@ function renderLog(){
     ? log.map(x => '<div class="lh"><b>' + x.item + '</b> → ' + x.nick + ' <i>' + x.t + '</i></div>').join('')
     : '<div class="lh none">Пока ничего не разыграно — потрогай ёлку!</div>';
 }
-renderLog();
 
 /* ——— кнопка сброса (видна только в тестовом режиме) ——— */
 if(TEST_MODE){
@@ -260,7 +297,7 @@ if(TEST_MODE){
     resetPools();
     try{ localStorage.removeItem(LOG_KEY); }catch(e){}
     renderLog();
-    const hint = document.querySelector('#treeHint, .tree-hint, .hint, #hint');
+    const hint = document.querySelector('.tree-hint');
     if(hint) hint.textContent = 'потрогай ёлку';
   };
   document.body.appendChild(btn);
@@ -280,7 +317,7 @@ tree.addEventListener('click', function(){
 /* ——— розыгрыш: один клик = один подарок ——— */
 function dropGift(){
   const P = drawPair();
-  const hint = document.querySelector('#treeHint, .tree-hint, .hint, #hint');
+  const hint = document.querySelector('.tree-hint');
   if(!P){
     if(hint){
       hint.textContent = 'Все подарки уже разыграны! 🎁';
@@ -289,21 +326,20 @@ function dropGift(){
     return;
   }
   const g = document.createElement('div');
-  g.style.cssText = 'position:fixed;z-index:60;left:50%;top:-140px;transform:translateX(-50%);'
-    + 'min-width:300px;max-width:440px;background:rgba(12,16,34,.93);border:1px solid #d8b34a;'
-    + 'border-radius:14px;padding:16px 22px;text-align:center;color:#f0ead8;'
-    + "font-family:Georgia,'Times New Roman',serif;box-shadow:0 10px 34px rgba(0,0,0,.55);";
-  g.innerHTML = '<div style="font-size:2.2rem">🎁</div>'
-    + '<div style="font-variant:small-caps;letter-spacing:1px;font-size:1.2rem;color:#e9c96a;margin:6px 0">' + P.item + '</div>'
-    + '<div style="font-size:.95rem">получатель: <b style="color:#e9c96a">' + P.nick + '</b></div>';
+  g.className = 'gift-card';
+  g.innerHTML = '<div class="gi">🎁</div>'
+    + '<div class="gn">' + P.item + '</div>'
+    + '<div class="gw">получатель: <b>' + P.nick + '</b></div>';
   document.body.appendChild(g);
   const start = performance.now(), dur = 1500;
   (function fall(now){
     const k = Math.min(1, (now - start) / dur);
-    g.style.top = (-140 + (window.innerHeight * 0.3 + 140) * k) + 'px';
+    g.style.top = (-160 + (window.innerHeight * 0.3 + 160) * k) + 'px';
     if(k < 1) requestAnimationFrame(fall); else setTimeout(function(){ g.remove(); }, 3000);
   })(start);
 }
+
+renderLog();
 </script>
 </body>
 </html>
