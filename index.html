@@ -14,7 +14,6 @@
     background-color:var(--bg);
     transition: background-color .5s;
   }
-  /* ——— темы: теперь привязаны к data-theme (выбор пользователя), а не к расе ——— */
   body[data-theme="elves"] { --bg:#1a2618; --panel:#22301f; --panel2:#2c3d29; --accent:#b8d47a; --text:#eef2e2; }
   body[data-theme="demons"] { --bg:#2a1012; --panel:#3a171a; --panel2:#4b1f22; --accent:#e8a87a; --text:#f5e9e4; }
   body[data-theme="undead"] { --bg:#1b1d22; --panel:#262a30; --panel2:#31363e; --accent:#9fb8c9; --text:#eef1f4; }
@@ -22,7 +21,6 @@
   body[data-theme="dwarves"] { --bg:#26211a; --panel:#332c22; --panel2:#41382b; --accent:#d9a94e; --text:#f2ead9; }
   body[data-theme="orcs"] { --bg:#221a12; --panel:#31261a; --panel2:#3f3222; --accent:#e0b466; --text:#f4ecdf; }
 
-  /* фон с кроссфейдом и виньеткой */
   .bg { position:fixed; inset:0; z-index:-1; background-size:cover; background-position:center;
         opacity:0; transition:opacity .6s ease; }
   .bg::before { content:''; position:absolute; inset:0;
@@ -54,14 +52,12 @@
   .chip:hover { background: var(--panel2); }
   .chip.active { background:var(--accent); color:#1a1a10; font-weight:bold; }
 
-  /* плашка общей статистики */
   .statbox { display:flex; gap:8px; flex-wrap:wrap; }
   .statbox .stat {
     background: var(--panel); color: var(--text); border: 1px solid var(--accent);
     padding:7px 14px; border-radius:999px; font-size:.85rem; font-style:italic; opacity:.95;
   }
 
-  /* строка поиска */
   #q {
     background: var(--panel); color: var(--text); border: 1px solid var(--accent);
     border-radius: 999px; padding: 8px 16px; font-family: inherit; font-size: .9rem;
@@ -121,7 +117,6 @@
   .back { display:inline-block; margin-bottom:16px; color:var(--accent); text-decoration:none; font-size:.9rem; }
   .back:hover { text-decoration:underline; }
 
-  /* таблица предметов */
   .itable { border:1px solid var(--accent); border-radius:12px; overflow:hidden; margin-top:6px;
             background:rgba(0,0,0,.35); }
   body[data-theme="humans"] .itable { background:rgba(255,255,255,.6); }
@@ -134,22 +129,21 @@
   .irow:hover { background:rgba(255,255,255,.09); }
   body[data-theme="humans"] .irow:hover { background:rgba(0,0,0,.06); }
   .irow .iname { font-weight:bold; }
+  .irow .iname-lg { font-size:1.1rem; }
   .rchip { font-size:.72rem; padding:3px 10px; border-radius:999px; border:1px solid; white-space:nowrap; }
   .r-green { color:#8fd694; border-color:#8fd694; }
   .r-blue { color:#7cc0f0; border-color:#7cc0f0; }
   .r-purple { color:#c79bf0; border-color:#c79bf0; }
   .r-relic { color:#ffffff; border-color:#ffffff; }
   body[data-theme="humans"] .r-relic { color:#1227ec; border-color:#1227ec; }
- .r-red { color:#ef8f8f; border-color:#ef8f8f; }
+  .r-red { color:#ef8f8f; border-color:#ef8f8f; }
   body[data-theme="humans"] .r-red { color:#b3261e; border-color:#b3261e; }
-
   .r-orange { color:#f0b27a; border-color:#f0b27a; }
   body[data-theme="humans"] .r-green { color:#2e7d32; border-color:#2e7d32; }
   body[data-theme="humans"] .r-blue { color:#1565c0; border-color:#1565c0; }
   body[data-theme="humans"] .r-purple { color:#7b1fa2; border-color:#7b1fa2; }
   body[data-theme="humans"] .r-orange { color:#e65100; border-color:#e65100; }
 
-  /* ——— Оркский Рынок и Квестовые Боссы ——— */
   .mkt-btn { border-color:#e0b466; color:#e0b466; }
   body[data-theme="humans"] .mkt-btn { border-color:#8a6d3b; color:#8a6d3b; }
   .mkt-btn:hover { background:rgba(224,180,102,.18); }
@@ -168,8 +162,8 @@
   .qst-place { font-weight:normal; font-style:italic; opacity:.75; font-size:.88rem; }
   .qst-note { font-size:.85rem; font-style:italic; opacity:.85; margin:8px 0 4px;
     padding:8px 14px; border:1px dashed var(--accent); border-radius:10px; }
+  .sec-h { font-size:1.15rem; margin-top:20px; }
 
-  /* ——— Гайды ——— */
   .g-meta { font-size:.85rem; opacity:.75; font-style:italic; }
   .g-article { font-size:1.02rem; line-height:1.7; }
   .g-article h2 { margin:22px 0 6px; }
@@ -193,8 +187,7 @@
   .g-table th, .g-table td { border:1px solid var(--accent); padding:6px 10px; text-align:left; }
   .g-hr { border:0; height:1px; background:var(--accent); opacity:.5; margin:18px 0; }
   .g-list { padding-left:24px; margin:10px 0; }
-   
- /* ——— свой фон раздела «Гайды» ——— */
+
   #bgG { background-image:url('images/bg_guides.webp'); background-color:#f2ead8; }
   #bgG::before { background:linear-gradient(rgba(255,255,255,.2), rgba(255,255,255,.3)); }
   #bgG::after { background:radial-gradient(ellipse at center, transparent 55%, rgba(110,90,55,.3) 100%); }
@@ -204,8 +197,6 @@
   body.view-guides main .card, body.view-guides main .itable { background:rgba(255,255,255,.72); }
   body.view-guides main .card:hover { background:rgba(255,255,255,.92); }
 
-
-  /* ——— футер ——— */
   footer {
     border-top:1px solid var(--accent);
     background:rgba(0,0,0,.55);
@@ -225,16 +216,14 @@
   footer .f-note { font-size:.75rem; opacity:.6; font-style:italic; margin-top:10px; }
   footer .f-note a { color:var(--accent); text-decoration:none; }
 
-  /* кнопки рынка и боссов: на широком экране плавают справа колонкой,
-     на узком уходят в поток под карточки рас */
   .mkt-float { position:fixed; right:210px; top:40%; z-index:30;
     display:flex; flex-direction:column; gap:10px; }
+  .mkt-float .chip-lg { font-size:1.1rem; padding:12px 26px; }
   @media (max-width:1650px){
     .mkt-float { position:static; display:flex; flex-direction:column; align-items:center;
       justify-content:center; margin:18px 0; }
   }
 
-  /* панель объекта */
   #overlay { position:fixed; inset:0; background:rgba(0,0,0,.45); opacity:0; pointer-events:none;
              transition:opacity .25s; z-index:45; }
   #overlay.show { opacity:1; pointer-events:auto; }
@@ -250,52 +239,50 @@
   #panel .pimg { width:100%; aspect-ratio:1; border:1px solid var(--accent); border-radius:12px;
            background:rgba(0,0,0,.25); display:flex; align-items:center; justify-content:center;
            font-style:italic; opacity:.9; overflow:hidden; margin-top:14px; }
-  #panel .pimg img { width:100%; height:100%; object-fit:contain; }
+  #panel .pimg img { width:100%; height:100%; object-fit:contain; cursor:zoom-in; }
   #panel .pname { font-size:1.25rem; font-weight:bold; margin-top:14px; }
   #panel .pmeta { font-size:.85rem; opacity:.85; margin-top:10px; line-height:1.5; }
 
- 
- /* — гирлянда и снег (автоотключение после 14 января) — */
-#garland{position:fixed;top:0;left:0;right:0;height:36px;z-index:9998;pointer-events:none;display:flex;overflow:hidden;align-items:flex-start}
-#garland .gs{font-size:36px;line-height:1;margin:-14px -9px 0;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3));animation:sway 4.5s infinite ease-in-out;}
- @keyframes sway{0%,100%{margin-top:-14px}50%{margin-top:-9px}}
-#garland .or{flex:none;width:17px;height:17px;border-radius:50%;margin:14px 2px 0;position:relative;background:radial-gradient(circle at 30% 28%,#ff8a7a,#d63031 55%,#7c1a10);box-shadow:0 2px 3px rgba(0,0,0,.4)}
-#garland .or::before{content:'';position:absolute;top:-4px;left:50%;transform:translateX(-50%);width:7px;height:4px;background:#d4a017;border-radius:1px}
-#garland .or.w{background:radial-gradient(circle at 30% 28%,#ffffff,#dfe6e9 55%,#a4b0be)}
-#garland .bow{flex:none;font-size:15px;margin:10px 1px 0}
- @keyframes glow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.3) drop-shadow(0 0 6px rgba(255,215,120,.7))}}
-#garland .or{animation:glow 3s infinite ease-in-out}
-#snow{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9997;pointer-events:none;overflow:hidden}
-#snow span{position:absolute;top:-5%;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
-@keyframes fall{to{transform:translateY(110vh)}}
-body{padding-top:30px}
- 
- /* — новогодняя ёлка — */
-body{position:relative}
-#tree{position:absolute;bottom:0;left:2vw;z-index:5;pointer-events:auto;cursor:pointer;transform-origin:50% 100%;height:44vh;filter:drop-shadow(0 0 24px rgba(255,200,80,.25))}
+  #lightbox-overlay{position:fixed;inset:0;background:rgba(0,0,0,.87);display:none;z-index:99999;
+    align-items:center;justify-content:center;cursor:zoom-out}
+  #lightbox-overlay.active{display:flex}
+  #lightbox-overlay img{max-width:92vw;max-height:92vh;border:2px solid #8a6d3b;border-radius:6px;
+    box-shadow:0 0 50px rgba(0,0,0,.9);background:#1a120b;image-rendering:pixelated}
 
- /* — тест: подарки с ёлки — */
-.loot-drop{position:absolute;z-index:6;pointer-events:none;animation:loot-fall 5s ease-in forwards}
-@keyframes loot-fall{0%{transform:translate(0,0) rotate(-6deg);opacity:1}15%{transform:translate(calc(var(--dx)*.2),calc(var(--dy)*.08)) rotate(0deg)}80%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
-.loot-card{min-width:160px;max-width:220px;background:rgba(20,16,10,.92);border:1px solid #b9a94e;border-radius:8px;padding:8px 12px;box-shadow:0 4px 18px rgba(0,0,0,.55);font-family:Georgia,'Times New Roman',serif}
-.loot-card img{width:56px;height:56px;object-fit:contain;display:block;margin:0 auto 4px}
- .loot-card .lr{font-size:11px;letter-spacing:.5px;text-align:center;opacity:.9}
-.loot-card .ln{font-weight:bold;font-size:14px;text-align:center;margin:2px 0 6px;display:flex;align-items:center;justify-content:center;gap:8px}
-.loot-card .lst{font-size:12px;line-height:1.5;color:#e8e0c8}
-.loot-card .lst span{float:right;font-weight:bold}
+  #garland{position:fixed;top:0;left:0;right:0;height:36px;z-index:9998;pointer-events:none;display:flex;overflow:hidden;align-items:flex-start}
+  #garland .gs{font-size:36px;line-height:1;margin:-14px -9px 0;filter:drop-shadow(0 1px 1px rgba(0,0,0,.3));animation:sway 4.5s infinite ease-in-out;}
+  @keyframes sway{0%,100%{margin-top:-14px}50%{margin-top:-9px}}
+  #garland .or{flex:none;width:17px;height:17px;border-radius:50%;margin:14px 2px 0;position:relative;background:radial-gradient(circle at 30% 28%,#ff8a7a,#d63031 55%,#7c1a10);box-shadow:0 2px 3px rgba(0,0,0,.4)}
+  #garland .or::before{content:'';position:absolute;top:-4px;left:50%;transform:translateX(-50%);width:7px;height:4px;background:#d4a017;border-radius:1px}
+  #garland .or.w{background:radial-gradient(circle at 30% 28%,#ffffff,#dfe6e9 55%,#a4b0be)}
+  #garland .bow{flex:none;font-size:15px;margin:10px 1px 0}
+  @keyframes glow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.3) drop-shadow(0 0 6px rgba(255,215,120,.7))}}
+  #garland .or{animation:glow 3s infinite ease-in-out}
+  #snow{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9997;pointer-events:none;overflow:hidden}
+  #snow span{position:absolute;top:-5%;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite}
+  @keyframes fall{to{transform:translateY(110vh)}}
+  body{padding-top:30px}
 
- #tree.wobble{animation:wobble 1.4s ease-in-out}
-@keyframes wobble{0%{transform:rotate(0)}20%{transform:rotate(3deg)}40%{transform:rotate(-3deg)}60%{transform:rotate(2deg)}80%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}
-@media (max-width:1250px){#tree{height:30vh}}
+  #tree{position:absolute;bottom:0;left:2vw;z-index:5;pointer-events:auto;cursor:pointer;
+    transform-origin:50% 100%;height:44vh;filter:drop-shadow(0 0 24px rgba(255,200,80,.25))}
+  #tree.wobble{animation:wobble 1.4s ease-in-out}
+  @keyframes wobble{0%{transform:rotate(0)}20%{transform:rotate(3deg)}40%{transform:rotate(-3deg)}60%{transform:rotate(2deg)}80%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}
+  @media (max-width:1250px){#tree{height:30vh}}
 
-
+  .loot-drop{position:absolute;z-index:6;pointer-events:none;animation:loot-fall 5s ease-in forwards}
+  @keyframes loot-fall{0%{transform:translate(0,0) rotate(-6deg);opacity:1}15%{transform:translate(calc(var(--dx)*.2),calc(var(--dy)*.08)) rotate(0deg)}80%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
+  .loot-card{min-width:160px;max-width:220px;background:rgba(20,16,10,.92);border:1px solid #b9a94e;border-radius:8px;padding:8px 12px;box-shadow:0 4px 18px rgba(0,0,0,.55);font-family:Georgia,'Times New Roman',serif}
+  .loot-card img{width:56px;height:56px;object-fit:contain;display:block;margin:0 auto 4px}
+  .loot-card .lr{font-size:11px;letter-spacing:.5px;text-align:center;opacity:.9}
+  .loot-card .ln{font-weight:bold;font-size:14px;text-align:center;margin:2px 0 6px;display:flex;align-items:center;justify-content:center;gap:8px}
+  .loot-card .lst{font-size:12px;line-height:1.5;color:#e8e0c8}
+  .loot-card .lst span{float:right;font-weight:bold}
 </style>
 </head>
 <body data-theme="elves">
 <div class="bg" id="bgA"></div>
 <div class="bg" id="bgB"></div>
 <div class="bg" id="bgG"></div>
-
 
 <header>
   <div>
@@ -313,13 +300,13 @@ body{position:relative}
   <div class="f-title">База данных предметов от сообщества очень весёлых Энтузиастов</div>
   <div class="f-sub">Мир Айвейла ждёт наблюдения</div>
   <div class="f-orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>
-    <div class="f-links">
+  <div class="f-links">
     <a href="https://github.com/markgorobinskiy-ops/AOHOBaseTest" target="_blank">Репозиторий на GitHub</a>
-    <a href="#/" onclick="goTo('#/', event)">На главную</a>
-    <a href="#/market" onclick="goTo('#/market', event)">Оркский Рынок</a>
-    <a href="#/quests" onclick="goTo('#/quests', event)">Квестовые Боссы</a>
-    <a href="#/upgrades" onclick="goTo('#/upgrades', event)">Улучшенные синие артефакты</a>
-    <a href="#/guides" onclick="goTo('#/guides', event)">Гайды</a>
+    <a href="#/" data-nav>На главную</a>
+    <a href="#/market" data-nav>Оркский Рынок</a>
+    <a href="#/quests" data-nav>Квестовые Боссы</a>
+    <a href="#/upgrades" data-nav>Улучшенные синие артефакты</a>
+    <a href="#/guides" data-nav>Гайды</a>
   </div>
   <div class="f-note">Все права не очень защищены · Все предметы в открытом доступе · <span id="fyear"></span></div>
   <div class="f-note" style="margin-top:6px">Разработал: Марк (Маркусик, Маркуся) совместно с сообществом игры AOHO Revival</div>
@@ -335,20 +322,45 @@ body{position:relative}
   <div class="pmeta" id="pmeta"></div>
 </div>
 
-<script>
-/* ——— данные сайта: дерево файлов (races.json + папка data/) ——— */
-let RACES = {};
-const RARITY_CLASS = 
-     {'Особый':'r-green','Редкий':'r-blue','Эпический':'r-purple','Легендарный':'r-red','Памятный':'r-relic'};
-const ITEM_DIR = 'images/items/';
-const CACHE = {};
+<div id="lightbox-overlay"><img alt=""></div>
 
+<script>
+/* ============================================================
+   ДАННЫЕ И КОНСТАНТЫ
+   ============================================================ */
+let RACES = {};
+const RARITY_CLASS = {
+  'Особый':'r-green','Редкий':'r-blue','Эпический':'r-purple',
+  'Легендарный':'r-red','Памятный':'r-relic'
+};
+const ITEM_DIR = 'images/items/';
+const SERVICE_IDS = new Set(['market','traders','blueart','memart','memartup','legbase','legimp']);
+const CACHE = {};
+const STATS = {};
+const TREE_TEST = { loot:false, event:false };
+
+/* ============================================================
+   УТИЛИТЫ
+   ============================================================ */
 function cleanData(p){ return String(p).replace(/^data\//, '').replace(/\.json$/, ''); }
 function fileUrl(path){ return 'data/' + path + '.json'; }
 function itemKey(it){
   return String((it && (it.n || it.name)) || '').replace(/\s+/g, ' ').trim().toLowerCase();
 }
+function esc(s){
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function normq(s){ return String(s || '').replace(/\s+/g, ' ').trim().toLowerCase(); }
+function nameKey(s){
+  return String(s || '').toLowerCase()
+    .replace(/ё/g, 'е')
+    .replace(/[-\u2010-\u2015]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
 
+/* ============================================================
+   ЗАГРУЗКА ДАННЫХ
+   ============================================================ */
 fetch('races.json?_=' + Date.now())
   .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
   .then(json => { RACES = json.races; init(); })
@@ -359,26 +371,21 @@ fetch('races.json?_=' + Date.now())
       + 'Открой ресурсы через GitHub Pages.</div>';
   });
 
-/* узел дерева с кэшем: грузится один раз за сессию */
 async function loadNode(path){
   if(CACHE[path]) return CACHE[path];
-  try {
-    const r = await fetch(fileUrl(path) + '?_=' + Date.now());
-    if(!r.ok) throw new Error('HTTP ' + r.status);
-    const json = await r.json();
-    CACHE[path] = json;
-    return json;
-  } catch(e){
-    console.warn('loadNode failed:', path, e);
-    throw e;
-  }
+  const r = await fetch(fileUrl(path) + '?_=' + Date.now());
+  if(!r.ok) throw new Error('HTTP ' + r.status);
+  const json = await r.json();
+  CACHE[path] = json;
+  return json;
 }
 
+/* ============================================================
+   ИНИЦИАЛИЗАЦИЯ
+   ============================================================ */
 function init(){
-  /* тема — личный выбор пользователя, восстанавливаем из памяти (не от расы) */
   applyTheme(localStorage.getItem('aoho_theme') || 'elves');
   window.addEventListener('hashchange', () => {
-    /* навигация сбрасывает поиск */
     searching = false;
     const q = document.getElementById('q');
     if(q) q.value = '';
@@ -390,84 +397,86 @@ function init(){
   updateGlobalStats();
 }
 
-/* ——— общая статистика в шапке: уникальные предметы и локации ——— */
-async function updateGlobalStats(){
-  const el = document.getElementById('statAll');
-  if(!el) return;
-  try {
-    const idx = await globalItemIndex();
-    let locs = 0;
-    for(const rid in RACES){
-      const st = await walkStats(rid);
-      locs += st.subs;
-    }
-    el.innerHTML = '📊 Предметов: ' + idx.length + ' · Локаций: ' + locs;
-  } catch(e){
-    el.innerHTML = '📊 Статистика недоступна';
-  }
+/* ============================================================
+   ТЕМА
+   ============================================================ */
+function resolveTheme(id){
+  if(RACES[id] && !SERVICE_IDS.has(id)) return id;
+  const first = Object.keys(RACES).find(k => !SERVICE_IDS.has(k));
+  return first || Object.keys(RACES)[0];
 }
-
-/* ——— фон с кроссфейдом ——— */
-let bgCur = document.getElementById('bgA'), bgImg = '';
-function setBgFor(raceId){
-  const r = RACES[raceId];
-  if(!r || !r.bg) return;
-  const img = r.bg;
-  if(img === bgImg) return;
-  bgImg = img;
-  const nxt = (bgCur === document.getElementById('bgA')) ? document.getElementById('bgB') : document.getElementById('bgA');
-  nxt.style.backgroundImage = 'url(' + img + ')';
-  nxt.style.opacity = 1;
-  bgCur.style.opacity = 0;
-  bgCur = nxt;
-}
-
-/* ——— тема: меняется ТОЛЬКО кнопкой, навигация её не трогает ——— */
 function applyTheme(themeId){
-  if(!RACES[themeId] || themeId === 'market' || themeId === 'traders' || themeId === 'blueart' || themeId === 'memart' || themeId === 'memartup' || themeId === 'legbase' || themeId === 'legimp') themeId = Object.keys(RACES)[0];
+  themeId = resolveTheme(themeId);
   document.body.dataset.theme = themeId;
   setBgFor(themeId);
   try { localStorage.setItem('aoho_theme', themeId); } catch(e){}
   buildRaceButton();
 }
-
-/* ——— шапка: кнопка темы (листает по кругу, рынок, боссы и торговцы в перебор не входят) ——— */
+let bgCur = document.getElementById('bgA'), bgImg = '';
+function setBgFor(raceId){
+  const r = RACES[raceId];
+  if(!r || !r.bg) return;
+  if(r.bg === bgImg) return;
+  bgImg = r.bg;
+  const nxt = (bgCur === document.getElementById('bgA')) ? document.getElementById('bgB') : document.getElementById('bgA');
+  nxt.style.backgroundImage = 'url(' + r.bg + ')';
+  nxt.style.opacity = 1;
+  bgCur.style.opacity = 0;
+  bgCur = nxt;
+}
 function buildRaceButton(){
   const box = document.getElementById('chips');
   box.innerHTML = '';
-  const ids = Object.keys(RACES).filter(id => id !== 'market' && id !== 'traders' && id !== 'blueart' && id !== 'memart' && id !== 'memartup' && id !== 'legbase' && id !== 'legimp');
-  const cur = RACES[document.body.dataset.theme] ? document.body.dataset.theme : ids[0];
+  const ids = Object.keys(RACES).filter(id => !SERVICE_IDS.has(id));
+  const cur = resolveTheme(document.body.dataset.theme);
   const next = ids[(ids.indexOf(cur) + 1) % ids.length];
   const b = document.createElement('button');
   b.className = 'chip active';
-  b.innerHTML = RACES[cur].icon + ' Тема: ' + RACES[cur].name;
-  b.onclick = () => { applyTheme(next); };
+  b.innerHTML = RACES[cur].icon + ' Тема: ' + esc(RACES[cur].name);
+  b.onclick = () => applyTheme(next);
   box.appendChild(b);
 }
 
-/* ——— счётчики: уникальные предметы поддерева (с кэшем) ——— */
-const STATS = {};
-
-// заполняется после загрузки картинок, пример ниже
+/* ============================================================
+   СТАТИСТИКА
+   ============================================================ */
 async function walkStats(path){
   if(STATS[path]) return STATS[path];
   let node;
   try { node = await loadNode(path); } catch(e){ return {items:0, subs:0, keys:[]}; }
   const keys = new Set();
   (node.items || []).forEach(it => keys.add(itemKey(it)));
-  let subs = (node.sections || []).length;
-  for(const s of (node.sections || [])){
-    const st = await walkStats(cleanData(s.data));
-    (st.keys || []).forEach(k => keys.add(k));
-    subs += st.subs;
-  }
-  const res = {items: keys.size, subs: subs, keys: Array.from(keys)};
+  const subs = node.sections || [];
+  const childResults = await Promise.all(subs.map(s => walkStats(cleanData(s.data))));
+  childResults.forEach(st => (st.keys || []).forEach(k => keys.add(k)));
+  const res = {
+    items: keys.size,
+    subs: subs.length + childResults.reduce((a, st) => a + st.subs, 0),
+    keys: Array.from(keys)
+  };
   STATS[path] = res;
   return res;
 }
+async function updateGlobalStats(){
+  const el = document.getElementById('statAll');
+  if(!el) return;
+  try {
+    const raceIds = Object.keys(RACES).filter(id => !SERVICE_IDS.has(id));
+    const [idx, ...stats] = await Promise.all([
+      globalItemIndex(),
+      ...raceIds.map(id => walkStats(id))
+    ]);
+    const locs = stats.reduce((a, st) => a + st.subs, 0);
+    el.innerHTML = '📊 Предметов: ' + idx.length + ' · Локаций: ' + locs;
+  } catch(e){
+    el.innerHTML = '📊 Статистика недоступна';
+  }
+}
 function badge(n){ return n > 0 ? '<span class="cnt">' + n + ' пред.</span>' : '<span class="soon">скоро</span>'; }
 
-/* ——— хлебные крошки: имена всех узлов по пути ——— */
+/* ============================================================
+   ХЛЕБНЫЕ КРОШКИ И ПРЕВЬЮ
+   ============================================================ */
 async function breadcrumb(path){
   const parts = path.split('/');
   const out = [];
@@ -478,12 +487,10 @@ async function breadcrumb(path){
     acc += '/' + parts[i];
     let name = parts[i];
     try { const n = await loadNode(acc); if(n.name) name = n.name; } catch(e){}
-    out.push({name: name, hash: '#/loc/' + acc});
+    out.push({name, hash: '#/loc/' + acc});
   }
   return out;
 }
-
-/* ——— превью подразделов узла (один уровень) ——— */
 async function subsPreview(path){
   let node;
   try { node = await loadNode(path); } catch(e){ return ''; }
@@ -492,22 +499,22 @@ async function subsPreview(path){
   let html = '<div class="subs">';
   for(const s of secs){
     const p = cleanData(s.data);
-    html += '<div class="sub-item" onclick="location.hash=\'#/loc/' + p + '\'">'
-          + '<span><span class="arrow">↳</span>' + s.name + '</span>'
-          + '<span data-badge="' + p + '"><span class="soon">…</span></span></div>';
+    html += '<div class="sub-item" data-loc="' + esc(p) + '">'
+          + '<span><span class="arrow">↳</span>' + esc(s.name) + '</span>'
+          + '<span data-badge="' + esc(p) + '"><span class="soon">…</span></span></div>';
   }
   return html + '</div>';
 }
-
- /* — заполнение бейджей с количеством предметов — */
-function fillBadges(){
-  document.querySelectorAll('[data-badge]').forEach(el => {
+function fillBadges(root){
+  (root || document).querySelectorAll('[data-badge]').forEach(el => {
     const p = el.getAttribute('data-badge');
     walkStats(p).then(st => { el.innerHTML = badge(st.items); });
   });
 }
 
-/* ——— сбор предметов всей расы (с дедупликацией по имени) ——— */
+/* ============================================================
+   ИНДЕКС ПРЕДМЕТОВ
+   ============================================================ */
 async function raceItemIndex(raceId){
   const out = [];
   const seen = new Set();
@@ -518,15 +525,33 @@ async function raceItemIndex(raceId){
       const k = itemKey(it);
       if(!k || seen.has(k)) return;
       seen.add(k);
-      out.push({path: p, j: j, it: it});
+      out.push({path: p, j, it});
     });
-    for(const s of (node.sections || [])) await walk(cleanData(s.data));
+    await Promise.all((node.sections || []).map(s => walk(cleanData(s.data))));
   }
   await walk(raceId);
   return out;
 }
+let GLOBAL_IDX = null;
+async function globalItemIndex(){
+  if(GLOBAL_IDX) return GLOBAL_IDX;
+  const raceIds = Object.keys(RACES).filter(id => !SERVICE_IDS.has(id));
+  const perRace = await Promise.all(raceIds.map(id => raceItemIndex(id)));
+  const seen = new Set();
+  const out = [];
+  perRace.flat().forEach(e => {
+    const k = itemKey(e.it);
+    if(seen.has(k)) return;
+    seen.add(k);
+    out.push(e);
+  });
+  GLOBAL_IDX = out;
+  return out;
+}
 
-/* ——— таблица предметов узла: свои + чужие, у которых эта локация в списке ——— */
+/* ============================================================
+   ТАБЛИЦА ПРЕДМЕТОВ
+   ============================================================ */
 async function itemsTable(path){
   const raceId = path.split('/')[0];
   const all = await raceItemIndex(raceId);
@@ -537,24 +562,20 @@ async function itemsTable(path){
   if(!shown.length) return '';
   let html = '<div class="itable"><div class="ihead"><span>Предмет</span><span>Редкость</span></div>';
   shown.forEach((e, j) => {
-    html += '<div class="irow" style="animation-delay:' + (j * 0.07) + 's" onclick="openItem(\'' + e.path + '\',' + e.j + ')">'
-          + '<span class="iname">' + e.it.n + '</span>'
-          + '<span class="rchip ' + (RARITY_CLASS[e.it.r] || 'r-green') + '">' + e.it.r + '</span></div>';
+    html += '<div class="irow" style="animation-delay:' + (j * 0.07) + 's"'
+          + ' data-item-path="' + esc(e.path) + '" data-item-j="' + e.j + '">'
+          + '<span class="iname">' + esc(e.it.n) + '</span>'
+          + '<span class="rchip ' + (RARITY_CLASS[e.it.r] || 'r-green') + '">' + esc(e.it.r) + '</span></div>';
   });
   return html + '</div>';
 }
 
-/* ——— поиск по предметам ——— */
+/* ============================================================
+   ПОИСК
+   ============================================================ */
 let searching = false;
 let searchQ = '';
-let GLOBAL_IDX = null;
 
-function esc(s){
-  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-}
-function normq(s){
-  return String(s || '').replace(/\s+/g, ' ').trim().toLowerCase();
-}
 function highlight(name, q){
   const pat = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').split(/\s+/).join('\\s+');
   let m;
@@ -562,22 +583,6 @@ function highlight(name, q){
   if(!m) return esc(name);
   const i = m.index;
   return esc(name.slice(0, i)) + '<mark>' + esc(m[0]) + '</mark>' + esc(name.slice(i + m[0].length));
-}
-async function globalItemIndex(){
-  if(GLOBAL_IDX) return GLOBAL_IDX;
-  const out = [];
-  const seen = new Set();
-  for(const rid in RACES){
-    const idx = await raceItemIndex(rid);
-    idx.forEach(e => {
-      const k = itemKey(e.it);
-      if(seen.has(k)) return;
-      seen.add(k);
-      out.push(e);
-    });
-  }
-  GLOBAL_IDX = out;
-  return out;
 }
 function onSearchInput(){
   const el = document.getElementById('q');
@@ -606,7 +611,8 @@ async function renderSearch(){
     html += '<div class="itable"><div class="ihead"><span>Предмет</span><span>Редкость</span></div>';
     lim.forEach((e, j) => {
       const name = e.it.n || e.it.name || '';
-      html += '<div class="irow" style="animation-delay:' + (j * 0.05) + 's" onclick="openItem(\'' + e.path + '\',' + e.j + ')">'
+      html += '<div class="irow" style="animation-delay:' + (j * 0.05) + 's"'
+            + ' data-item-path="' + esc(e.path) + '" data-item-j="' + e.j + '">'
             + '<span class="iname">' + highlight(name, q) + '</span>'
             + '<span class="rchip ' + (RARITY_CLASS[e.it.r] || 'r-green') + '">' + esc(e.it.r || '') + '</span></div>';
     });
@@ -617,33 +623,38 @@ async function renderSearch(){
   app.innerHTML = html;
 }
 
-/* ——— панель объекта ——— */
+/* ============================================================
+   ПАНЕЛЬ ПРЕДМЕТА
+   ============================================================ */
 async function openItem(path, j){
   let it;
   try { const node = await loadNode(path); it = (node.items || [])[j]; } catch(e){ return; }
   if(!it) return;
   document.getElementById('pname').textContent = it.n;
   const imgBox = document.getElementById('pimg');
+  imgBox.innerHTML = '';
   if(it.img){
-    imgBox.innerHTML = '<img src="' + ITEM_DIR + it.img + '" alt="' + it.n + '">';
-    imgBox.querySelector('img').onerror = function(){ imgBox.innerHTML = '🖼 Картинка не найдена:<br>' + it.img; };
+    const img = document.createElement('img');
+    img.src = ITEM_DIR + it.img;
+    img.alt = it.n;
+    img.onerror = () => { imgBox.textContent = '🖼 Картинка не найдена: ' + it.img; };
+    imgBox.appendChild(img);
   } else {
-    imgBox.innerHTML = '🖼 Картинка появится позже';
+    imgBox.textContent = '🖼 Картинка появится позже';
   }
   let locHtml = (await breadcrumb(path)).map(c => c.name).join(' → ');
   if(it.locs && it.locs.length){
-    const names = [];
-    for(const p of it.locs){
+    const names = await Promise.all(it.locs.map(async p => {
       let nm = p.split('/').pop();
       try { const n = await loadNode(p); if(n.name) nm = n.name; } catch(e){}
-      names.push(nm);
-    }
+      return nm;
+    }));
     locHtml = names.join(' · ');
   }
   document.getElementById('pmeta').innerHTML =
-    '<span class="rchip ' + (RARITY_CLASS[it.r] || 'r-green') + '">' + it.r + '</span><br>'
-    + 'Выпадает в: ' + locHtml + '<br>'
-    + 'Моб: ' + (it.m || '—');
+    '<span class="rchip ' + (RARITY_CLASS[it.r] || 'r-green') + '">' + esc(it.r) + '</span><br>'
+    + 'Выпадает в: ' + esc(locHtml) + '<br>'
+    + 'Моб: ' + esc(it.m || '—');
   document.getElementById('panel').classList.add('show');
   document.getElementById('overlay').classList.add('show');
 }
@@ -651,24 +662,58 @@ function closeItem(){
   document.getElementById('panel').classList.remove('show');
   document.getElementById('overlay').classList.remove('show');
 }
-document.addEventListener('keydown', e => { if(e.key === 'Escape') closeItem(); });
 
-/* ——— переход по ссылкам футера: сбрасывает поиск, даже если хеш уже тот же ——— */
-function goTo(hash, ev){
-  if(ev) ev.preventDefault();
+/* ============================================================
+   ЛАЙТБОКС
+   ============================================================ */
+const lightbox = document.getElementById('lightbox-overlay');
+lightbox.addEventListener('click', () => lightbox.classList.remove('active'));
+document.addEventListener('keydown', e => {
+  if(e.key === 'Escape'){
+    lightbox.classList.remove('active');
+    closeItem();
+  }
+});
+
+/* ============================================================
+   ДЕЛЕГИРОВАНИЕ КЛИКОВ
+   ============================================================ */
+document.addEventListener('click', e => {
+  const nav = e.target.closest('[data-nav]');
+  if(nav){
+    e.preventDefault();
+    goTo(nav.getAttribute('href'));
+    return;
+  }
+  const loc = e.target.closest('[data-loc]');
+  if(loc){
+    location.hash = '#/loc/' + loc.getAttribute('data-loc');
+    return;
+  }
+  const itemEl = e.target.closest('[data-item-path]');
+  if(itemEl){
+    e.preventDefault();
+    openItem(itemEl.getAttribute('data-item-path'), Number(itemEl.getAttribute('data-item-j')));
+    return;
+  }
+  if(e.target.tagName === 'IMG' && e.target.closest('#pimg')){
+    lightbox.querySelector('img').src = e.target.src;
+    lightbox.classList.add('active');
+  }
+});
+function goTo(hash){
   searching = false;
   searchQ = '';
   const q = document.getElementById('q');
   if(q) q.value = '';
   closeItem();
-  if(location.hash === hash){
-    render();          /* хеш не изменился — перерисовываем сами */
-  } else {
-    location.hash = hash;
-  }
+  if(location.hash === hash) render();
+  else location.hash = hash;
 }
 
-/* ——— общая отрисовка узла (Вторичный и Третичный) ——— */
+/* ============================================================
+   СТРАНИЦА УЗЛА
+   ============================================================ */
 async function nodePage(app, path, isRace){
   let node;
   try { node = await loadNode(path); } catch(e){ return; }
@@ -678,18 +723,18 @@ async function nodePage(app, path, isRace){
   let html = '';
 
   if(isRace){
-    html += '<a class="back" href="#/">← Все расы</a>'
-          + '<h2>' + race.icon + ' ' + race.name + '</h2>'
-          + '<div class="tagline">' + (race.tagline || '') + '</div>'
+    html += '<a class="back" href="#/" data-nav>← Все расы</a>'
+          + '<h2>' + esc(race.icon) + ' ' + esc(race.name) + '</h2>'
+          + '<div class="tagline">' + esc(race.tagline || '') + '</div>'
           + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
   } else {
     const crumbs = await breadcrumb(path);
-    html += '<a class="back" href="#/race/' + path.split('/')[0] + '">← ' + race.name + '</a>'
-          + '<h2>📍 ' + (node.name || path) + '</h2>'
+    html += '<a class="back" href="#/race/' + esc(path.split('/')[0]) + '" data-nav>← ' + esc(race.name) + '</a>'
+          + '<h2>📍 ' + esc(node.name || path) + '</h2>'
           + '<div class="crumbs">';
     crumbs.forEach((c, i) => {
       if(i) html += '<span class="sep">›</span>';
-      html += '<a href="' + c.hash + '">' + c.name + '</a>';
+      html += '<a href="' + esc(c.hash) + '" data-nav>' + esc(c.name) + '</a>';
     });
     html += '</div>';
   }
@@ -703,19 +748,21 @@ async function nodePage(app, path, isRace){
   let j = 0;
   for(const s of secs){
     const p = cleanData(s.data);
-    html += '<div class="card" style="animation-delay:' + (j * 0.06) + 's" onclick="location.hash=\'#/loc/' + p + '\'">'
-          + '<div class="title">📍 ' + s.name + '</div>'
-          + '<div class="meta" data-badge="' + p + '"><span class="soon">…</span></div>'
+    html += '<div class="card" style="animation-delay:' + (j * 0.06) + 's" data-loc="' + esc(p) + '">'
+          + '<div class="title">📍 ' + esc(s.name) + '</div>'
+          + '<div class="meta" data-badge="' + esc(p) + '"><span class="soon">…</span></div>'
           + await subsPreview(p)
           + '</div>';
     j++;
   }
 
   app.innerHTML = html;
-  fillBadges();
+  fillBadges(app);
 }
 
-/* ——— Оркский Рынок: данные (ручная редакторская страница, прогон таблицы её не трогает) ——— */
+/* ============================================================
+   ДАННЫЕ РЫНКА / БОССОВ / УЛУЧШЕНИЙ (внутри файла)
+   ============================================================ */
 const MKT = { sections: [
 { name: 'Оркский рынок, восток', traders: [
   { name: 'Кедыш Дикий меч', spec: 'Чёрная секира', items: [
@@ -834,71 +881,6 @@ const MKT = { sections: [
 ]}
 ]};
 
-/* ——— Оркский Рынок: отрисовка ——— */
-function mkt2Key(s){
-  return String(s || '').toLowerCase()
-    .replace(/ё/g, 'е')
-    .replace(/[-\u2010-\u2015]/g, ' ')
-    .replace(/\s+/g, ' ').trim();
-}
-function mkt2Data(){
-  const secs = (typeof MKT !== 'undefined' && MKT) ? (MKT.sections || []) : [];
-  return secs.map(s => ({
-    name: s.name || '',
-    traders: (s.traders || []).map(t => ({
-      name: t.name || '', spec: t.spec || '', items: t.items || []
-    }))
-  }));
-}
-async function renderMarket(app){
-  const data = mkt2Data();
-  if(!data.length){
-    app.innerHTML = '<div class="placeholder">Данные рынка не найдены — проверь блок MKT в index.html.</div>';
-    return;
-  }
-  const idx = await globalItemIndex();
-  const byName = {};
-  idx.forEach(e => {
-    const k = mkt2Key(e.it.n || e.it.name || '');
-    if(k && !byName[k]) byName[k] = e;
-  });
-  let total = 0, found = 0;
-  let html = '<a class="back" href="#/">← Все расы</a>'
-           + '<h2>⚔ Оркский Рынок</h2>'
-           + '<div class="tagline">Предметы для крафта новой Сини</div>'
-           + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
-  data.forEach(sec => {
-    html += '<h2 style="font-size:1.15rem;margin-top:20px">' + esc(sec.name) + '</h2>';
-    sec.traders.forEach(t => {
-      const specHit = byName[mkt2Key(t.spec)] || null;
-      const specHtml = specHit
-        ? '<span class="mkt-spec-link" title="Открыть карточку в базе" onclick="openItem(\'' + specHit.path + '\',' + specHit.j + ')">' + esc(t.spec) + '</span>'
-        : '<span class="mkt-spec">' + esc(t.spec) + '</span>';
-      html += '<div class="mkt-npc"><span>' + esc(t.name) + '</span>'
-            + '<span class="mkt-dash">—</span>'
-            + specHtml
-            + '<span class="line"></span></div>';
-      html += '<div class="itable">';
-      t.items.forEach((name, j) => {
-        total++;
-        const h = byName[mkt2Key(name)];
-        if(h) found++;
-        html += '<div class="irow' + (h ? '' : ' missing') + '" style="animation-delay:' + ((j % 10) * 0.04) + 's"'
-              + (h ? ' onclick="openItem(\'' + h.path + '\',' + h.j + ')"' : '')
-              + '><span class="iname" style="font-size:1.1rem">' + esc(name) + '</span>'
-              + '<span class="rchip ' + (h ? (RARITY_CLASS[h.it.r] || 'r-green') : 'r-na') + '">'
-              + (h ? esc(h.it.r || '') : 'нет в базе') + '</span></div>';
-      });
-      html += '</div>';
-    });
-  });
-  html += '<div class="snote">Позиций в списках: ' + total + ' · Найдено в базе: ' + found
-        + ' · Ждут добавления: ' + (total - found) + '</div>';
-  app.innerHTML = html;
-}
-window.renderMarket = renderMarket;
-
-/* ——— Квестовые Боссы: данные (ручная редакторская страница, прогон таблицы её не трогает) ——— */
 const QST = { sections: [
 { name: 'Призыв квестовых боссов',
   note: 'Для призыва каждого босса дополнительно требуется 1 кристалл, который покупается за валюту БМ (Божественная милость).',
@@ -927,74 +909,6 @@ const QST = { sections: [
 ]}
 ]};
 
-/* ——— Квестовые Боссы: отрисовка (та же логика подсветки, что у рынка) ——— */
-function qstData(){
-  const secs = (typeof QST !== 'undefined' && QST) ? (QST.sections || []) : [];
-  return secs.map(s => ({
-    name: s.name || '',
-    note: s.note || '',
-    bosses: (s.bosses || []).map(b => ({
-      name: b.name || '', place: b.place || '', spec: b.spec || '', items: b.items || []
-    }))
-  }));
-}
-async function renderQuests(app){
-  const data = qstData();
-  if(!data.length){
-    app.innerHTML = '<div class="placeholder">🏆 Список боссов пока пуст.<br>'
-                  + 'Добавьте боссов в блок QST в index.html.</div>';
-    return;
-  }
-  const idx = await globalItemIndex();
-  const byName = {};
-  idx.forEach(e => {
-    const k = mkt2Key(e.it.n || e.it.name || '');
-    if(k && !byName[k]) byName[k] = e;
-  });
-  let total = 0, found = 0;
-  let html = '<a class="back" href="#/">← Все расы</a>'
-           + '<h2>🏆 Квестовые Боссы</h2>'
-           + '<div class="tagline">Списки вещей для призыва боссов</div>'
-           + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
-  data.forEach(sec => {
-    html += '<h2 style="font-size:1.15rem;margin-top:20px">' + esc(sec.name) + '</h2>';
-    if(sec.note){
-      html += '<div class="qst-note">' + esc(sec.note) + '</div>';
-    }
-    sec.bosses.forEach(b => {
-      let nameRow = '<span>' + esc(b.name) + '</span>';
-      if(b.place){
-        nameRow += '<span class="mkt-dash">—</span><span class="qst-place">' + esc(b.place) + '</span>';
-      }
-      if(b.spec){
-        const specHit = byName[mkt2Key(b.spec)] || null;
-        const specHtml = specHit
-          ? '<span class="mkt-spec-link" title="Открыть карточку в базе" onclick="openItem(\'' + specHit.path + '\',' + specHit.j + ')">' + esc(b.spec) + '</span>'
-          : '<span class="mkt-spec">' + esc(b.spec) + '</span>';
-        nameRow += '<span class="mkt-dash">—</span>' + specHtml;
-      }
-      html += '<div class="mkt-npc">' + nameRow + '<span class="line"></span></div>';
-      html += '<div class="itable">';
-      b.items.forEach((name, j) => {
-        total++;
-        const h = byName[mkt2Key(name)];
-        if(h) found++;
-        html += '<div class="irow' + (h ? '' : ' missing') + '" style="animation-delay:' + ((j % 10) * 0.04) + 's"'
-              + (h ? ' onclick="openItem(\'' + h.path + '\',' + h.j + ')"' : '')
-              + '><span class="iname" style="font-size:1.1rem">' + esc(name) + '</span>'
-              + '<span class="rchip ' + (h ? (RARITY_CLASS[h.it.r] || 'r-green') : 'r-na') + '">'
-              + (h ? esc(h.it.r || '') : 'нет в базе') + '</span></div>';
-      });
-      html += '</div>';
-    });
-  });
-  html += '<div class="snote">Позиций в списках: ' + total + ' · Найдено в базе: ' + found
-        + ' · Ждут добавления: ' + (total - found) + '</div>';
-  app.innerHTML = html;
-}
-window.renderQuests = renderQuests;
-
-/* ——— Улучшенные синие артефакты: данные (ручная редакторская страница, прогон таблицы её не трогает) ——— */
 const UPG = { arts: [
 { name: 'Дубовый Жезл Орвийна', ap: 'АП1', place: 'Карагвур Пост, дальний юг', npc: 'Лорвин', items: [
   'Жезл Хранителей','Живой Щит','Лазоревый Орб'] },
@@ -1078,81 +992,117 @@ const UPG = { arts: [
   'Посох Тринадцати Врат','Огненный Кинжал','Рыжий Плащ'] }
 ]};
 
-/* ——— Улучшенные синие артефакты: отрисовка (та же логика подсветки, что у рынка) ——— */
-function upgData(){
-  const arts = (typeof UPG !== 'undefined' && UPG) ? (UPG.arts || []) : [];
-  return arts.map(a => ({
-    name: a.name || '', ap: a.ap || '', place: a.place || '', npc: a.npc || '', items: a.items || []
-  }));
-}
-async function renderUpgrades(app){
-  const data = upgData();
-  if(!data.length){
-    app.innerHTML = '<div class="placeholder">🛡 Список улучшений пока пуст.<br>Добавьте артефакты в блок UPG в index.html.</div>';
+/* ============================================================
+   ОБЩИЙ РЕНДЕР СПИСКОВ
+   ============================================================ */
+function renderListPageData(app, cfg){
+  const items = cfg.extract(cfg.data);
+  if(!items.length){
+    app.innerHTML = '<div class="placeholder">' + cfg.errEmpty + '</div>';
     return;
   }
-  const idx = await globalItemIndex();
-  const byName = {};
-  idx.forEach(e => {
-    const k = mkt2Key(e.it.n || e.it.name || '');
-    if(k && !byName[k]) byName[k] = e;
-  });
-  let total = 0, found = 0;
-  let html = '<a class="back" href="#/">← Все расы</a>'
-           + '<h2>🛡 Улучшенные синие артефакты</h2>'
-           + '<div class="tagline">Так же для первого улучшения требуются обычные версии предметов, только при улучшении АП1</div>'
-           + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
-  data.forEach(a => {
-    const hit = byName[mkt2Key(a.name)] || null;
-    let head = '<span>';
-    if(hit){
-      head += '<span class="mkt-spec-link" title="Открыть карточку в базе" onclick="openItem(\'' + hit.path + '\',' + hit.j + ')">' + esc(a.name) + '</span>';
-    } else {
-      head += esc(a.name);
-    }
-    head += '</span>'
-          + '<span class="rchip r-blue">' + esc(a.ap) + '</span>'
-          + '<span class="mkt-dash">—</span>'
-          + '<span class="qst-place">Место улучшения: ' + esc(a.place) + ' · НПС: ' + esc(a.npc) + '</span>';
-    html += '<div class="mkt-npc">' + head + '<span class="line"></span></div>';
-    html += '<div class="itable">';
-    a.items.forEach((name, j) => {
-      total++;
-      const h = byName[mkt2Key(name)];
-      if(h) found++;
-      html += '<div class="irow' + (h ? '' : ' missing') + '" style="animation-delay:' + ((j % 10) * 0.04) + 's"'
-            + (h ? ' onclick="openItem(\'' + h.path + '\',' + h.j + ')"' : '')
-            + '><span class="iname" style="font-size:1.1rem">' + esc(name) + '</span>'
-            + '<span class="rchip ' + (h ? (RARITY_CLASS[h.it.r] || 'r-green') : 'r-na') + '">'
-            + (h ? esc(h.it.r || '') : 'нет в базе') + '</span></div>';
+  globalItemIndex().then(idx => {
+    const byName = {};
+    idx.forEach(e => {
+      const k = nameKey(e.it.n || e.it.name || '');
+      if(k && !byName[k]) byName[k] = e;
     });
-    html += '</div>';
+    let total = 0, found = 0;
+    let html = '<a class="back" href="#/" data-nav>← Все расы</a>'
+             + '<h2>' + cfg.title + '</h2>'
+             + '<div class="tagline">' + cfg.tagline + '</div>'
+             + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
+    cfg.groups(cfg.data).forEach(group => {
+      if(group.name) html += '<h2 class="sec-h">' + esc(group.name) + '</h2>';
+      if(group.note) html += '<div class="qst-note">' + esc(group.note) + '</div>';
+      group.entries.forEach(entry => {
+        html += '<div class="mkt-npc">' + cfg.renderHead(entry, byName) + '<span class="line"></span></div>';
+        html += '<div class="itable">';
+        entry.items.forEach((name, j) => {
+          total++;
+          const h = byName[nameKey(name)];
+          if(h) found++;
+          html += '<div class="irow' + (h ? '' : ' missing') + '" style="animation-delay:' + ((j % 10) * 0.04) + 's"'
+                + (h ? ' data-item-path="' + esc(h.path) + '" data-item-j="' + h.j + '"' : '')
+                + '><span class="iname iname-lg">' + esc(name) + '</span>'
+                + '<span class="rchip ' + (h ? (RARITY_CLASS[h.it.r] || 'r-green') : 'r-na') + '">'
+                + (h ? esc(h.it.r || '') : 'нет в базе') + '</span></div>';
+        });
+        html += '</div>';
+      });
+    });
+    html += '<div class="snote">Позиций в списках: ' + total + ' · Найдено в базе: ' + found
+          + ' · Ждут добавления: ' + (total - found) + '</div>';
+    app.innerHTML = html;
   });
-  html += '<div class="snote">Позиций в списках: ' + total + ' · Найдено в базе: ' + found
-        + ' · Ждут добавления: ' + (total - found) + '</div>';
-  app.innerHTML = html;
 }
-window.renderUpgrades = renderUpgrades;
+function specLink(spec, byName){
+  const hit = byName[nameKey(spec)] || null;
+  return hit
+    ? '<span class="mkt-spec-link" data-item-path="' + esc(hit.path) + '" data-item-j="' + hit.j + '">' + esc(spec) + '</span>'
+    : '<span class="mkt-spec">' + esc(spec) + '</span>';
+}
+const MARKET_CFG = {
+  data: MKT,
+  title: '⚔ Оркский Рынок',
+  tagline: 'Предметы для крафта новой Сини',
+  errEmpty: 'Данные рынка не найдены.',
+  extract: d => (d.sections || []).flatMap(s => s.traders || []),
+  groups: d => (d.sections || []).map(s => ({ name: s.name, note: '', entries: s.traders || [] })),
+  renderHead: (t, byName) =>
+    '<span>' + esc(t.name) + '</span><span class="mkt-dash">—</span>' + specLink(t.spec, byName)
+};
+const QUESTS_CFG = {
+  data: QST,
+  title: '🏆 Квестовые Боссы',
+  tagline: 'Списки вещей для призыва боссов',
+  errEmpty: '🏆 Список боссов пока пуст.',
+  extract: d => (d.sections || []).flatMap(s => s.bosses || []),
+  groups: d => (d.sections || []).map(s => ({ name: s.name, note: s.note || '', entries: s.bosses || [] })),
+  renderHead: (b, byName) => {
+    let h = '<span>' + esc(b.name) + '</span>';
+    if(b.place) h += '<span class="mkt-dash">—</span><span class="qst-place">' + esc(b.place) + '</span>';
+    return h;
+  }
+};
+const UPGRADES_CFG = {
+  data: UPG,
+  title: '🛡 Улучшенные синие артефакты',
+  tagline: 'Так же для первого улучшения требуются обычные версии предметов, только при улучшении АП1',
+  errEmpty: '🛡 Список улучшений пока пуст.',
+  extract: d => d.arts || [],
+  groups: d => [{ name: '', note: '', entries: d.arts || [] }],
+  renderHead: (a, byName) => {
+    const hit = byName[nameKey(a.name)] || null;
+    let h = '<span>';
+    h += hit
+      ? '<span class="mkt-spec-link" data-item-path="' + esc(hit.path) + '" data-item-j="' + hit.j + '">' + esc(a.name) + '</span>'
+      : esc(a.name);
+    h += '</span><span class="rchip r-blue">' + esc(a.ap) + '</span>'
+       + '<span class="mkt-dash">—</span>'
+       + '<span class="qst-place">Место улучшения: ' + esc(a.place) + ' · НПС: ' + esc(a.npc) + '</span>';
+    return h;
+  }
+};
 
-/* ——— Гайды: список + страницы статей (Markdown-движок) ——— */
+/* ============================================================
+   ГАЙДЫ
+   ============================================================ */
 let GUIDES = null;
 async function loadGuides(){
   if(GUIDES) return GUIDES;
   const r = await fetch('guides.json?_=' + Date.now());
   if(!r.ok) throw new Error('HTTP ' + r.status);
-  GUIDES = (await r.json()).guides || [];
+  const json = await r.json();
+  GUIDES = json.guides || [];
   return GUIDES;
 }
-
 function mdEsc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-
-/* строка с ссылкой на YouTube? */
 function isYtLine(s){
   const t = String(s || '').trim();
   if(t.indexOf('http') !== 0) return false;
   return (t.indexOf('youtube.com/watch?v=') > -1) || (t.indexOf('youtu.be/') > -1);
 }
-/* ID видео из ссылки */
 function ytEmbed(s){
   const t = String(s || '').trim();
   let p = t.indexOf('watch?v=');
@@ -1161,17 +1111,13 @@ function ytEmbed(s){
   if(p > -1) return t.slice(p + 9).split('?')[0];
   return '';
 }
-
-/* строчная разметка: код, жирный, курсив, картинки и ссылки */
 function mdInline(t){
   t = mdEsc(t);
-  /* код: пары обратных кавычек */
   if(t.indexOf('`') > -1){
     const seg = t.split('`');
     for(let k = 1; k < seg.length; k += 2) seg[k] = '<code>' + seg[k] + '</code>';
     t = seg.join('');
   }
-  /* жирный */
   let p = t.indexOf('**');
   while(p > -1){
     const q = t.indexOf('**', p + 2);
@@ -1179,7 +1125,6 @@ function mdInline(t){
     t = t.slice(0, p) + '<strong>' + t.slice(p + 2, q) + '</strong>' + t.slice(q + 2);
     p = t.indexOf('**');
   }
-  /* курсив */
   p = t.indexOf('*');
   while(p > -1){
     const q = t.indexOf('*', p + 1);
@@ -1187,7 +1132,6 @@ function mdInline(t){
     t = t.slice(0, p) + '<em>' + t.slice(p + 1, q) + '</em>' + t.slice(q + 1);
     p = t.indexOf('*');
   }
-  /* картинки и ссылки: [текст](адрес) */
   let out = '', i = 0;
   while(i < t.length){
     const ch = t.charAt(i);
@@ -1215,8 +1159,6 @@ function mdInline(t){
   }
   return out;
 }
-
-/* новая строка блочного элемента? */
 function isBlockStart(s){
   const t = String(s || '').trim();
   if(!t) return true;
@@ -1228,7 +1170,6 @@ function isBlockStart(s){
   if(isYtLine(t)) return true;
   return false;
 }
-
 function mdRender(src){
   src = String(src).replace(/\r\n/g, '\n');
   const L = src.split('\n');
@@ -1238,13 +1179,11 @@ function mdRender(src){
     const line = L[i];
     if(!line.trim()){ i++; continue; }
     const t = line.trim();
-    /* видео: ссылка YouTube отдельной строкой */
     if(isYtLine(t)){
       out.push('<div class="g-video"><iframe src="https://www.youtube.com/embed/' + ytEmbed(t)
              + '" allowfullscreen loading="lazy"></iframe></div>');
       i++; continue;
     }
-    /* заголовки */
     if(t.charAt(0) === '#'){
       let lvl = 1;
       while(t.charAt(lvl) === '#' && lvl < 4) lvl++;
@@ -1252,9 +1191,7 @@ function mdRender(src){
       out.push('<' + tag + '>' + mdInline(t.slice(lvl).trim()) + '</' + tag + '>');
       i++; continue;
     }
-    /* разделитель */
     if(t.indexOf('---') === 0){ out.push('<hr class="g-hr">'); i++; continue; }
-    /* цитата */
     if(t.charAt(0) === '>'){
       const buf = [];
       while(i < L.length && L[i].trim().charAt(0) === '>'){
@@ -1264,7 +1201,6 @@ function mdRender(src){
       out.push('<blockquote class="g-quote">' + buf.map(mdInline).join('<br>') + '</blockquote>');
       continue;
     }
-    /* таблица */
     if(t.charAt(0) === '|'){
       const rows = [];
       while(i < L.length && L[i].trim().charAt(0) === '|'){ rows.push(L[i]); i++; }
@@ -1277,7 +1213,6 @@ function mdRender(src){
       out.push(tbl + '</table></div>');
       continue;
     }
-    /* списки */
     const isUl = (t.indexOf('- ') === 0 || t.indexOf('* ') === 0);
     const isOl = /^\d+[.)]\s/.test(t);
     if(isUl || isOl){
@@ -1296,16 +1231,12 @@ function mdRender(src){
       out.push('<' + (isOl ? 'ol' : 'ul') + ' class="g-list">' + buf.join('') + '</' + (isOl ? 'ol' : 'ul') + '>');
       continue;
     }
-    /* абзац */
     const buf = [line]; i++;
-    while(i < L.length && isBlockStart(L[i]) === false){
-      buf.push(L[i]); i++;
-    }
+    while(i < L.length && isBlockStart(L[i]) === false){ buf.push(L[i]); i++; }
     out.push('<p>' + buf.map(mdInline).join('<br>') + '</p>');
   }
   return out.join('\n');
 }
-
 async function renderGuides(app){
   let list = [];
   try { list = await loadGuides(); }
@@ -1314,7 +1245,7 @@ async function renderGuides(app){
     return;
   }
   list.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
-  let html = '<a class="back" href="#/">← Все расы</a>'
+  let html = '<a class="back" href="#/" data-nav>← Все расы</a>'
            + '<h2>📚 Гайды</h2>'
            + '<div class="tagline">Статьи сообщества: механики, тактики, история мира</div>'
            + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
@@ -1322,16 +1253,20 @@ async function renderGuides(app){
     html += '<div class="placeholder">📚 Статей пока нет.<br>Добавьте файл в папку guides/ и строку в guides.json.</div>';
   } else {
     list.forEach((g, k) => {
-      html += '<div class="card" style="animation-delay:' + (k * 0.06) + 's" onclick="location.hash=\'#/guide/' + esc(g.file) + '\'">'
+      html += '<div class="card" style="animation-delay:' + (k * 0.06) + 's" data-nav data-href="#/guide/' + esc(g.file) + '">'
             + '<div class="title">' + esc(g.title) + '</div>'
             + '<div class="meta">'
             + [g.date, g.author, g.tags].filter(Boolean).map(esc).join(' · ')
             + '</div></div>';
     });
+    app.innerHTML = html;
+    app.querySelectorAll('[data-href]').forEach(el => {
+      el.addEventListener('click', () => { location.hash = el.getAttribute('data-href'); });
+    });
+    return;
   }
   app.innerHTML = html;
 }
-
 async function renderGuide(app, file){
   let list = [];
   try { list = await loadGuides(); } catch(e){}
@@ -1345,7 +1280,7 @@ async function renderGuide(app, file){
     app.innerHTML = '<div class="placeholder">📄 Статья не найдена: guides/' + esc(file) + '.md</div>';
     return;
   }
-  app.innerHTML = '<a class="back" href="#/guides">← Все гайды</a>'
+  app.innerHTML = '<a class="back" href="#/guides" data-nav>← Все гайды</a>'
                 + '<h2>📖 ' + esc(meta.title) + '</h2>'
                 + '<div class="g-meta">'
                 + [meta.date, meta.author, meta.tags].filter(Boolean).map(esc).join(' · ')
@@ -1353,10 +1288,10 @@ async function renderGuide(app, file){
                 + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>'
                 + '<div class="g-article">' + mdRender(md) + '</div>';
 }
-window.renderGuides = renderGuides;
-window.renderGuide = renderGuide;
 
-/* ——— маршрутизация ——— */
+/* ============================================================
+   МАРШРУТИЗАЦИЯ
+   ============================================================ */
 async function render(){
   const app = document.getElementById('app');
   const h = location.hash;
@@ -1365,139 +1300,80 @@ async function render(){
   const kind = parts[0];
   document.body.classList.toggle('view-guides', kind === 'guides' || kind === 'guide');
 
-
-  /* Оркский Рынок — отдельная вкладка */
-  if(kind === 'market'){ await renderMarket(app); return; }
-
-  /* Квестовые Боссы — отдельная вкладка */
-  if(kind === 'quests'){ await renderQuests(app); return; }
-
-  /* Улучшенные синие артефакты — отдельная вкладка */
-  if(kind === 'upgrades'){ await renderUpgrades(app); return; }
-
-  /* Гайды — отдельная вкладка */
+  if(kind === 'market'){ renderListPageData(app, MARKET_CFG); return; }
+  if(kind === 'quests'){ renderListPageData(app, QUESTS_CFG); return; }
+  if(kind === 'upgrades'){ renderListPageData(app, UPGRADES_CFG); return; }
   if(kind === 'guides'){ await renderGuides(app); return; }
   if(kind === 'guide'){ await renderGuide(app, parts.slice(1).join('/')); return; }
 
-  /* главная: список рас (и раздел «Торговцы Айвейла», он в RACES как traders) */
   if(kind !== 'race' && kind !== 'loc'){
     let html = '<h2>Выберите расу</h2><div class="tagline">Мир Айвейла ждёт наблюдения</div>'
              + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
     let k = 0;
-    for(const id in RACES){
+    const raceIds = Object.keys(RACES).filter(id => !SERVICE_IDS.has(id));
+    for(const id of raceIds){
       const r = RACES[id];
-      html += '<div class="card" style="animation-delay:' + (k * 0.06) + 's" onclick="location.hash=\'#/race/' + id + '\'">'
-            + '<div class="title">' + (r.icon || '📍') + ' ' + r.name + '</div>'
-            + '<div class="meta" data-stats="' + id + '"><span class="soon">Загрузка…</span></div></div>';
+      html += '<div class="card" style="animation-delay:' + (k * 0.06) + 's" data-nav data-race="' + id + '" data-href="#/race/' + id + '">'
+            + '<div class="title">' + esc(r.icon || '📍') + ' ' + esc(r.name) + '</div>'
+            + '<div class="meta" data-stats="' + esc(id) + '"><span class="soon">Загрузка…</span></div></div>';
       k++;
     }
     html += '<div class="mkt-float">'
-          + '<button class="chip mkt-btn" style="font-size:1.1rem;padding:12px 26px" onclick="location.hash=\'#/market\'">⚔ Оркский Рынок</button>'
-          + '<button class="chip mkt-btn" style="font-size:1.1rem;padding:12px 26px" onclick="location.hash=\'#/quests\'">🏆 Квестовые Боссы</button>'
-          + '<button class="chip mkt-btn" style="font-size:1.1rem;padding:12px 26px" onclick="location.hash=\'#/upgrades\'">🛡 Улучшенные синие артефакты</button>'
-          + '<button class="chip mkt-btn" style="font-size:1.1rem;padding:12px 26px" onclick="location.hash=\'#/guides\'">📚 Гайды</button>'
+          + '<button class="chip mkt-btn chip-lg" onclick="location.hash=\'#/market\'">⚔ Оркский Рынок</button>'
+          + '<button class="chip mkt-btn chip-lg" onclick="location.hash=\'#/quests\'">🏆 Квестовые Боссы</button>'
+          + '<button class="chip mkt-btn chip-lg" onclick="location.hash=\'#/upgrades\'">🛡 Улучшенные синие артефакты</button>'
+          + '<button class="chip mkt-btn chip-lg" onclick="location.hash=\'#/guides\'">📚 Гайды</button>'
           + '</div>';
     app.innerHTML = html;
-    for(const id in RACES){
+    app.querySelectorAll('[data-race]').forEach(el => {
+      el.addEventListener('click', () => { location.hash = el.getAttribute('data-href'); });
+    });
+    await Promise.all(raceIds.map(async id => {
       const st = await walkStats(id);
       const el = document.querySelector('[data-stats="' + id + '"]');
       if(el) el.innerHTML = 'Локаций: ' + st.subs + ' · Предметов: ' + st.items;
-    }
+    }));
     return;
   }
 
   const raceId = parts[1];
   if(!raceId || !RACES[raceId]){ location.hash = '#/'; return; }
-  /* ВАЖНО: тему здесь не трогаем — она меняется только кнопкой */
 
-  /* Вторичный: страница расы (в том числе «Торговцы Айвейла») */
   if(kind === 'race'){
     await nodePage(app, raceId, true);
     return;
   }
 
-  /* Третичный и глубже: путь = части хеша */
   const path = parts.slice(1).join('/');
   try { await loadNode(path); }
   catch(e){ location.hash = '#/race/' + raceId; return; }
   await nodePage(app, path, false);
 }
 
+window.openItem = openItem;
+window.closeItem = closeItem;
 </script>
 
-<!-- Просмотр картинки предмета крупно -->
-<style>
-  #lightbox-overlay{position:fixed;inset:0;background:rgba(0,0,0,.87);display:none;z-index:99999;align-items:center;justify-content:center;cursor:zoom-out}
-  #lightbox-overlay.active{display:flex}
-  #lightbox-overlay img{max-width:92vw;max-height:92vh;border:2px solid #8a6d3b;border-radius:6px;box-shadow:0 0 50px rgba(0,0,0,.9);background:#1a120b;image-rendering:pixelated}
-  #pimg img{cursor:zoom-in}
-</style>
 <script>
-(function(){
-  var ov=document.createElement('div');
-  ov.id='lightbox-overlay';
-  ov.innerHTML='<img alt="">';
-  document.body.appendChild(ov);
-  function show(src){ ov.querySelector('img').src=src; ov.classList.add('active'); }
-  ov.addEventListener('click',function(){ov.classList.remove('active');});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')ov.classList.remove('active');});
-
-  /* основной способ: после открытия карточки вешаем клик прямо на её картинку */
-  var origOpenItem=window.openItem;
-  window.openItem=function(raceId,key,j){
-    if(origOpenItem) origOpenItem.apply(this,arguments);
-    setTimeout(function(){
-      var im=document.querySelector('#pimg img');
-      if(im) im.onclick=function(ev){ev.stopPropagation();show(im.src);};
-    },0);
-  };
-
-  /* страховка: клик по любой картинке или фону с items/ в пути (без регулярок) */
-  function extractSrc(el){
-    if(el.tagName==='IMG'){var s=el.getAttribute('src')||'';return s.indexOf('items/')>-1?s:null;}
-    var bg=getComputedStyle(el).backgroundImage||'';
-    if(bg&&bg.indexOf('items/')>-1){
-      var p=bg.indexOf('url(');
-      if(p>-1){
-        var q=bg.indexOf(')',p);
-        if(q>-1){return bg.slice(p+4,q).replace(/["']/g,'');}
-      }
-    }
-    return null;
-  }
- 
-  document.addEventListener('click',function(e){
-    var el=e.target;
-    while(el&&el!==document.body){
-      var src=extractSrc(el);
-      if(src){e.preventDefault();e.stopPropagation();show(src);return;}
-      el=el.parentElement;
-    }
-  },true);
-})();
-</script>
- <script src="styles/loader.js"></script>
-
- <!-- 🎄 Новогодняя гирлянда и снег: светятся с 1 декабря по 14 января -->
-<div id="garland"></div>
-<div id="snow"></div>
-<script>
+/* ============================================================
+   НОВОГОДНИЕ ЭФФЕКТЫ И ЁЛКА
+   ============================================================ */
 (function(){
   const d = new Date(), m = d.getMonth(), day = d.getDate();
   const on = (m === 11) || (m === 0 && day <= 14);
   if(!on) return;
   const gl = document.getElementById('garland');
- const pattern = ['gs','gs','or','gs','gs','or w','gs','gs','bow','gs'];
-const n = Math.ceil(window.innerWidth / 20) + 4;
-for(let i = 0; i < n; i++){
-  const cls = pattern[i % pattern.length];
-  const el = document.createElement(cls === 'or' || cls === 'or w' ? 'div' : 'span');
-  el.className = cls === 'gs' ? 'gs' : cls;
-  if(cls === 'gs'){ el.textContent = '🌿'; el.style.transform = (i % 2 ? 'rotate(10deg)' : 'rotate(-10deg)'); el.style.animationDelay = (i % 4) * 1.1 + 's'; }
-  if(cls === 'bow') el.textContent = '🎀';
- if(cls !== 'gs' && cls !== 'bow') el.style.animationDelay = (i % 5) * 0.6 + 's';
-  gl.appendChild(el);
-}
+  const pattern = ['gs','gs','or','gs','gs','or w','gs','gs','bow','gs'];
+  const n = Math.ceil(window.innerWidth / 20) + 4;
+  for(let i = 0; i < n; i++){
+    const cls = pattern[i % pattern.length];
+    const el = document.createElement(cls === 'or' || cls === 'or w' ? 'div' : 'span');
+    el.className = cls === 'gs' ? 'gs' : cls;
+    if(cls === 'gs'){ el.textContent = '🌿'; el.style.transform = (i % 2 ? 'rotate(10deg)' : 'rotate(-10deg)'); el.style.animationDelay = (i % 4) * 1.1 + 's'; }
+    if(cls === 'bow') el.textContent = '🎀';
+    if(cls !== 'gs' && cls !== 'bow') el.style.animationDelay = (i % 5) * 0.6 + 's';
+    gl.appendChild(el);
+  }
   const sn = document.getElementById('snow');
   for(let i = 0; i < 40; i++){
     const f = document.createElement('span');
@@ -1510,24 +1386,21 @@ for(let i = 0; i < n; i++){
     sn.appendChild(f);
   }
 })();
-</script>
-<!-- 🎄 Ёлка: кликни — качнётся и ведёт на ивент. Гаснет после 14 января -->
-<img id="tree" src="images/tree.png" alt="Ёлка" title="Новогодний ивент — Ёлка Айвейла">
 
-<script>
 (function(){
   const t = document.getElementById('tree');
   if(!t) return;
   const d = new Date(), m = d.getMonth(), day = d.getDate();
   const on = (m === 11) || (m === 0 && day <= 14);
   if(!on){ t.style.display = 'none'; return; }
+  t.addEventListener('error', () => { t.style.display = 'none'; });
 
-  /* ——— НАСТРОЙКИ ТЕСТА ——— */
-  const LOOT_TEST = false;   // true — подарки падают, false — только качается
+  const LOOT_TEST = TREE_TEST.loot;
+  const TREE_EVENT_ON = TREE_TEST.event;
   const NICKS = ["Марк","Эстер","Тёмный Лорд","Драконид","Гном Грум"];
   const SLOTS = ["Сапоги","Броня","Шлем","Кольцо","Плащ","Меч"];
-  const STATS = ["Сила","Ловкость","Интеллект","Удача","Выносливость"];
-  const STATS_PER_ITEM = 3; // характеристик на одном предмете
+  const ITEM_STATS = ["Сила","Ловкость","Интеллект","Удача","Выносливость"];
+  const STATS_PER_ITEM = 3;
   const ICONS = {
     "Сапоги": "images/loot/boots.png",
     "Броня": "images/loot/armor.png",
@@ -1536,10 +1409,8 @@ for(let i = 0; i < n; i++){
     "Плащ": "images/loot/cloak.png",
     "Меч": "images/loot/sword.png"
   };
-// заполняется после загрузки картинок
-
   const rnd = a => a[Math.floor(Math.random()*a.length)];
-  const randStat = () => Math.floor(Math.random()*201)-100; // −100..100
+  const randStat = () => Math.floor(Math.random()*201)-100;
 
   function dropGift(){
     const r = t.getBoundingClientRect();
@@ -1547,46 +1418,41 @@ for(let i = 0; i < n; i++){
     const slot = rnd(SLOTS);
     const nick = rnd(NICKS);
     const icon = ICONS[slot] || '';
-    const iconHtml = icon ? '<img src="'+icon+'" alt="">' : '';
-
     card.className = 'loot-drop';
 
     let sum = 0, rows = '';
-    const picked = STATS.slice().sort(() => Math.random()-.5).slice(0, STATS_PER_ITEM);
+    const picked = ITEM_STATS.slice().sort(() => Math.random()-.5).slice(0, STATS_PER_ITEM);
     picked.forEach(s => {
       const v = randStat(); sum += v;
-      rows += '<div>'+s+'<span>'+(v>0?'+':'')+v+'</span></div>';
+      rows += '<div>' + s + '<span>' + (v>0?'+':'') + v + '</span></div>';
     });
 
-    let rarity, color;
-    if(sum < 0){ rarity='Проклятая'; color='#ff6b6b'; }
-    else if(sum>=120){ rarity='Легендарная'; color='#ffb347'; }
-    else if(sum>=50){ rarity='Уникальная'; color='#c78bff'; }
-    else if(sum>=20){ rarity='Редкая'; color='#6ec2ff'; }
-    else { rarity='Обычная'; color='#e8e0c8'; }
+    let color;
+    if(sum < 0){ color='#ff6b6b'; }
+    else if(sum>=120){ color='#ffb347'; }
+    else if(sum>=50){ color='#c78bff'; }
+    else if(sum>=20){ color='#6ec2ff'; }
+    else { color='#e8e0c8'; }
 
     card.innerHTML =
-      '<div class="loot-card" style="border-color:'+color+'">'+
-      '<div class="ln" style="color:'+color+'">'+iconHtml+slot+' '+nick+'</div>'+
-      '<div class="lst">'+rows+'</div></div>';
+      '<div class="loot-card" style="border-color:' + color + '">'
+      + '<div class="ln" style="color:' + color + '">'
+      + (icon ? '<img src="' + icon + '" alt="">' : '') + slot + ' ' + nick + '</div>'
+      + '<div class="lst">' + rows + '</div></div>';
 
     document.body.appendChild(card);
-
     const docH = document.documentElement.scrollHeight;
     const startX = r.left + r.width/2 - 90 + (Math.random()*40-20);
     const startY = r.top + window.scrollY;
     const dist = Math.max(docH - startY - r.height*0.5, 200);
-
-    card.style.left = startX+'px';
-    card.style.top  = startY+'px';
-    card.style.setProperty('--dx', (Math.random()*160-80)+'px');
-    card.style.setProperty('--dy', dist+'px');
-    card.style.setProperty('--rot', (Math.random()*40-20)+'deg');
-
+    card.style.left = startX + 'px';
+    card.style.top  = startY + 'px';
+    card.style.setProperty('--dx', (Math.random()*160-80) + 'px');
+    card.style.setProperty('--dy', dist + 'px');
+    card.style.setProperty('--rot', (Math.random()*40-20) + 'deg');
     card.addEventListener('animationend', () => card.remove());
   }
-  
-   const TREE_EVENT_ON = false; // предохранитель: true — ёлка ведёт на ивент, false — только качается
+
   t.addEventListener('click', function(){
     if(t.classList.contains('wobble')) return;
     t.classList.add('wobble');
@@ -1598,7 +1464,6 @@ for(let i = 0; i < n; i++){
   });
 })();
 </script>
-
 
 </body>
 </html>
