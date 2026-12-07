@@ -11,8 +11,8 @@
     min-height:100vh;
     font-family: Georgia, 'Times New Roman', serif;
     color:#f0ead8;
-    /* зимняя ночь: градиент вместо фонового пейзажа */
-    background: url('images/bg_event.jpg') center/cover no-repeat fixed, #0b1022;
+    /* зимняя ночь: фоновый пейзаж */
+    background: url('images/bg_ivent.jpg') center/cover no-repeat fixed, #0b1022;
     position:relative;
     overflow-x:hidden;
   }
@@ -72,26 +72,27 @@
   .tree-hint{ position:absolute; bottom:8px; left:0; right:0; text-align:center;
     font-style:italic; font-size:.85rem; opacity:.6; pointer-events:none; }
 
-  /* ——— падающие подарки ——— */
-  .loot-drop{ position:absolute; z-index:6; pointer-events:none; animation:loot-fall 5s ease-in forwards; }
-  @keyframes loot-fall{0%{transform:translate(0,0) rotate(-6deg);opacity:1}
-    15%{transform:translate(calc(var(--dx)*.2),calc(var(--dy)*.08)) rotate(0deg)}80%{opacity:1}
-    100%{transform:translate(var(--dx),var(--dy)) rotate(var(--rot));opacity:0}}
-  .loot-card{ min-width:160px; max-width:220px; background:rgba(20,16,10,.92);
-    border:1px solid #b9a94e; border-radius:8px; padding:8px 12px;
-    box-shadow:0 4px 18px rgba(0,0,0,.55); font-family:Georgia,'Times New Roman',serif; }
-  .loot-card img{ width:56px; height:56px; object-fit:contain; display:block; margin:0 auto 4px; }
-  .loot-card .lr{ font-size:11px; letter-spacing:.5px; text-align:center; opacity:.9; }
-  .loot-card .ln{ font-weight:bold; font-size:14px; text-align:center; margin:2px 0 6px;
-    display:flex; align-items:center; justify-content:center; gap:8px; }
-  .loot-card .lst{ font-size:12px; line-height:1.5; color:#e8e0c8; }
-  .loot-card .lst span{ float:right; font-weight:bold; }
-
   footer{ position:relative; z-index:5; text-align:center; padding:18px; font-size:.78rem;
     border-top:1px solid rgba(212,160,23,.4); background:rgba(5,8,18,.45); }
   footer .f-sub{ font-style:italic; opacity:.8; }
   footer .f-note{ margin-top:6px; opacity:.6; }
   footer .f-note a{ color:#d4a017; text-decoration:none; }
+
+  /* ——— история розыгрыша ——— */
+  .ev-history{max-width:720px;margin:26px auto 60px;padding:0 16px;}
+  .ev-history h3{font-variant:small-caps;color:#e9c96a;text-align:center;letter-spacing:2px;}
+  #evLog .lh{background:rgba(10,14,30,.72);border:1px solid rgba(233,201,106,.35);border-radius:10px;padding:8px 14px;margin:6px 0;}
+  #evLog .lh i{opacity:.6;font-size:.8rem;float:right;}
+  #evLog .lh.none{text-align:center;opacity:.7;}
+
+  /* ——— кнопка сброса (тестовый режим) ——— */
+  #evResetBtn{
+    position:fixed; right:16px; bottom:16px; z-index:70;
+    background:rgba(12,16,34,.92); border:1px dashed #e9c96a; border-radius:999px;
+    padding:10px 18px; color:#e9c96a; cursor:pointer; font-size:.9rem;
+    font-variant:small-caps; letter-spacing:1px; box-shadow:0 6px 20px rgba(0,0,0,.5);
+  }
+  #evResetBtn:hover{ background:rgba(60,50,20,.92); }
 </style>
 </head>
 <body>
@@ -119,6 +120,11 @@
   <div class="tree-zone">
     <img id="tree" src="images/tree.png" alt="Новогодняя ёлка">
     <div class="tree-hint">потрогай ёлку</div>
+  </div>
+
+  <div class="ev-history">
+    <h3>❄ Разыграно</h3>
+    <div id="evLog"></div>
   </div>
 </main>
 
@@ -165,13 +171,10 @@
 
 document.getElementById('fyear').textContent = new Date().getFullYear();
 
-/* ——— ёлка: качание и подарки ——— */
-/* когда база предметов будет готова — замени блок LOOT на настоящие предметы */
-const LOOT_TEST = true;   // true — подарки падают, false — только качается
+/* ——— ТЕСТОВЫЙ РЕЖИМ: true = можно крутить бесконечно, кнопка сброса видна ——— */
+const TEST_MODE = true;   /* перед запуском ивента поменять на false */
 
- /* ——— ТЕСТОВЫЙ РЕЖИМ: true = можно крутить бесконечно, кнопка сброса видна ——— */
-const TEST_MODE = true;
- /* ——— ПУЛЫ ИВЕНТА: предметы и ники ——— */
+/* ——— ПУЛЫ ИВЕНТА: предметы и ники ——— */
 const LOOT = [
   'Клинок зимнего рассвета',
   'Амулет северного ветра'
@@ -245,6 +248,7 @@ function renderLog(){
     ? log.map(x => '<div class="lh"><b>' + x.item + '</b> → ' + x.nick + ' <i>' + x.t + '</i></div>').join('')
     : '<div class="lh none">Пока ничего не разыграно — потрогай ёлку!</div>';
 }
+renderLog();
 
 /* ——— кнопка сброса (видна только в тестовом режиме) ——— */
 if(TEST_MODE){
@@ -256,14 +260,13 @@ if(TEST_MODE){
     resetPools();
     try{ localStorage.removeItem(LOG_KEY); }catch(e){}
     renderLog();
-    const hint = document.querySelector('#treeHint, .hint, #hint');
+    const hint = document.querySelector('#treeHint, .tree-hint, .hint, #hint');
     if(hint) hint.textContent = 'потрогай ёлку';
   };
   document.body.appendChild(btn);
 }
 
-const NICKS = ["Сапоги Гном Грум","Панцирь тролля","Шлем стража","Кольцо Эльфа","Плащ тени","Меч Хархара"];
-
+/* ——— ёлка: качание и розыгрыш ——— */
 const tree = document.getElementById('tree');
 const zone = document.querySelector('.tree-zone');
 
@@ -271,40 +274,35 @@ tree.addEventListener('click', function(){
   tree.classList.remove('wobble');
   void tree.offsetWidth;
   tree.classList.add('wobble');
-  if(LOOT_TEST) dropGift();
+  dropGift();
 });
 
+/* ——— розыгрыш: один клик = один подарок ——— */
 function dropGift(){
-  const slots = Object.keys(LOOT);
-  const slot = slots[Math.floor(Math.random()*slots.length)];
-  const item = LOOT[slot];
-  const nick = NICKS[Math.floor(Math.random()*NICKS.length)];
-  const rarityColor = {"Обычный":"#8fd694","Редкий":"#7cc0f0","Улучшенный":"#c79bf0","Легендарный":"#f0b27a"}[item.rarity] || "#8fd694";
-
-  const d = document.createElement('div');
-  d.className = 'loot-drop';
-  const tr = tree.getBoundingClientRect(), zr = zone.getBoundingClientRect();
-  const startX = tr.left - zr.left + tr.width*(0.3+Math.random()*0.4);
-  const startY = tr.top - zr.top + tr.height*(0.35+Math.random()*0.2);
-  d.style.left = startX+'px';
-  d.style.top = startY+'px';
-  d.style.setProperty('--dx', (Math.random()*220-110)+'px');
-  d.style.setProperty('--dy', (zr.height - startY + 60)+'px');
-  d.style.setProperty('--rot', (Math.random()*40-20)+'deg');
-
-  let stats = '';
-  for(const [k,v] of item.stats) stats += '<div>'+k+'<span>'+v+'</span></div>';
-
-  d.innerHTML =
-    '<div class="loot-card">'
-    + '<img src="'+item.img+'" alt="">'
-    + '<div class="lr" style="color:'+rarityColor+'">'+item.rarity+'</div>'
-    + '<div class="ln">'+nick+'</div>'
-    + '<div class="lst">'+stats+'</div>'
-    + '</div>';
-
-  zone.appendChild(d);
-  setTimeout(function(){ d.remove(); }, 5200);
+  const P = drawPair();
+  const hint = document.querySelector('#treeHint, .tree-hint, .hint, #hint');
+  if(!P){
+    if(hint){
+      hint.textContent = 'Все подарки уже разыграны! 🎁';
+      setTimeout(function(){ hint.textContent = 'потрогай ёлку'; }, 3500);
+    }
+    return;
+  }
+  const g = document.createElement('div');
+  g.style.cssText = 'position:fixed;z-index:60;left:50%;top:-140px;transform:translateX(-50%);'
+    + 'min-width:300px;max-width:440px;background:rgba(12,16,34,.93);border:1px solid #d8b34a;'
+    + 'border-radius:14px;padding:16px 22px;text-align:center;color:#f0ead8;'
+    + "font-family:Georgia,'Times New Roman',serif;box-shadow:0 10px 34px rgba(0,0,0,.55);";
+  g.innerHTML = '<div style="font-size:2.2rem">🎁</div>'
+    + '<div style="font-variant:small-caps;letter-spacing:1px;font-size:1.2rem;color:#e9c96a;margin:6px 0">' + P.item + '</div>'
+    + '<div style="font-size:.95rem">получатель: <b style="color:#e9c96a">' + P.nick + '</b></div>';
+  document.body.appendChild(g);
+  const start = performance.now(), dur = 1500;
+  (function fall(now){
+    const k = Math.min(1, (now - start) / dur);
+    g.style.top = (-140 + (window.innerHeight * 0.3 + 140) * k) + 'px';
+    if(k < 1) requestAnimationFrame(fall); else setTimeout(function(){ g.remove(); }, 3000);
+  })(start);
 }
 </script>
 </body>
