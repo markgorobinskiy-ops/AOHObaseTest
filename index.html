@@ -1586,14 +1586,14 @@ for(let i = 0; i < n; i++){
     card.addEventListener('animationend', () => card.remove());
   }
   
- const TREE_EVENT_ON = false; // предохранитель: true — ёлка ведёт на ивент, false — только качается
-
-    t.addEventListener('click', function(){
+   const TREE_EVENT_ON = false; // предохранитель: true — ёлка ведёт на ивент, false — только качается
+  t.addEventListener('click', function(){
     if(t.classList.contains('wobble')) return;
     t.classList.add('wobble');
     if(LOOT_TEST) dropGift();
-          if(TREE_EVENT_ON) setTimeout(function(){ window.location.href = 'event.html'; }, 300);
-      setTimeout(function(){ window.location.href = 'event.html'; }, 300);
+    t.addEventListener('animationend', function h(){
+      if(TREE_EVENT_ON) setTimeout(function(){ window.location.href = 'event.html'; }, 300);
+      t.classList.remove('wobble'); t.removeEventListener('animationend', h);
     });
   });
 })();
