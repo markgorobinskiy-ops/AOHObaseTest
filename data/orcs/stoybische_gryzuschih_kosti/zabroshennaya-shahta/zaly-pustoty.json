@@ -691,6 +691,20 @@
         "undead/pograniche-yug"
       ],
       "m": "Степняк, Стражи Подземелий, Злой Пограничник, Демоны, Проклятые Големы"
+    },
+    {
+      "n": "Серебряный Лабрис",
+      "name": "Серебряный Лабрис",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Labris.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Павший Войн, Проклятые Големы, Бьющий в Бубен (Стойбище Пьющих Ветер), Стражи Подземелий"
     }
   ]
 }

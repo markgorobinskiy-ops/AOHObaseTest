@@ -913,9 +913,10 @@
       "rarity": "Особый",
       "img": "Legjii_Gnomiy_Dospeh.png",
       "locs": [
+        "orcs/stoybische-glyadyaschih-v-vodu",
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Глядящий в Воду"
     },
     {
       "n": "Жезл с Бубенцами",

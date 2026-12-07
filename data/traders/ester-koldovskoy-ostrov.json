@@ -860,9 +860,10 @@
       "rarity": "Особый",
       "img": "Trezubec.png",
       "locs": [
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
     },
     {
       "n": "Орочья Стёганка",

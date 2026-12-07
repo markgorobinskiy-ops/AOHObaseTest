@@ -412,6 +412,18 @@
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
       "m": "Черные Варги, Эль Контрабандист (Тайник Контрабандистов), Изгнанники, Аскер, Глядящий в Воду"
+    },
+    {
+      "n": "Легкий Гномий Доспех",
+      "name": "Легкий Гномий Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Legjii_Gnomiy_Dospeh.png",
+      "locs": [
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/el-kontrabandist-taynik-kontrabandistov"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Глядящий в Воду"
     }
   ]
 }
