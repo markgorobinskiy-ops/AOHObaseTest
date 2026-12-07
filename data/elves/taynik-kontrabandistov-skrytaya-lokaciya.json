@@ -205,9 +205,10 @@
       "img": "Kojanka_Skauta.png",
       "locs": [
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "traders/kromdeh-kilch"
+        "traders/kromdeh-kilch",
+        "undead/medilanskoe_nagore"
       ],
-      "m": "Охрана Торговца, Кромдех (Кильч)"
+      "m": "Охрана Торговца, Кромдех (Кильч), Горец"
     },
     {
       "n": "Грозовой Панцирь",

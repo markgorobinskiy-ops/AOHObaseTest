@@ -59,6 +59,19 @@
         "undead/medilanskoe_nagore"
       ],
       "m": "Рейдер, Горцы"
+    },
+    {
+      "n": "Кожанка Скаута",
+      "name": "Кожанка Скаута",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kojanka_Skauta.png",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/kromdeh-kilch",
+        "undead/medilanskoe_nagore"
+      ],
+      "m": "Охрана Торговца, Кромдех (Кильч), Горец"
     }
   ]
 }

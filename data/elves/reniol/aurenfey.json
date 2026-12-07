@@ -151,6 +151,32 @@
         "undead/loun-roks"
       ],
       "m": "Банда Скелетов, Бродячий Роберт (Таннервилль), Джекс (Аллея Героев), Изгнанники, Степняк"
+    },
+    {
+      "n": "Огненный Капюшон",
+      "name": "Огненный Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Cap.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Толпа Скелетов, Повелитель Разлома, Джекс (Аллея Героев), Изгнанники"
+    },
+    {
+      "n": "Стальной Щит",
+      "name": "Стальной Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Iron_Shieldik.png",
+      "locs": [
+        "elves/reniol/aurenfey",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев), Изгнанники"
     }
   ]
 }
