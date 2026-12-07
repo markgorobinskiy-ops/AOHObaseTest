@@ -865,9 +865,22 @@
       "rarity": "Особый",
       "img": "Hammer_Infinity_War.png",
       "locs": [
+        "humans/reyden",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Разбойники"
+    },
+    {
+      "n": "Перстень Святоши",
+      "name": "Перстень Святоши",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Perst_Svjatoshi.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Толпа Скелетов, Джекс (Аллея Героев)"
     }
   ]
 }

@@ -326,9 +326,10 @@
       "rarity": "Особый",
       "img": "Perst_Svjatoshi.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Толпа Скелетов"
+      "m": "Толпа Скелетов, Джекс (Аллея Героев)"
     },
     {
       "n": "Топор Берсерка",
