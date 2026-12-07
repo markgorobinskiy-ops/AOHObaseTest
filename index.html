@@ -285,7 +285,7 @@
 <div class="bg" id="bgB"></div>
 <div class="bg" id="bgG"></div>
 
-<!-- 🎄 Новогодняя гирлянда и снег: светятся с 1 декабря по 14 января -->
+<!-- 🎄 Новогодняя гирлянда и снег -->
 <div id="garland"></div>
 <div id="snow"></div>
 
@@ -328,7 +328,7 @@
 
 <div id="lightbox-overlay"><img alt=""></div>
 
-<!-- 🎄 Ёлка: кликни — качнётся и ведёт на ивент. Гаснет после 14 января -->
+<!-- 🎄 Ёлка -->
 <img id="tree" src="images/tree.png" alt="Ёлка" title="Новогодний ивент — Ёлка Айвейла">
 
 <script>
@@ -341,7 +341,6 @@ const RARITY_CLASS = {
   'Легендарный':'r-red','Памятный':'r-relic'
 };
 const ITEM_DIR = 'images/items/';
-const SERVICE_IDS = new Set(['market','traders','blueart','memart','memartup','legbase','legimp']);
 const CACHE = {};
 const STATS = {};
 const TREE_TEST = { loot:false, event:false };
@@ -370,7 +369,10 @@ function nameKey(s){
    ============================================================ */
 fetch('races.json?_=' + Date.now())
   .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-  .then(json => { RACES = json.races; init(); })
+  .then(json => { 
+    RACES = json.races; 
+    init(); 
+  })
   .catch(() => {
     document.getElementById('app').innerHTML =
       '<div class="placeholder" style="margin-top:60px">⚠ Не удалось загрузить races.json.<br>'
@@ -408,13 +410,13 @@ function init(){
    ТЕМА
    ============================================================ */
 function resolveTheme(id){
-  if(RACES[id] && !SERVICE_IDS.has(id)) return id;
-  const first = Object.keys(RACES).find(k => !SERVICE_IDS.has(k));
-  return first || Object.keys(RACES)[0];
+  if(RACES[id]) return id;
+  return Object.keys(RACES)[0];
 }
 function applyTheme(themeId){
   themeId = resolveTheme(themeId);
   document.body.dataset.theme = themeId;
+  document.body.dataset.race = themeId; // Для совместимости с loader.js
   setBgFor(themeId);
   try { localStorage.setItem('aoho_theme', themeId); } catch(e){}
   buildRaceButton();
@@ -434,7 +436,7 @@ function setBgFor(raceId){
 function buildRaceButton(){
   const box = document.getElementById('chips');
   box.innerHTML = '';
-  const ids = Object.keys(RACES).filter(id => !SERVICE_IDS.has(id));
+  const ids = Object.keys(RACES);
   const cur = resolveTheme(document.body.dataset.theme);
   const next = ids[(ids.indexOf(cur) + 1) % ids.length];
   const b = document.createElement('button');
@@ -468,7 +470,7 @@ async function updateGlobalStats(){
   const el = document.getElementById('statAll');
   if(!el) return;
   try {
-    const raceIds = Object.keys(RACES).filter(id => !SERVICE_IDS.has(id));
+    const raceIds = Object.keys(RACES);
     const [idx, ...stats] = await Promise.all([
       globalItemIndex(),
       ...raceIds.map(id => walkStats(id))
@@ -542,7 +544,7 @@ async function raceItemIndex(raceId){
 let GLOBAL_IDX = null;
 async function globalItemIndex(){
   if(GLOBAL_IDX) return GLOBAL_IDX;
-  const raceIds = Object.keys(RACES).filter(id => !SERVICE_IDS.has(id));
+  const raceIds = Object.keys(RACES);
   const perRace = await Promise.all(raceIds.map(id => raceItemIndex(id)));
   const seen = new Set();
   const out = [];
@@ -769,7 +771,7 @@ async function nodePage(app, path, isRace){
 }
 
 /* ============================================================
-   ДАННЫЕ РЫНКА / БОССОВ / УЛУЧШЕНИЙ
+   ДАННЫЕ РЫНКА / БОССОВ / УЛУЧШЕНИЙ (внутри файла)
    ============================================================ */
 const MKT = { sections: [
 { name: 'Оркский рынок, восток', traders: [
@@ -1318,7 +1320,7 @@ async function render(){
     let html = '<h2>Выберите расу</h2><div class="tagline">Мир Айвейла ждёт наблюдения</div>'
              + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
     let k = 0;
-    const raceIds = Object.keys(RACES).filter(id => !SERVICE_IDS.has(id));
+    const raceIds = Object.keys(RACES);
     for(const id of raceIds){
       const r = RACES[id];
       html += '<div class="card" style="animation-delay:' + (k * 0.06) + 's" data-nav data-race="' + id + '" data-href="#/race/' + id + '">'
