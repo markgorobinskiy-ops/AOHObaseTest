@@ -939,6 +939,17 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Обитатель Разлома, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Стеклянный Щит",
+      "name": "Стеклянный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glass_Sield.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
     }
   ]
 }
