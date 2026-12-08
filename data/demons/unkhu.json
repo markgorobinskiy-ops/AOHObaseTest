@@ -72,9 +72,10 @@
       "img": "Dospeh_Iz_Koji_Viverni.png",
       "locs": [
         "demons/unkhu",
+        "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Рейдер, Эстер (Колдовской Остров)"
+      "m": "Рейдер, Эстер (Колдовской Остров), Джекс (Аллея Героев)"
     },
     {
       "n": "Друидский Плащ",
