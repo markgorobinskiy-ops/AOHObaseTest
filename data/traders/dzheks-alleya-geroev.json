@@ -927,6 +927,18 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Толпа Зомби, Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Молот Страха",
+      "name": "Молот Страха",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Straha.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Обитатель Разлома, Джекс (Аллея Героев)"
     }
   ]
 }

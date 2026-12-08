@@ -33,9 +33,10 @@
       "rarity": "Особый",
       "img": "Molot_Straha.jpg",
       "locs": [
-        "dwarves/bolshoy-razlom"
+        "dwarves/bolshoy-razlom",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Обитатель Разлома"
+      "m": "Обитатель Разлома, Джекс (Аллея Героев)"
     },
     {
       "n": "Матросский Колчан",
