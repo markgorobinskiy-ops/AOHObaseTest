@@ -82,10 +82,11 @@
         "elves/lordeleyn",
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/amissvud",
+        "orcs/solonchaki",
         "orcs/stoybische_hodyaschih_po_ognyu",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог, Единорог"
+      "m": "Энт, Охрана Торговца, Эстер (Колдовской Остров), Кабан, Бешенный Единорог, Единорог, Злые Кочевники"
     },
     {
       "n": "Кафтан Академика",

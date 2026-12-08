@@ -318,6 +318,24 @@
         "dwarves/bolshoy-razlom"
       ],
       "m": "Дух Огня, Обитатель Разлома"
+    },
+    {
+      "n": "Молот Бедствий",
+      "name": "Молот Бедствий",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Bedstviy.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/medilanskoe_nagore/labirint",
+        "undead/pograniche-yug",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы, Павший Воин, Обитатель Разлома"
     }
   ]
 }

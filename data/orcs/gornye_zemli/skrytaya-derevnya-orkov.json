@@ -36,6 +36,17 @@
         "orcs/gornye_zemli/skrytaya-derevnya-orkov"
       ],
       "m": "Волк, Кабан, Грифон, Страж"
+    },
+    {
+      "n": "Короткий Кистень",
+      "name": "Короткий Кистень",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Small_Kisten.png",
+      "locs": [
+        "orcs/gornye_zemli/skrytaya-derevnya-orkov"
+      ],
+      "m": "Волк"
     }
   ]
 }

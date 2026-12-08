@@ -227,6 +227,7 @@
       "rarity": "Особый",
       "img": "Molot_Bedstviy.jpg",
       "locs": [
+        "dwarves/bolshoy-razlom",
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "humans/pograniche_sever",
@@ -235,7 +236,7 @@
         "undead/pograniche-yug",
         "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы, Павший Воин"
+      "m": "Злой Пограничник, Мёртвый Рудокоп, Ужас Подземелий, Хранители Подземелий, Проклятые Големы, Павший Воин, Обитатель Разлома"
     },
     {
       "n": "Танцующая Шляпа",
@@ -441,6 +442,21 @@
         "traders/hitrousyy-gring-karagvur-post"
       ],
       "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп"
+    },
+    {
+      "n": "Керамический Лук",
+      "name": "Керамический Лук",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Keramika_Bow.png",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий, Аскер, Мёртвый Рудокоп"
     }
   ]
 }

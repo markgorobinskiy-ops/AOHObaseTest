@@ -327,11 +327,12 @@
         "dwarves/yuzhnyy_pik",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
         "humans/amissvud",
+        "orcs/solonchaki",
         "orcs/stoybische_gryzuschih_kosti",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Горный Кабан"
+      "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Горный Кабан, Злые Кочевники"
     },
     {
       "n": "Орочья Стёганка",
@@ -887,12 +888,13 @@
       "rarity": "Особый",
       "img": "Keramika_Bow.png",
       "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий, Аскер"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий, Аскер, Мёртвый Рудокоп"
     },
     {
       "n": "Пепельный Жезл",

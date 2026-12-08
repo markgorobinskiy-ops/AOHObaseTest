@@ -111,12 +111,13 @@
       "rarity": "Особый",
       "img": "Keramika_Bow.png",
       "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий, Аскер"
+      "m": "Эль Контрабандист (Тайник Контрабандистов), Джекер Ворюга (Карагвур Пост), Стражи Подземелий, Аскер, Мёртвый Рудокоп"
     },
     {
       "n": "Мерцающий Доспех",
