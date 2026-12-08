@@ -101,9 +101,10 @@
         "elves/tallen",
         "humans/lok-tarian/podzemele-lok-tarian",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник"
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник, Павший Воин"
     },
     {
       "n": "Солнечный Орб",
@@ -423,9 +424,11 @@
       "img": "Gnomiy_Paradniy_Molot.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/pograniche-yug"
       ],
-      "m": "Стражи Подземелий, Мёртвый Рудокоп"
+      "m": "Стражи Подземелий, Мёртвый Рудокоп, Злой Пограничник"
     },
     {
       "n": "Изумрудные Латы",

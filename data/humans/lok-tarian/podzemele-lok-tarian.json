@@ -119,9 +119,10 @@
         "elves/tallen",
         "humans/lok-tarian/podzemele-lok-tarian",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник"
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник, Павший Воин"
     },
     {
       "n": "Топор Ревенанта",
@@ -133,9 +134,11 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "traders/hitrousyy-gring-karagvur-post"
+        "humans/pograniche_sever",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
       ],
-      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп"
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп, Злой Пограничник"
     },
     {
       "n": "Копьё Миротворца",
@@ -227,9 +230,10 @@
       "img": "Dobrodetel_Face.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
-        "humans/rodnik-siverhell-portalnaya-zona"
+        "humans/rodnik-siverhell-portalnaya-zona",
+        "undead/pograniche-yug"
       ],
-      "m": "Гора Трупов, Охрана Родника"
+      "m": "Гора Трупов, Охрана Родника, Мёртвый Пограничник"
     },
     {
       "n": "Волчий Шлем",
@@ -240,10 +244,11 @@
       "locs": [
         "dwarves/ubezhische-zortana",
         "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
         "undead/loun-roks",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Заблудший, Степняк, Охрана, Гора Трупов"
+      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники"
     }
   ]
 }

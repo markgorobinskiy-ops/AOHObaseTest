@@ -16,9 +16,10 @@
         "humans/reyden/forvud",
         "orcs/severnyy-pik",
         "traders/esfir-prytkie-palchiki",
+        "undead/leyk-villazh",
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои, Нежить (Пещера Форвуда)"
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои, Нежить (Пещера Форвуда), Мёртвый Эпископ"
     },
     {
       "n": "Меховые Перчатки",
@@ -132,6 +133,18 @@
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
       "m": "Страж, Нежить, (Склепы), Бьющий в Бубен (Стойбище Пьющих Ветер), Тиран, Илль"
+    },
+    {
+      "n": "Эльфийская Рапира",
+      "name": "Эльфийская Рапира",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Elf_Rapira.png",
+      "locs": [
+        "traders/ester-koldovskoy-ostrov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Эстер (Колдовской Остров), Илль"
     }
   ]
 }

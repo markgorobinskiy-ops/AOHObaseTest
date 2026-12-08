@@ -449,10 +449,11 @@
       "rarity": "Особый",
       "img": "Orb_Illjuzii.png",
       "locs": [
+        "elves/ilvir/peschery_elfov",
         "humans/korneyl/peschery",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Джекс (Аллея Героев), Толпа Зомби, Толпы Скелетов, Служители Тьмы"
+      "m": "Джекс (Аллея Героев), Толпа Зомби, Толпы Скелетов, Служители Тьмы, Демониды-Соглядатаи"
     },
     {
       "n": "Щит Утопленника",
@@ -581,10 +582,11 @@
       "rarity": "Особый",
       "img": "Jezl_Fire_Razum.jpg",
       "locs": [
+        "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Страж, Джекс (Аллея Героев)"
+      "m": "Страж, Джекс (Аллея Героев), Беглец"
     },
     {
       "n": "Орочий Топор",
@@ -812,9 +814,10 @@
       "img": "Palach_Mask.png",
       "locs": [
         "traders/dzheks-alleya-geroev",
-        "traders/hitrousyy-gring-karagvur-post"
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/leyk-villazh"
       ],
-      "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев), Страж Моста"
     },
     {
       "n": "Разбойничий Кинжал",
@@ -859,9 +862,10 @@
       "rarity": "Особый",
       "img": "Uzor_Shield.jpg",
       "locs": [
+        "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Беглец или Пограничник (?)"
     },
     {
       "n": "Молот Вечной Войны",
@@ -936,9 +940,11 @@
       "img": "Molot_Straha.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
-        "traders/dzheks-alleya-geroev"
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Джекс (Аллея Героев)"
+      "m": "Обитатель Разлома, Джекс (Аллея Героев), Злой Пограничник"
     },
     {
       "n": "Стеклянный Щит",
@@ -950,6 +956,18 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Копьё Песчаных Бурь",
+      "name": "Копьё Песчаных Бурь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sand_KOPJE.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Джекс (Аллея Героев), Страж Моста"
     }
   ]
 }

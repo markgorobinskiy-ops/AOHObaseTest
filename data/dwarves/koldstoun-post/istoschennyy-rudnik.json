@@ -425,9 +425,11 @@
       "img": "Gnomiy_Paradniy_Molot.jpg",
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/pograniche-yug"
       ],
-      "m": "Стражи Подземелий, Мёртвый Рудокоп"
+      "m": "Стражи Подземелий, Мёртвый Рудокоп, Злой Пограничник"
     },
     {
       "n": "Топор Ревенанта",
@@ -439,9 +441,11 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "traders/hitrousyy-gring-karagvur-post"
+        "humans/pograniche_sever",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
       ],
-      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп"
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп, Злой Пограничник"
     },
     {
       "n": "Керамический Лук",

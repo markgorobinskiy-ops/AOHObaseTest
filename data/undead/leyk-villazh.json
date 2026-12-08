@@ -211,6 +211,49 @@
         "undead/leyk-villazh"
       ],
       "m": "Древний Каменный Голем, Древние Зомби,Толпы Скелетов, Житель Деревни"
+    },
+    {
+      "n": "Гномий Колчан",
+      "name": "Гномий Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Kolchan.jpg",
+      "locs": [
+        "elves/ilvir",
+        "elves/reniol/aurenfey",
+        "humans/korneyl/peschery",
+        "humans/reyden/forvud",
+        "orcs/severnyy-pik",
+        "traders/esfir-prytkie-palchiki",
+        "undead/leyk-villazh",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
+      ],
+      "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои, Нежить (Пещера Форвуда), Мёртвый Эпископ"
+    },
+    {
+      "n": "Маска Палача",
+      "name": "Маска Палача",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Palach_Mask.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/leyk-villazh"
+      ],
+      "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев), Страж Моста"
+    },
+    {
+      "n": "Копьё Песчаных Бурь",
+      "name": "Копьё Песчаных Бурь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sand_KOPJE.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Джекс (Аллея Героев), Страж Моста"
     }
   ]
 }

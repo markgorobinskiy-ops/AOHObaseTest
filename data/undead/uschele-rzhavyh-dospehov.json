@@ -177,6 +177,21 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Эль Контрабандист (Тайник Контрабандистов), Рейдер, Павший Воин"
+    },
+    {
+      "n": "Дробитель",
+      "name": "Дробитель",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Drobitel.jpg",
+      "locs": [
+        "elves/tallen",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник, Павший Воин"
     }
   ]
 }

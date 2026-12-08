@@ -74,9 +74,10 @@
       "img": "Brigantina_Molnijii.jpg",
       "locs": [
         "humans/korneyl/peschery",
-        "humans/reyden"
+        "humans/reyden",
+        "undead/loun-roks"
       ],
-      "m": "Свежие Зомби, Злобные Разбойники"
+      "m": "Свежие Зомби, Злобные Разбойники, Степняк"
     },
     {
       "n": "Молот Грома",
@@ -330,9 +331,10 @@
       "rarity": "Особый",
       "img": "Molot_Severjan.jpg",
       "locs": [
-        "humans/reyden"
+        "humans/reyden",
+        "traders/puzatyy-drif-greymaunt-post"
       ],
-      "m": "Разбойники"
+      "m": "Разбойники, Пузатый Дриф (Греймаунт Пост)"
     },
     {
       "n": "Кольцо Зоркого Лучника",

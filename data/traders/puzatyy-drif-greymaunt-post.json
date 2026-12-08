@@ -1,0 +1,19 @@
+{
+  "id": "traders/puzatyy-drif-greymaunt-post",
+  "name": "Пузатый Дриф (Греймаунт Пост)",
+  "sections": [],
+  "items": [
+    {
+      "n": "Молот Северян",
+      "name": "Молот Северян",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Severjan.jpg",
+      "locs": [
+        "humans/reyden",
+        "traders/puzatyy-drif-greymaunt-post"
+      ],
+      "m": "Разбойники, Пузатый Дриф (Греймаунт Пост)"
+    }
+  ]
+}

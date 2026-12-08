@@ -63,9 +63,10 @@
         "elves/tallen",
         "humans/lok-tarian/podzemele-lok-tarian",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
-        "undead/prud-utoplennikov"
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник"
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник, Павший Воин"
     },
     {
       "n": "Кусаригама",

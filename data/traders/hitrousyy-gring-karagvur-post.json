@@ -59,9 +59,11 @@
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "dwarves/malye-tonneli",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "traders/hitrousyy-gring-karagvur-post"
+        "humans/pograniche_sever",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
       ],
-      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп"
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп, Злой Пограничник"
     },
     {
       "n": "Огненный Доспех",
@@ -135,9 +137,10 @@
       "img": "Palach_Mask.png",
       "locs": [
         "traders/dzheks-alleya-geroev",
-        "traders/hitrousyy-gring-karagvur-post"
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/leyk-villazh"
       ],
-      "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Хитроусый Гринг (Карагвур Пост), Джекс (Аллея Героев), Страж Моста"
     },
     {
       "n": "Серебряный Щит",

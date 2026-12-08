@@ -11,9 +11,10 @@
       "img": "Dobrodetel_Face.jpg",
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
-        "humans/rodnik-siverhell-portalnaya-zona"
+        "humans/rodnik-siverhell-portalnaya-zona",
+        "undead/pograniche-yug"
       ],
-      "m": "Гора Трупов, Охрана Родника"
+      "m": "Гора Трупов, Охрана Родника, Мёртвый Пограничник"
     }
   ]
 }

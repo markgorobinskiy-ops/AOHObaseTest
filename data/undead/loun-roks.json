@@ -12,10 +12,11 @@
       "locs": [
         "dwarves/ubezhische-zortana",
         "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
         "undead/loun-roks",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Заблудший, Степняк, Охрана, Гора Трупов"
+      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники"
     },
     {
       "n": "Перчатки Легендарного Рыцаря",
@@ -118,6 +119,19 @@
         "undead/loun-roks"
       ],
       "m": "Банда Скелетов, Бродячий Роберт (Таннервилль), Джекс (Аллея Героев), Изгнанники, Степняк"
+    },
+    {
+      "n": "Бригантина Молний",
+      "name": "Бригантина Молний",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Brigantina_Molnijii.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "humans/reyden",
+        "undead/loun-roks"
+      ],
+      "m": "Свежие Зомби, Злобные Разбойники, Степняк"
     }
   ]
 }

@@ -99,10 +99,11 @@
       "locs": [
         "dwarves/ubezhische-zortana",
         "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
         "undead/loun-roks",
         "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Заблудший, Степняк, Охрана, Гора Трупов"
+      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники"
     },
     {
       "n": "Инеевая Кираса",

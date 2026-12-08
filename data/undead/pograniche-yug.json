@@ -152,6 +152,63 @@
         "undead/pograniche-yug"
       ],
       "m": "Утопленник"
+    },
+    {
+      "n": "Молот Страха",
+      "name": "Молот Страха",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Straha.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug"
+      ],
+      "m": "Обитатель Разлома, Джекс (Аллея Героев), Злой Пограничник"
+    },
+    {
+      "n": "Топор Ревенанта",
+      "name": "Топор Ревенанта",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Revenant_Axe.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
+      ],
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп, Злой Пограничник"
+    },
+    {
+      "n": "Лицо Добродетели",
+      "name": "Лицо Добродетели",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dobrodetel_Face.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/rodnik-siverhell-portalnaya-zona",
+        "undead/pograniche-yug"
+      ],
+      "m": "Гора Трупов, Охрана Родника, Мёртвый Пограничник"
+    },
+    {
+      "n": "Гномий Парадный Молот",
+      "name": "Гномий Парадный Молот",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Paradniy_Molot.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/pograniche-yug"
+      ],
+      "m": "Стражи Подземелий, Мёртвый Рудокоп, Злой Пограничник"
     }
   ]
 }

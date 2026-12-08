@@ -202,6 +202,102 @@
         "undead/topi"
       ],
       "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных), Злые Пограничники"
+    },
+    {
+      "n": "Молот Страха",
+      "name": "Молот Страха",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Straha.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug"
+      ],
+      "m": "Обитатель Разлома, Джекс (Аллея Героев), Злой Пограничник"
+    },
+    {
+      "n": "Топор Ревенанта",
+      "name": "Топор Ревенанта",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Revenant_Axe.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug"
+      ],
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп, Злой Пограничник"
+    },
+    {
+      "n": "Волчий Шлем",
+      "name": "Волчий Шлем",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Volk_Shlem.jpg",
+      "locs": [
+        "dwarves/ubezhische-zortana",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
+        "undead/loun-roks",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники"
+    },
+    {
+      "n": "Жезл Горящего Разума",
+      "name": "Жезл Горящего Разума",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Fire_Razum.jpg",
+      "locs": [
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Страж, Джекс (Аллея Героев), Беглец"
+    },
+    {
+      "n": "Гномий Парадный Молот",
+      "name": "Гномий Парадный Молот",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Paradniy_Molot.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "humans/pograniche_sever",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/pograniche-yug"
+      ],
+      "m": "Стражи Подземелий, Мёртвый Рудокоп, Злой Пограничник"
+    },
+    {
+      "n": "Узорный Щит",
+      "name": "Узорный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Uzor_Shield.jpg",
+      "locs": [
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев), Беглец или Пограничник (?)"
+    },
+    {
+      "n": "Орочий Тесак",
+      "name": "Орочий Тесак",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orc_Tesac.jpg",
+      "locs": [
+        "humans/pograniche_sever",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "СундукОднослотник (Деревня Умалишенных), Беглец"
     }
   ]
 }

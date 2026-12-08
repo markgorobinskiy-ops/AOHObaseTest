@@ -843,9 +843,10 @@
       "rarity": "Особый",
       "img": "Elf_Rapira.png",
       "locs": [
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
-      "m": "Эстер (Колдовской Остров)"
+      "m": "Эстер (Колдовской Остров), Илль"
     },
     {
       "n": "Лук Семи Лун",

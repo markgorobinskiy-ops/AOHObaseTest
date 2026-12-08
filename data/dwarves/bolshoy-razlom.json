@@ -34,9 +34,11 @@
       "img": "Molot_Straha.jpg",
       "locs": [
         "dwarves/bolshoy-razlom",
-        "traders/dzheks-alleya-geroev"
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug"
       ],
-      "m": "Обитатель Разлома, Джекс (Аллея Героев)"
+      "m": "Обитатель Разлома, Джекс (Аллея Героев), Злой Пограничник"
     },
     {
       "n": "Матросский Колчан",

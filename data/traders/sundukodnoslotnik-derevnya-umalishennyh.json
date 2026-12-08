@@ -156,9 +156,10 @@
       "rarity": "Особый",
       "img": "Orc_Tesac.jpg",
       "locs": [
+        "humans/pograniche_sever",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "СундукОднослотник (Деревня Умалишенных)"
+      "m": "СундукОднослотник (Деревня Умалишенных), Беглец"
     },
     {
       "n": "Трезубец",
