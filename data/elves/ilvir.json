@@ -47,9 +47,10 @@
       "img": "Elf_Wing_Shlem.jpg",
       "locs": [
         "elves/ilvir",
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "undead/leyk-villazh"
       ],
-      "m": "Древний Каменный Голем, Древние Зомби,Толпы Скелетов"
+      "m": "Древний Каменный Голем, Древние Зомби,Толпы Скелетов, Житель Деревни"
     }
   ]
 }

@@ -98,10 +98,12 @@
       "img": "Hrustalniy_Dospeh.jpg",
       "locs": [
         "humans/reyden",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/prud-utoplennikov",
         "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Утопленник, Безумные Разбойники, Павший Воин"
+      "m": "Утопленник, Безумные Разбойники, Павший Воин, СундукОднослотник (Деревня Умалишенных), Стражи Подземелий"
     },
     {
       "n": "Искрящийся Орб",
@@ -180,6 +182,20 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Проклятые Големы, Труп, Утопленник, Мёртвый Рудокоп, Злой Пограничник, Павший Воин"
+    },
+    {
+      "n": "Дробитель",
+      "name": "Дробитель",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Drobitel.jpg",
+      "locs": [
+        "elves/tallen",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник"
     }
   ]
 }

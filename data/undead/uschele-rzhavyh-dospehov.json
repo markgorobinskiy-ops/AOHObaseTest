@@ -85,10 +85,12 @@
       "img": "Hrustalniy_Dospeh.jpg",
       "locs": [
         "humans/reyden",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/prud-utoplennikov",
         "undead/uschele-rzhavyh-dospehov"
       ],
-      "m": "Утопленник, Безумные Разбойники, Павший Воин"
+      "m": "Утопленник, Безумные Разбойники, Павший Воин, СундукОднослотник (Деревня Умалишенных), Стражи Подземелий"
     },
     {
       "n": "Метательный Топорик",

@@ -116,9 +116,10 @@
       "rarity": "Особый",
       "img": "Shlem_S_Serebro_Grebnem.jpg",
       "locs": [
-        "humans/lok-tarian"
+        "humans/lok-tarian",
+        "undead/topi"
       ],
-      "m": "Холодное Железо"
+      "m": "Холодное Железо, Болотные Шаманы"
     },
     {
       "n": "Тяжелый Деревянный Щит",

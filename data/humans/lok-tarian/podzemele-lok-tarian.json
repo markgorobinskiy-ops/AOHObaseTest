@@ -118,9 +118,10 @@
       "locs": [
         "elves/tallen",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/prud-utoplennikov"
       ],
-      "m": "Гора Трупов, Хранители Подземелий, Лесорубы"
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник"
     },
     {
       "n": "Топор Ревенанта",

@@ -100,9 +100,10 @@
       "locs": [
         "elves/tallen",
         "humans/lok-tarian/podzemele-lok-tarian",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/prud-utoplennikov"
       ],
-      "m": "Гора Трупов, Хранители Подземелий, Лесорубы"
+      "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник"
     },
     {
       "n": "Солнечный Орб",
@@ -708,6 +709,21 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Павший Войн, Проклятые Големы, Бьющий в Бубен (Стойбище Пьющих Ветер), Стражи Подземелий"
+    },
+    {
+      "n": "Хрустальный Доспех",
+      "name": "Хрустальный Доспех",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Hrustalniy_Dospeh.jpg",
+      "locs": [
+        "humans/reyden",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
+        "undead/prud-utoplennikov",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Утопленник, Безумные Разбойники, Павший Воин, СундукОднослотник (Деревня Умалишенных), Стражи Подземелий"
     }
   ]
 }

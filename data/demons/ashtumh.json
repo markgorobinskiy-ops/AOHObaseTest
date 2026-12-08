@@ -112,9 +112,10 @@
       "locs": [
         "demons/ashtumh",
         "dwarves/malye-tonneli",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/topi"
       ],
-      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов)"
+      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов), Болотные Шаманы"
     },
     {
       "n": "Белый Шар",

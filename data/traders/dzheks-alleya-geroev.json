@@ -915,6 +915,18 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Варварский Молот",
+      "name": "Варварский Молот",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Barbarian_Hammer.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Толпа Зомби, Джекс (Аллея Героев)"
     }
   ]
 }
