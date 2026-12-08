@@ -124,9 +124,10 @@
         "elves/tallen",
         "humans/lok-tarian/podzemele-lok-tarian",
         "humans/sredinnoe-poberezhe",
-        "traders/el-kontrabandist-taynik-kontrabandistov"
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Гора Трупов, Снеговик, Эль Контрабандист (Тайник Контрабандистов), Страж"
+      "m": "Гора Трупов, Снеговик, Эль Контрабандист (Тайник Контрабандистов), Страж, Изгнанники"
     },
     {
       "n": "Леденеющий Кожаный Доспех",

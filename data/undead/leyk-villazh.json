@@ -254,6 +254,18 @@
         "undead/leyk-villazh"
       ],
       "m": "Джекс (Аллея Героев), Страж Моста"
+    },
+    {
+      "n": "Щит со Стальными Пластинами",
+      "name": "Щит со Стальными Пластинами",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_Iron_Plast.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Джекс (Аллея Героев), Житель Деревни"
     }
   ]
 }

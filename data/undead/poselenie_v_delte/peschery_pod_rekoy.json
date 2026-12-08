@@ -103,6 +103,53 @@
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
       "m": "Святоша, Мёртвый Рудокоп, Обитатель Разлома, Гора Трупов, Нежить, Изгнанники"
+    },
+    {
+      "n": "Полумесяц",
+      "name": "Полумесяц",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Polumesjac.jpg",
+      "locs": [
+        "elves/tallen",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/sredinnoe-poberezhe",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Гора Трупов, Снеговик, Эль Контрабандист (Тайник Контрабандистов), Страж, Изгнанники"
+    },
+    {
+      "n": "Топор Ревенанта",
+      "name": "Топор Ревенанта",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Revenant_Axe.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "dwarves/malye-tonneli",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Гора Трупов, Хитроусый Гринг (Карагвур Пост), Проклятые Големы, Мёртвый Рудокоп, Злой Пограничник, Изгнанники"
+    },
+    {
+      "n": "Серебряный Лабрис",
+      "name": "Серебряный Лабрис",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Serebro_Labris.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/byuschiy-v-buben-stoybische-pyuschih-veter",
+        "undead/poselenie_v_delte/peschery_pod_rekoy",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Павший Войн, Проклятые Големы, Бьющий в Бубен (Стойбище Пьющих Ветер), Стражи Подземелий, Покойник (Заброшенный Склеп)"
     }
   ]
 }

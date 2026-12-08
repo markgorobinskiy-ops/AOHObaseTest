@@ -916,9 +916,10 @@
       "rarity": "Особый",
       "img": "Shield_Iron_Plast.png",
       "locs": [
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Житель Деревни"
     },
     {
       "n": "Варварский Молот",
