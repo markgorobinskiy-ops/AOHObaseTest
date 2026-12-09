@@ -253,9 +253,10 @@
       "locs": [
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks"
       ],
-      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев)"
+      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев), Степняк"
     },
     {
       "n": "Лазурная Шляпа",

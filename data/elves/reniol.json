@@ -79,9 +79,10 @@
       "locs": [
         "elves/reniol",
         "humans/perekreste",
+        "humans/pograniche_sever",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Жестокие Разбойники, Грозные Разбойники, СундукОднослотник (Деревня Умалишенных)"
+      "m": "Жестокие Разбойники, Грозные Разбойники, СундукОднослотник (Деревня Умалишенных), Дозорный"
     },
     {
       "n": "Каменный Нож",

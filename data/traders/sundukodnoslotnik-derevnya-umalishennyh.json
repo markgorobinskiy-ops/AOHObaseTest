@@ -46,9 +46,10 @@
       "locs": [
         "elves/reniol",
         "humans/perekreste",
+        "humans/pograniche_sever",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Жестокие Разбойники, Грозные Разбойники, СундукОднослотник (Деревня Умалишенных)"
+      "m": "Жестокие Разбойники, Грозные Разбойники, СундукОднослотник (Деревня Умалишенных), Дозорный"
     },
     {
       "n": "Топор Глубинного Холода",
@@ -187,6 +188,20 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Утопленник, Безумные Разбойники, Павший Воин, СундукОднослотник (Деревня Умалишенных), Стражи Подземелий"
+    },
+    {
+      "n": "Амулет Ослепляющей Скорости",
+      "name": "Амулет Ослепляющей Скорости",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "AOS.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "traders/esfir-prytkie-palchiki",
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "Толпа Зомби, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост), СундукОднослотник (Деревня Умалишенных)"
     }
   ]
 }

@@ -38,9 +38,10 @@
       "rarity": "Особый",
       "img": "Ice_Shield",
       "locs": [
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Охрана Моста"
     },
     {
       "n": "Стальной Щит",
@@ -350,9 +351,10 @@
       "locs": [
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks"
       ],
-      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев)"
+      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев), Степняк"
     },
     {
       "n": "Друидский Плащ",

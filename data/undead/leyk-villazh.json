@@ -266,6 +266,18 @@
         "undead/leyk-villazh"
       ],
       "m": "Джекс (Аллея Героев), Житель Деревни"
+    },
+    {
+      "n": "Щит из Льда",
+      "name": "Щит из Льда",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Ice_Shield",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Джекс (Аллея Героев), Охрана Моста"
     }
   ]
 }
