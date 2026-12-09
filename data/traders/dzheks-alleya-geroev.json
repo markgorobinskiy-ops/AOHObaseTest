@@ -779,9 +779,10 @@
       "img": "Sekira_Dobroi_Slavi.jpg",
       "locs": [
         "humans/reyden",
+        "humans/reyden/forvud",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Одержимые Разбойники, Джекс (Аллея Героев)"
+      "m": "Одержимые Разбойники, Джекс (Аллея Героев), Злые Разбойники"
     },
     {
       "n": "Кольцо Молниеносной Скорости",

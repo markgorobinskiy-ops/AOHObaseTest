@@ -54,11 +54,12 @@
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
         "humans/pograniche_sever",
+        "humans/reyden",
         "traders/sundukodnoslotnik-derevnya-umalishennyh",
         "undead/loun-roks",
         "undead/topi"
       ],
-      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных), Злые Пограничники"
+      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных), Злые Пограничники, Разбойники"
     },
     {
       "n": "Лазурный Чешуйчатый Щит",

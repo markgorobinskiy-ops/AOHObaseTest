@@ -46,6 +46,36 @@
         "undead/zarechenskiy-monastyr-skrytaya-lokaciya"
       ],
       "m": "Древний Каменный Голем, Дикий Кабан, Ганимед, Толпы Скелетов, Эсфирь Прыткие Пальчики (Карагвур Пост), Рейнджеры Изгои, Нежить (Пещера Форвуда), Мёртвый Эпископ"
+    },
+    {
+      "n": "Каменный Панцирь",
+      "name": "Каменный Панцирь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kamenniy_Pancir.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/lordeleyn",
+        "humans/hargorskaya-plesh-skrytaya-lokaciya",
+        "humans/pograniche_sever",
+        "humans/reyden/forvud",
+        "orcs/zabroshennaya-stoyanka-orkov",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Изгнанник, Мёртвый Рудокоп, Мёртвый Орк, Хранители Лабиринта, Труп, Злой Пограничник, Злые Разбойники"
+    },
+    {
+      "n": "Секира Доброй Славы",
+      "name": "Секира Доброй Славы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sekira_Dobroi_Slavi.jpg",
+      "locs": [
+        "humans/reyden",
+        "humans/reyden/forvud",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Одержимые Разбойники, Джекс (Аллея Героев), Злые Разбойники"
     }
   ]
 }

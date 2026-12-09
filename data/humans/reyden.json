@@ -243,9 +243,10 @@
       "img": "Sekira_Dobroi_Slavi.jpg",
       "locs": [
         "humans/reyden",
+        "humans/reyden/forvud",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Одержимые Разбойники, Джекс (Аллея Героев)"
+      "m": "Одержимые Разбойники, Джекс (Аллея Героев), Злые Разбойники"
     },
     {
       "n": "Капюшон Алой Стрелы",
@@ -413,6 +414,22 @@
         "humans/reyden"
       ],
       "m": "Толпа Зомби, Злые Разбойники"
+    },
+    {
+      "n": "Топор Глубинного Холода",
+      "name": "Топор Глубинного Холода",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Topor_Glubinnogo_Holoda.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "humans/pograniche_sever",
+        "humans/reyden",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
+        "undead/loun-roks",
+        "undead/topi"
+      ],
+      "m": "Гора Трупов, Гидра, Степняк, СундукОднослотник (Деревня Умалишенных), Злые Пограничники, Разбойники"
     }
   ]
 }
