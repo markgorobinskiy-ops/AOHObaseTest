@@ -982,9 +982,10 @@
       "rarity": "Особый",
       "img": "Elf_Kojanka.png",
       "locs": [
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Утопленник"
     },
     {
       "n": "Доспех из Кожи Виверны",
@@ -1006,9 +1007,10 @@
       "rarity": "Особый",
       "img": "Shield_PolnLunia.png",
       "locs": [
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Страж Моста"
     },
     {
       "n": "Гвардейская Сабля",

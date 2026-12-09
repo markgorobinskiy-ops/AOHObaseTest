@@ -278,6 +278,18 @@
         "undead/leyk-villazh"
       ],
       "m": "Джекс (Аллея Героев), Охрана Моста"
+    },
+    {
+      "n": "Щит Полнолуния",
+      "name": "Щит Полнолуния",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_PolnLunia.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Джекс (Аллея Героев), Страж Моста"
     }
   ]
 }

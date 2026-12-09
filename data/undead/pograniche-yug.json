@@ -211,6 +211,18 @@
         "undead/pograniche-yug"
       ],
       "m": "Стражи Подземелий, Мёртвый Рудокоп, Злой Пограничник"
+    },
+    {
+      "n": "Эльфийская Кожанка",
+      "name": "Эльфийская Кожанка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Elf_Kojanka.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug"
+      ],
+      "m": "Джекс (Аллея Героев), Утопленник"
     }
   ]
 }
