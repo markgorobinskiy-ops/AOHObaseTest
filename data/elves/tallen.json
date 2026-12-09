@@ -14,9 +14,10 @@
         "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник"
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники"
     },
     {
       "n": "Нагината Летящий Сокол",

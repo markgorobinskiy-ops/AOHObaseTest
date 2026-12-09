@@ -433,6 +433,20 @@
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
       "m": "СундукОднослотник (Деревня Умалишенных), Охрана Торговца"
+    },
+    {
+      "n": "Жезл Горящего Разума",
+      "name": "Жезл Горящего Разума",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Fire_Razum.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Страж, Джекс (Аллея Героев), Беглец, Охрана Торговца"
     }
   ]
 }

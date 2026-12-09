@@ -79,9 +79,10 @@
         "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник"
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники"
     },
     {
       "n": "Каменный Панцирь",
@@ -247,9 +248,10 @@
         "humans/lok-tarian/podzemele-lok-tarian",
         "humans/pograniche_sever",
         "undead/loun-roks",
-        "undead/medilanskoe_nagore/labirint"
+        "undead/medilanskoe_nagore/labirint",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники"
+      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники, Изгнанники"
     },
     {
       "n": "Жезл Горящего Разума",
@@ -258,11 +260,12 @@
       "rarity": "Особый",
       "img": "Jezl_Fire_Razum.jpg",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Страж, Джекс (Аллея Героев), Беглец"
+      "m": "Страж, Джекс (Аллея Героев), Беглец, Охрана Торговца"
     },
     {
       "n": "Гномий Парадный Молот",

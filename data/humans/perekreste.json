@@ -104,9 +104,10 @@
       "img": "Gvardeiskaja_Sablja.jpg",
       "locs": [
         "humans/korneyl",
-        "humans/perekreste"
+        "humans/perekreste",
+        "traders/dzheks-alleya-geroev"
       ],
-      "m": "Жестокие Разбойники, Разбойники"
+      "m": "Жестокие Разбойники, Разбойники, Джекс (Аллея Героев)"
     },
     {
       "n": "Магический Щит",

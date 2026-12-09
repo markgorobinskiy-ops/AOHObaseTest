@@ -152,9 +152,10 @@
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
         "traders/el-kontrabandist-taynik-kontrabandistov",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
       ],
-      "m": "Гора Трупов, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Гора Трупов, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Степняк"
     },
     {
       "n": "Топор Неугасимого Огня",
@@ -249,9 +250,10 @@
         "humans/lok-tarian/podzemele-lok-tarian",
         "humans/pograniche_sever",
         "undead/loun-roks",
-        "undead/medilanskoe_nagore/labirint"
+        "undead/medilanskoe_nagore/labirint",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники"
+      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники, Изгнанники"
     }
   ]
 }

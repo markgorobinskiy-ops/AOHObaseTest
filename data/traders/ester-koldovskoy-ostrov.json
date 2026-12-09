@@ -214,9 +214,10 @@
       "locs": [
         "humans/lok-tarian/podzemele-lok-tarian",
         "traders/el-kontrabandist-taynik-kontrabandistov",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
       ],
-      "m": "Гора Трупов, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Гора Трупов, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Степняк"
     },
     {
       "n": "Перчатки Чернокнижника",
@@ -940,9 +941,10 @@
         "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник"
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники"
     }
   ]
 }

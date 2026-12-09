@@ -74,9 +74,10 @@
       "locs": [
         "dwarves/bolshoy-razlom",
         "orcs/stoybische-glyadyaschih-v-vodu",
-        "traders/aurit-nael-tae"
+        "traders/aurit-nael-tae",
+        "undead/loun-roks"
       ],
-      "m": "Глядящий в Воду, Аурит (Наэль Таэ), Повелитель Разлома"
+      "m": "Глядящий в Воду, Аурит (Наэль Таэ), Повелитель Разлома, Степняк"
     }
   ]
 }

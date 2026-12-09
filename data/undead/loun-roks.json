@@ -14,9 +14,10 @@
         "humans/lok-tarian/podzemele-lok-tarian",
         "humans/pograniche_sever",
         "undead/loun-roks",
-        "undead/medilanskoe_nagore/labirint"
+        "undead/medilanskoe_nagore/labirint",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники"
+      "m": "Заблудший, Степняк, Охрана, Гора Трупов, Пограничники, Изгнанники"
     },
     {
       "n": "Перчатки Легендарного Рыцаря",
@@ -162,6 +163,34 @@
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Джекер Ворюга (Карагвур Пост), Изгнанники, Страж Лабиринта (Громовержец), Обитатель Разлома, Степняк"
+    },
+    {
+      "n": "Копьё Миротворца",
+      "name": "Копьё Миротворца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kopje_Mirotvorca.jpg",
+      "locs": [
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
+      ],
+      "m": "Гора Трупов, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Степняк"
+    },
+    {
+      "n": "Нефритовый Щит",
+      "name": "Нефритовый Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Nefrit_Shield.jpg",
+      "locs": [
+        "dwarves/bolshoy-razlom",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "traders/aurit-nael-tae",
+        "undead/loun-roks"
+      ],
+      "m": "Глядящий в Воду, Аурит (Наэль Таэ), Повелитель Разлома, Степняк"
     }
   ]
 }

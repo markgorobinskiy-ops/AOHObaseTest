@@ -14,9 +14,10 @@
         "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
-        "undead/pograniche-yug"
+        "undead/pograniche-yug",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник"
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники"
     },
     {
       "n": "Серебряный Щит",
@@ -584,11 +585,12 @@
       "rarity": "Особый",
       "img": "Jezl_Fire_Razum.jpg",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Страж, Джекс (Аллея Героев), Беглец"
+      "m": "Страж, Джекс (Аллея Героев), Беглец, Охрана Торговца"
     },
     {
       "n": "Орочий Топор",
@@ -1007,6 +1009,19 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Гвардейская Сабля",
+      "name": "Гвардейская Сабля",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gvardeiskaja_Sablja.jpg",
+      "locs": [
+        "humans/korneyl",
+        "humans/perekreste",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Жестокие Разбойники, Разбойники, Джекс (Аллея Героев)"
     }
   ]
 }
