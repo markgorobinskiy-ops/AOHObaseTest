@@ -408,6 +408,31 @@
         "traders/el-kontrabandist-taynik-kontrabandistov"
       ],
       "m": "Повелитель Разлома, Эль Контрабандист (Тайник Контрабандистов), Охрана Торговца"
+    },
+    {
+      "n": "Орб Сияния",
+      "name": "Орб Сияния",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orb_Sijania.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/reyden",
+        "orcs/derevnya_burevestnikov/peschera-golemov"
+      ],
+      "m": "Толпы Скелетов, Големы, Охрана Торговца"
+    },
+    {
+      "n": "Кожанка Утопленника",
+      "name": "Кожанка Утопленника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kojanka_Utoplennika.png",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "СундукОднослотник (Деревня Умалишенных), Охрана Торговца"
     }
   ]
 }

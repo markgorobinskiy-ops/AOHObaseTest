@@ -179,6 +179,20 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев), Изгнанники"
+    },
+    {
+      "n": "Орочий Тесак",
+      "name": "Орочий Тесак",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orc_Tesac.jpg",
+      "locs": [
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "elves/reniol/aurenfey",
+        "humans/pograniche_sever",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "СундукОднослотник (Деревня Умалишенных), Беглец, Изгнанники, Посланники Бездны"
     }
   ]
 }

@@ -120,11 +120,12 @@
       "img": "Risja_Kojanka.jpg",
       "locs": [
         "demons/unkhu",
+        "orcs/solonchaki",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных), Злые Кочевники"
     },
     {
       "n": "Рунная Рубашка",
@@ -146,9 +147,10 @@
       "rarity": "Особый",
       "img": "Kojanka_Utoplennika.png",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "СундукОднослотник (Деревня Умалишенных)"
+      "m": "СундукОднослотник (Деревня Умалишенных), Охрана Торговца"
     },
     {
       "n": "Орочий Тесак",
@@ -157,10 +159,12 @@
       "rarity": "Особый",
       "img": "Orc_Tesac.jpg",
       "locs": [
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "elves/reniol/aurenfey",
         "humans/pograniche_sever",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "СундукОднослотник (Деревня Умалишенных), Беглец"
+      "m": "СундукОднослотник (Деревня Умалишенных), Беглец, Изгнанники, Посланники Бездны"
     },
     {
       "n": "Трезубец",

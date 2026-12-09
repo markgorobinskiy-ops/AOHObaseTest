@@ -295,10 +295,12 @@
       "rarity": "Особый",
       "img": "Orc_Tesac.jpg",
       "locs": [
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "elves/reniol/aurenfey",
         "humans/pograniche_sever",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "СундукОднослотник (Деревня Умалишенных), Беглец"
+      "m": "СундукОднослотник (Деревня Умалишенных), Беглец, Изгнанники, Посланники Бездны"
     },
     {
       "n": "Рунический Меч",

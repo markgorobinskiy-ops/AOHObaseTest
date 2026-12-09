@@ -41,9 +41,10 @@
       "rarity": "Особый",
       "img": "Sphere_Nebesnogo_Fire.jpg",
       "locs": [
-        "elves/hizhina-otshelnika-portalnaya-lokaciya"
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/ilvir/peschery_elfov/peschery-shepotov"
       ],
-      "m": "Страж Души"
+      "m": "Страж Души, Посланники Бездны"
     },
     {
       "n": "Опалённая Туника",

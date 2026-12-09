@@ -434,10 +434,11 @@
       "locs": [
         "demons/ashtumh",
         "dwarves/malye-tonneli",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов), Болотные Шаманы"
+      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов), Болотные Шаманы, Разбойники"
     },
     {
       "n": "Шлем с Серебряным Гребнем",

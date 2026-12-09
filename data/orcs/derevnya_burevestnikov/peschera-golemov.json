@@ -61,6 +61,7 @@
       "rarity": "Особый",
       "img": "Orb_Sijania.jpg",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/reyden",
         "orcs/derevnya_burevestnikov/peschera-golemov"
       ],

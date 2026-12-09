@@ -35,11 +35,12 @@
       "img": "Risja_Kojanka.jpg",
       "locs": [
         "demons/unkhu",
+        "orcs/solonchaki",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных), Злые Кочевники"
     },
     {
       "n": "Плащ Вечного Бродяги",

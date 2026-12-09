@@ -651,10 +651,11 @@
       "locs": [
         "demons/ashtumh",
         "dwarves/malye-tonneli",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "undead/topi"
       ],
-      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов), Болотные Шаманы"
+      "m": "Дух Огня, Демоны, Эль Контрабандист (Тайник Контрабандистов), Болотные Шаманы, Разбойники"
     },
     {
       "n": "Лунный Орб",
@@ -753,11 +754,12 @@
       "img": "Risja_Kojanka.jpg",
       "locs": [
         "demons/unkhu",
+        "orcs/solonchaki",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных)"
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных), Злые Кочевники"
     },
     {
       "n": "Гномья Кожанка",

@@ -46,6 +46,32 @@
         "traders/esfir-prytkie-palchiki"
       ],
       "m": "Обитатель Разлома, Толпа Зомби, Толпы Скелетов, Послушники Тьмы, Мёртвый Рудокоп, Монах, Охрана Торговца, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Посланники Бездны"
+    },
+    {
+      "n": "Сфера Небесного Пламени",
+      "name": "Сфера Небесного Пламени",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sphere_Nebesnogo_Fire.jpg",
+      "locs": [
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/ilvir/peschery_elfov/peschery-shepotov"
+      ],
+      "m": "Страж Души, Посланники Бездны"
+    },
+    {
+      "n": "Орочий Тесак",
+      "name": "Орочий Тесак",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Orc_Tesac.jpg",
+      "locs": [
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "elves/reniol/aurenfey",
+        "humans/pograniche_sever",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "СундукОднослотник (Деревня Умалишенных), Беглец, Изгнанники, Посланники Бездны"
     }
   ]
 }

@@ -187,6 +187,32 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Энт, Страж Души, Варг, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Горный Кабан, Злые Кочевники"
+    },
+    {
+      "n": "Рысья Кожанка",
+      "name": "Рысья Кожанка",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Risja_Kojanka.jpg",
+      "locs": [
+        "demons/unkhu",
+        "orcs/solonchaki",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+      ],
+      "m": "Рейдер, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), СундукОднослотник (Деревня Умалишенных), Злые Кочевники"
+    },
+    {
+      "n": "Чёрный Кожаный",
+      "name": "Чёрный Кожаный",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Black_Koja_Dospeh.png",
+      "locs": [
+        "orcs/solonchaki"
+      ],
+      "m": "Злые Кочевники"
     }
   ]
 }
