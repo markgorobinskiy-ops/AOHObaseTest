@@ -400,6 +400,18 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Джекс (Аллея Героев), Разбойники"
+    },
+    {
+      "n": "Гномий Кузнечный Молот",
+      "name": "Гномий Кузнечный Молот",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Gnomiy_Kuznechniy_Molot.jpg",
+      "locs": [
+        "humans/korneyl",
+        "humans/reyden"
+      ],
+      "m": "Толпа Зомби, Злые Разбойники"
     }
   ]
 }

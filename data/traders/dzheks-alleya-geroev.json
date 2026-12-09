@@ -993,6 +993,17 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Рейдер, Эстер (Колдовской Остров), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Щит Полнолуния",
+      "name": "Щит Полнолуния",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_PolnLunia.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Джекс (Аллея Героев)"
     }
   ]
 }

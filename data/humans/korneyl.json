@@ -20,9 +20,10 @@
       "rarity": "Особый",
       "img": "Gnomiy_Kuznechniy_Molot.jpg",
       "locs": [
-        "humans/korneyl"
+        "humans/korneyl",
+        "humans/reyden"
       ],
-      "m": "Толпа Зомби"
+      "m": "Толпа Зомби, Злые Разбойники"
     },
     {
       "n": "Султаримский Меч",
