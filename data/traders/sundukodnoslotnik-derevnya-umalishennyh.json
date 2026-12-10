@@ -149,9 +149,10 @@
       "img": "Kojanka_Utoplennika.png",
       "locs": [
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "traders/sundukodnoslotnik-derevnya-umalishennyh"
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
+        "undead/prud-utoplennikov"
       ],
-      "m": "СундукОднослотник (Деревня Умалишенных), Охрана Торговца"
+      "m": "СундукОднослотник (Деревня Умалишенных), Охрана Торговца, Утопленник"
     },
     {
       "n": "Орочий Тесак",

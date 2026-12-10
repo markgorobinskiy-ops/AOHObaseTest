@@ -184,6 +184,34 @@
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
       "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники"
+    },
+    {
+      "n": "Шлем Слепого Ужаса",
+      "name": "Шлем Слепого Ужаса",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shlem_Slepogo_Ujasa.jpg",
+      "locs": [
+        "humans/lok-tarian",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/hitrousyy-gring-karagvur-post",
+        "undead/pograniche-yug",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост), Мёртвый Пограничник, Изгнанники"
+    },
+    {
+      "n": "Молот Жреца",
+      "name": "Молот Жреца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Jreca.jpg",
+      "locs": [
+        "dwarves/malye-tonneli",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Стражи Подземелий, Демоны, Проклятые Големы, Покойник (Заброшенный Склеп)"
     }
   ]
 }
