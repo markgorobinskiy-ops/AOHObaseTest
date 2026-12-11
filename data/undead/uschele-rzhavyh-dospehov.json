@@ -194,6 +194,18 @@
         "undead/uschele-rzhavyh-dospehov"
       ],
       "m": "Гора Трупов, Хранители Подземелий, Лесорубы, Утопленник, Павший Воин"
+    },
+    {
+      "n": "Молот Дикаря",
+      "name": "Молот Дикаря",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Molot_Dikarja.png",
+      "locs": [
+        "undead/poselenie_v_delte/peschery_pod_rekoy",
+        "undead/uschele-rzhavyh-dospehov"
+      ],
+      "m": "Павший Воин, Покойник (Заброшенный Склеп), Разбойники"
     }
   ]
 }

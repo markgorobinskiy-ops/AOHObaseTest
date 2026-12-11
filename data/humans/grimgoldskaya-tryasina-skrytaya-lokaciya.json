@@ -145,10 +145,11 @@
       "rarity": "Особый",
       "img": "Sapog_iz_Lavi.png",
       "locs": [
+        "demons/unkhu",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров), Вепрь Гримгольда"
+      "m": "Эстер (Колдовской Остров), Вепрь Гримгольда, Рейдер"
     }
   ]
 }

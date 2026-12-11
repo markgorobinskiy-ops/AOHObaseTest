@@ -224,6 +224,32 @@
         "undead/pograniche-yug"
       ],
       "m": "Джекс (Аллея Героев), Утопленник"
+    },
+    {
+      "n": "Шлем Великого Воина",
+      "name": "Шлем Великого Воина",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shlem_Velikogo_Voina.jpg",
+      "locs": [
+        "humans/lok-tarian",
+        "undead/pograniche-yug"
+      ],
+      "m": "Холодное Железо, Мёртвый Пограничник"
+    },
+    {
+      "n": "Кожанка Утопленника",
+      "name": "Кожанка Утопленника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kojanka_Utoplennika.png",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/sundukodnoslotnik-derevnya-umalishennyh",
+        "undead/pograniche-yug",
+        "undead/prud-utoplennikov"
+      ],
+      "m": "СундукОднослотник (Деревня Умалишенных), Охрана Торговца, Утопленник"
     }
   ]
 }

@@ -128,9 +128,10 @@
       "locs": [
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/korneyl/peschery",
-        "humans/reyden"
+        "humans/reyden",
+        "undead/loun-roks"
       ],
-      "m": "Толпа Зомби, Жестокие Демоны, Разбойники"
+      "m": "Толпа Зомби, Жестокие Демоны, Разбойники, Степняк"
     },
     {
       "n": "Лиственная Туника",

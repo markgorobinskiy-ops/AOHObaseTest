@@ -28,9 +28,11 @@
       "rarity": "Особый",
       "img": "Jalo.jpg",
       "locs": [
+        "demons/podzemele-marinii",
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
         "orcs/severnyy-pik"
       ],
-      "m": "Дикий Волк"
+      "m": "Дикий Волк, Посланники Бездны, Дух Источника"
     }
   ]
 }

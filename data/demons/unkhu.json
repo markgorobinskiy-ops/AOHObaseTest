@@ -231,6 +231,19 @@
         "traders/dzheks-alleya-geroev"
       ],
       "m": "Рейдер, Аурит (Наэль Таэ), Джекс (Аллея Героев)"
+    },
+    {
+      "n": "Сапоги из Лавы",
+      "name": "Сапоги из Лавы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sapog_iz_Lavi.png",
+      "locs": [
+        "demons/unkhu",
+        "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Эстер (Колдовской Остров), Вепрь Гримгольда, Рейдер"
     }
   ]
 }

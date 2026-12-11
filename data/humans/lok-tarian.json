@@ -142,9 +142,10 @@
       "rarity": "Особый",
       "img": "Shlem_Velikogo_Voina.jpg",
       "locs": [
-        "humans/lok-tarian"
+        "humans/lok-tarian",
+        "undead/pograniche-yug"
       ],
-      "m": "Холодное Железо"
+      "m": "Холодное Железо, Мёртвый Пограничник"
     }
   ]
 }

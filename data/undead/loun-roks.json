@@ -191,6 +191,36 @@
         "undead/loun-roks"
       ],
       "m": "Глядящий в Воду, Аурит (Наэль Таэ), Повелитель Разлома, Степняк"
+    },
+    {
+      "n": "Поющий Клинок",
+      "name": "Поющий Клинок",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Song_Klinok.png",
+      "locs": [
+        "elves/reniol",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
+      ],
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк"
+    },
+    {
+      "n": "Огненный Колчан",
+      "name": "Огненный Колчан",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Fire_Kolchan.jpg",
+      "locs": [
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/korneyl/peschery",
+        "humans/reyden",
+        "undead/loun-roks"
+      ],
+      "m": "Толпа Зомби, Жестокие Демоны, Разбойники, Степняк"
     }
   ]
 }

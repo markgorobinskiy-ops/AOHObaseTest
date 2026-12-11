@@ -471,10 +471,11 @@
       "rarity": "Особый",
       "img": "Sapog_iz_Lavi.png",
       "locs": [
+        "demons/unkhu",
         "humans/grimgoldskaya-tryasina-skrytaya-lokaciya",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Эстер (Колдовской Остров), Вепрь Гримгольда"
+      "m": "Эстер (Колдовской Остров), Вепрь Гримгольда, Рейдер"
     },
     {
       "n": "Атласный Кафтан",
@@ -737,9 +738,10 @@
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
       ],
-      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев)"
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк"
     },
     {
       "n": "Кафтан из Роз",
