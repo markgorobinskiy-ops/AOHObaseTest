@@ -250,6 +250,19 @@
         "undead/prud-utoplennikov"
       ],
       "m": "СундукОднослотник (Деревня Умалишенных), Охрана Торговца, Утопленник"
+    },
+    {
+      "n": "Живой Щит",
+      "name": "Живой Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jivoy_Shield.jpg",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug",
+        "undead/topi"
+      ],
+      "m": "Гидра, Джекс (Аллея Героев), Мёртвый Пограничник"
     }
   ]
 }

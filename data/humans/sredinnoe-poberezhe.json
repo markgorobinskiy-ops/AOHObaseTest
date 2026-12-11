@@ -170,9 +170,10 @@
       "rarity": "Особый",
       "img": "Solenie_Brizgi.jpg",
       "locs": [
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
         "humans/sredinnoe-poberezhe"
       ],
-      "m": "Снеговик"
+      "m": "Снеговик, Питомец Эстера"
     },
     {
       "n": "Вычурная Шляпа",

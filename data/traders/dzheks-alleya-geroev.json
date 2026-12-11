@@ -186,10 +186,11 @@
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "orcs/stoybische-glyadyaschih-v-vodu",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев), Варг Гримгольда"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев), Варг Гримгольда, Глядящий в Воду"
     },
     {
       "n": "Перстень Ловкого Бойца",
@@ -845,9 +846,10 @@
       "img": "Jivoy_Shield.jpg",
       "locs": [
         "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug",
         "undead/topi"
       ],
-      "m": "Гидра, Джекс (Аллея Героев)"
+      "m": "Гидра, Джекс (Аллея Героев), Мёртвый Пограничник"
     },
     {
       "n": "Посох Советника",
@@ -972,9 +974,10 @@
       "img": "Sand_KOPJE.png",
       "locs": [
         "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
         "undead/leyk-villazh"
       ],
-      "m": "Джекс (Аллея Героев), Страж Моста"
+      "m": "Джекс (Аллея Героев), Страж Моста, Эстер (Колдовской Остров)"
     },
     {
       "n": "Эльфийская Кожанка",

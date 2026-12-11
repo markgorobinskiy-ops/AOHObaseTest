@@ -326,9 +326,10 @@
       "img": "Jivoy_Shield.jpg",
       "locs": [
         "traders/dzheks-alleya-geroev",
+        "undead/pograniche-yug",
         "undead/topi"
       ],
-      "m": "Гидра, Джекс (Аллея Героев)"
+      "m": "Гидра, Джекс (Аллея Героев), Мёртвый Пограничник"
     },
     {
       "n": "Гоблинский Колчан",

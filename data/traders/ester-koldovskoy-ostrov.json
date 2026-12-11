@@ -38,10 +38,11 @@
         "humans/tannervill",
         "orcs/derevnya_burevestnikov",
         "orcs/derevnya_burevestnikov/kygyr-kvestovaya-zona",
+        "orcs/stoybische-glyadyaschih-v-vodu",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев), Варг Гримгольда"
+      "m": "Волк, Вепрь, Дикий Варг, Медведь, Дикий Цербер, Эстер (Колдовской Остров), Бешенный Единорог, Цербер Тени, Джекс (Аллея Героев), Варг Гримгольда, Глядящий в Воду"
     },
     {
       "n": "Красный Кафтан",
@@ -95,12 +96,13 @@
       "rarity": "Особый",
       "img": "Palacheskiy_Sword.jpg",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian/podzemele-lok-tarian",
         "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец"
+      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец, Охрана Торговца"
     },
     {
       "n": "Камзол с Кружевами",
@@ -198,12 +200,13 @@
       "rarity": "Особый",
       "img": "AOS.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "humans/korneyl/peschery",
         "traders/esfir-prytkie-palchiki",
         "traders/ester-koldovskoy-ostrov",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Толпа Зомби, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост), СундукОднослотник (Деревня Умалишенных)"
+      "m": "Толпа Зомби, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост), СундукОднослотник (Деревня Умалишенных), Дух Источника"
     },
     {
       "n": "Копьё Миротворца",
@@ -947,6 +950,32 @@
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
       "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники"
+    },
+    {
+      "n": "Поцелуй Медузы",
+      "name": "Поцелуй Медузы",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Medusa_Kiss.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Охрана Торговца, Гора Трупов, Эстер (Колдовской Остров)"
+    },
+    {
+      "n": "Копьё Песчаных Бурь",
+      "name": "Копьё Песчаных Бурь",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sand_KOPJE.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/leyk-villazh"
+      ],
+      "m": "Джекс (Аллея Героев), Страж Моста, Эстер (Колдовской Остров)"
     }
   ]
 }

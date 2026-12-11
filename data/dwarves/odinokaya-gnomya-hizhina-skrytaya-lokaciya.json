@@ -152,10 +152,11 @@
         "dwarves/malye-tonneli",
         "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
         "elves/yordenskie-polya",
+        "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
         "orcs/zabroshennaya-stoyanka-orkov",
         "undead/prud-utoplennikov"
       ],
-      "m": "Старший Сын, Утопленник, Труп, Проклятые Големы, Тиран"
+      "m": "Старший Сын, Утопленник, Труп, Проклятые Големы, Тиран, Воевода"
     }
   ]
 }

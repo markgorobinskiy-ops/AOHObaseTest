@@ -162,6 +162,18 @@
         "humans/velikie-luki/igmortir"
       ],
       "m": "Дикий Цербер, Питомец Эстера, Корень"
+    },
+    {
+      "n": "Солёные Брызги",
+      "name": "Солёные Брызги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Solenie_Brizgi.jpg",
+      "locs": [
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "humans/sredinnoe-poberezhe"
+      ],
+      "m": "Снеговик, Питомец Эстера"
     }
   ]
 }

@@ -435,12 +435,13 @@
       "rarity": "Особый",
       "img": "AOS.jpg",
       "locs": [
+        "demons/podzemele-marinii",
         "humans/korneyl/peschery",
         "traders/esfir-prytkie-palchiki",
         "traders/ester-koldovskoy-ostrov",
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
-      "m": "Толпа Зомби, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост), СундукОднослотник (Деревня Умалишенных)"
+      "m": "Толпа Зомби, Эстер (Колдовской Остров), Эсфирь Прыткие Пальчики (Карагвур Пост), СундукОднослотник (Деревня Умалишенных), Дух Источника"
     },
     {
       "n": "Зачарованный Капюшон",

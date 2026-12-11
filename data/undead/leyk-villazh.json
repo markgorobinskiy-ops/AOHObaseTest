@@ -251,9 +251,10 @@
       "img": "Sand_KOPJE.png",
       "locs": [
         "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
         "undead/leyk-villazh"
       ],
-      "m": "Джекс (Аллея Героев), Страж Моста"
+      "m": "Джекс (Аллея Героев), Страж Моста, Эстер (Колдовской Остров)"
     },
     {
       "n": "Щит со Стальными Пластинами",

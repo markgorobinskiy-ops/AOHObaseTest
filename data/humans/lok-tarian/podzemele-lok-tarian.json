@@ -68,9 +68,10 @@
       "img": "Medusa_Kiss.jpg",
       "locs": [
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
-        "humans/lok-tarian/podzemele-lok-tarian"
+        "humans/lok-tarian/podzemele-lok-tarian",
+        "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Охрана Торговца, Гора Трупов"
+      "m": "Охрана Торговца, Гора Трупов, Эстер (Колдовской Остров)"
     },
     {
       "n": "Семизубый Меч",
@@ -205,12 +206,13 @@
       "rarity": "Особый",
       "img": "Palacheskiy_Sword.jpg",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/lok-tarian/podzemele-lok-tarian",
         "orcs/dolina-volchih-klykov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец"
+      "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец, Охрана Торговца"
     },
     {
       "n": "Шлем Слепого Ужаса",
