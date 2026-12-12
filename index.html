@@ -136,7 +136,10 @@
   .r-green { color:#8fd694; border-color:#8fd694; }
   .r-blue { color:#7cc0f0; border-color:#7cc0f0; }
   .r-purple { color:#c79bf0; border-color:#c79bf0; }
-  .r-ap-yellow { color:#3ac9ee; border-color:#3ac9ee; }
+  .r-ap-yellow { color:#3ac9ee; border-color:#3ac9ee; } 
+ [data-race="yellow_ap"] .title::first-letter,
+  h2[data-race="yellow_ap"]::first-letter { color:#3ac9ee; }
+
   .r-relic { color:#ffffff; border-color:#ffffff; }
   body[data-theme="humans"] .r-relic { color:#1227ec; border-color:#1227ec; }
   .r-red { color:#ef8f8f; border-color:#ef8f8f; }
@@ -741,7 +744,7 @@ async function nodePage(app, path, isRace){
 
   if(isRace){
     html += '<a class="back" href="#/" data-nav>← Все расы</a>'
-          + '<h2>' + esc(race.icon) + ' ' + esc(race.name) + '</h2>'
+          + '<h2 data-race="' + esc(path.split('/')[0]) + '">' + esc(race.icon) + ' ' + esc(race.name) + '</h2>'
           + '<div class="tagline">' + esc(race.tagline || '') + '</div>'
           + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
   } else {
