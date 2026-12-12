@@ -6,7 +6,7 @@ import json, re, sys
 from pathlib import Path
 from collections import defaultdict
 
-ALLOWED_RARITY = ["Особый", "Редкий", "Эпический", "Легендарный"]
+ALLOWED_RARITY = ["Особый", "Редкий", "Эпический", "Легендарный", "Желтый АП"]
 REPO = Path(__file__).parent
 errors, warnings = defaultdict(list), defaultdict(list)
 
