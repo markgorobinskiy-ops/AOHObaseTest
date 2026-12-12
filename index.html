@@ -136,10 +136,8 @@
   .r-green { color:#8fd694; border-color:#8fd694; }
   .r-blue { color:#7cc0f0; border-color:#7cc0f0; }
   .r-purple { color:#c79bf0; border-color:#c79bf0; }
-  .r-ap-yellow { color:#3ac9ee; border-color:#3ac9ee; } 
- [data-race="yellow_ap"] .title::first-letter,
-  h2[data-race="yellow_ap"]::first-letter { color:#3ac9ee; }
-
+  .r-ap-yellow { color:#3ac9ee; border-color:#3ac9ee; }
+  [data-race="yellow_ap"] .ric, h2[data-race="yellow_ap"] .ric { color:#3ac9ee; }
   .r-relic { color:#ffffff; border-color:#ffffff; }
   body[data-theme="humans"] .r-relic { color:#1227ec; border-color:#1227ec; }
   .r-red { color:#ef8f8f; border-color:#ef8f8f; }
@@ -744,7 +742,7 @@ async function nodePage(app, path, isRace){
 
   if(isRace){
     html += '<a class="back" href="#/" data-nav>← Все расы</a>'
-          + '<h2 data-race="' + esc(path.split('/')[0]) + '">' + esc(race.icon) + ' ' + esc(race.name) + '</h2>'
+          + '<h2 data-race="' + esc(path.split('/')[0]) + '"><span class="ric">' + esc(race.icon) + '</span> ' + esc(race.name) + '</h2>'
           + '<div class="tagline">' + esc(race.tagline || '') + '</div>'
           + '<div class="orn"><span class="line"></span><span class="gem">◆</span><span class="line"></span></div>';
   } else {
@@ -1334,7 +1332,7 @@ async function render(){
     for(const id of raceIds){
       const r = RACES[id];
       html += '<div class="card" style="animation-delay:' + (k * 0.06) + 's" data-nav data-race="' + id + '" data-href="#/race/' + id + '">'
-            + '<div class="title">' + esc(r.icon || '📍') + ' ' + esc(r.name) + '</div>'
+            + '<div class="title"><span class="ric">' + esc(r.icon || '📍') + '</span> ' + esc(r.name) + '</div>'
             + '<div class="meta" data-stats="' + esc(id) + '"><span class="soon">Загрузка…</span></div></div>';
       k++;
     }
