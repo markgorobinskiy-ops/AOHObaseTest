@@ -15,6 +15,20 @@
         "undead/pograniche-yug"
       ],
       "m": "Гора Трупов, Охрана Родника, Мёртвый Пограничник"
+    },
+    {
+      "n": "Куртка Ворона",
+      "name": "Куртка Ворона",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kurtka_Vorona.jpg",
+      "locs": [
+        "dwarves/ubezhische-zortana",
+        "humans/rodnik-siverhell-portalnaya-zona",
+        "traders/el-kontrabandist-taynik-kontrabandistov",
+        "traders/ester-koldovskoy-ostrov"
+      ],
+      "m": "Охрана, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Охрана Родника"
     }
   ]
 }

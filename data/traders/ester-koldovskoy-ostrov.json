@@ -368,10 +368,11 @@
       "img": "Kurtka_Vorona.jpg",
       "locs": [
         "dwarves/ubezhische-zortana",
+        "humans/rodnik-siverhell-portalnaya-zona",
         "traders/el-kontrabandist-taynik-kontrabandistov",
         "traders/ester-koldovskoy-ostrov"
       ],
-      "m": "Охрана, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров)"
+      "m": "Охрана, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Охрана Родника"
     },
     {
       "n": "Серебряная Глефа",
