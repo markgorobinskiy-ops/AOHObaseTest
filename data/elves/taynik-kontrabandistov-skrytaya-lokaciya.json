@@ -465,6 +465,21 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Стражи Подземелий, Гора Трупов, Эстер (Колдовской Остров), Боец, Охрана Торговца"
+    },
+    {
+      "n": "Кольцо Небесной Мудрости",
+      "name": "Кольцо Небесной Мудрости",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "KNM.jpg",
+      "locs": [
+        "dwarves/koldstoun-post/istoschennyy-rudnik",
+        "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/ester-koldovskoy-ostrov",
+        "traders/klerik-din-libresbey"
+      ],
+      "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров), Клерик Дин (Либресбей), Охрана Торговца"
     }
   ]
 }

@@ -29,10 +29,11 @@
       "locs": [
         "dwarves/koldstoun-post/istoschennyy-rudnik",
         "elves/hizhina-otshelnika-portalnaya-lokaciya",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "traders/ester-koldovskoy-ostrov",
         "traders/klerik-din-libresbey"
       ],
-      "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров), Клерик Дин (Либресбей)"
+      "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров), Клерик Дин (Либресбей), Охрана Торговца"
     },
     {
       "n": "Сфера Небесного Пламени",
