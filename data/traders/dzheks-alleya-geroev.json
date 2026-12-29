@@ -12,12 +12,13 @@
       "locs": [
         "elves/tallen",
         "humans/pograniche_sever",
+        "humans/rodnik-siverhell-portalnaya-zona",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
         "undead/pograniche-yug",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники"
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники, Охранник Родника"
     },
     {
       "n": "Серебряный Щит",
@@ -351,12 +352,13 @@
       "rarity": "Особый",
       "img": "Shield_HellFire.jpg",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
         "undead/loun-roks"
       ],
-      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев), Степняк"
+      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев), Степняк, Охрана Торговца"
     },
     {
       "n": "Друидский Плащ",
@@ -572,13 +574,14 @@
       "img": "Song_Klinok.png",
       "locs": [
         "elves/reniol",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
         "undead/loun-roks"
       ],
-      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк"
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк, Охрана Торговца"
     },
     {
       "n": "Жезл Горящего Разума",
@@ -745,9 +748,10 @@
       "img": "Plasch_Vechnogo_Brodjagi.jpg",
       "locs": [
         "demons/unkhu",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейдер, Джекс (Аллея Героев)"
+      "m": "Рейдер, Джекс (Аллея Героев), Охрана Торговца"
     },
     {
       "n": "Булатный Кинжал",
@@ -795,11 +799,12 @@
       "rarity": "Особый",
       "img": "KMS.png",
       "locs": [
+        "humans/korneyl/peschery",
         "humans/reyden",
         "traders/dzheks-alleya-geroev",
         "traders/esfir-prytkie-palchiki"
       ],
-      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Толпа Зомби, Толпа Скелетов"
+      "m": "Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Толпа Зомби, Толпа Скелетов, Толпа Зомби"
     },
     {
       "n": "Орочий Лёгкий Доспех",

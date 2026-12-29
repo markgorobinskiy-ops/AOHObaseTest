@@ -88,13 +88,14 @@
       "rarity": "Особый",
       "img": "Shlem_Slepogo_Ujasa.jpg",
       "locs": [
+        "dwarves/ubezhische-zortana",
         "humans/lok-tarian",
         "humans/lok-tarian/podzemele-lok-tarian",
         "traders/hitrousyy-gring-karagvur-post",
         "undead/pograniche-yug",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост), Мёртвый Пограничник, Изгнанники"
+      "m": "Холодное Железо, Гора Трупов, Хитроусый Гринг (Карагвур Пост), Мёртвый Пограничник, Изгнанники, Охрана Зортана"
     },
     {
       "n": "Морозная Приправка",

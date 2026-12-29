@@ -62,9 +62,10 @@
       "img": "Luk_Mertveca.png",
       "locs": [
         "elves/reniol/aurenfey",
-        "traders/ester-koldovskoy-ostrov"
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
       ],
-      "m": "Эстер (Колдовской Остров), Рейнджеры Изгои"
+      "m": "Эстер (Колдовской Остров), Рейнджеры Изгои, Степняк"
     },
     {
       "n": "Булатный Кинжал",

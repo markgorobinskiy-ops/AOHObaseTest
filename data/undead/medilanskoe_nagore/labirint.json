@@ -216,6 +216,24 @@
         "undead/medilanskoe_nagore/labirint"
       ],
       "m": "Изгнанники, Стражи Подземелий, Боец, Хранители Подземелий"
+    },
+    {
+      "n": "Драконий Хвост",
+      "name": "Драконий Хвост",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Dragon_Hvost.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "demons/uohatumh",
+        "dwarves/odinokaya-gnomya-hizhina-skrytaya-lokaciya",
+        "elves/chascha-duhov-skrytaya-lokaciya",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "traders/dzheker-voryuga-karagvur-post",
+        "undead/derevnya-umalishennyh",
+        "undead/medilanskoe_nagore/labirint"
+      ],
+      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Хранители Лабиринта"
     }
   ]
 }

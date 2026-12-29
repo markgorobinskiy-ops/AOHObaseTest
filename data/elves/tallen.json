@@ -12,12 +12,13 @@
       "locs": [
         "elves/tallen",
         "humans/pograniche_sever",
+        "humans/rodnik-siverhell-portalnaya-zona",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
         "undead/pograniche-yug",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники"
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники, Охранник Родника"
     },
     {
       "n": "Нагината Летящий Сокол",

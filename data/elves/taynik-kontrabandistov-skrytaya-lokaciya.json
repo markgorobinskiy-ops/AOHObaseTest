@@ -480,6 +480,51 @@
         "traders/klerik-din-libresbey"
       ],
       "m": "Мёртвый Рудокоп, Страж Души, Эстер (Колдовской Остров), Клерик Дин (Либресбей), Охрана Торговца"
+    },
+    {
+      "n": "Щит Адского Пламени",
+      "name": "Щит Адского Пламени",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_HellFire.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/sredinnoe-poberezhe",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks"
+      ],
+      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев), Степняк, Охрана Торговца"
+    },
+    {
+      "n": "Плащ Вечного Бродяги",
+      "name": "Плащ Вечного Бродяги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Plasch_Vechnogo_Brodjagi.jpg",
+      "locs": [
+        "demons/unkhu",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Рейдер, Джекс (Аллея Героев), Охрана Торговца"
+    },
+    {
+      "n": "Поющий Клинок",
+      "name": "Поющий Клинок",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Song_Klinok.png",
+      "locs": [
+        "elves/reniol",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "orcs/stoybische-glyadyaschih-v-vodu",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
+      ],
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк, Охрана Торговца"
     }
   ]
 }

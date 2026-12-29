@@ -50,9 +50,10 @@
       "img": "Plasch_Vechnogo_Brodjagi.jpg",
       "locs": [
         "demons/unkhu",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "traders/dzheks-alleya-geroev"
       ],
-      "m": "Рейдер, Джекс (Аллея Героев)"
+      "m": "Рейдер, Джекс (Аллея Героев), Охрана Торговца"
     },
     {
       "n": "Плащ с Капюшоном",

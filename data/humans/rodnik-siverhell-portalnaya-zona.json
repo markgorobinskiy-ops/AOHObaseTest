@@ -29,6 +29,23 @@
         "traders/ester-koldovskoy-ostrov"
       ],
       "m": "Охрана, Эль Контрабандист (Тайник Контрабандистов), Эстер (Колдовской Остров), Охрана Родника"
+    },
+    {
+      "n": "Глефа Молний",
+      "name": "Глефа Молний",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glefa_Molniy.png",
+      "locs": [
+        "elves/tallen",
+        "humans/pograniche_sever",
+        "humans/rodnik-siverhell-portalnaya-zona",
+        "traders/dzheks-alleya-geroev",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/pograniche-yug",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Джекс (Аллея Героев), Эстер (Колдовской Остров), Стража, Злые Пограничники, Мёртвый Пограничник, Изгнанники, Охранник Родника"
     }
   ]
 }

@@ -278,9 +278,10 @@
         "elves/chascha-duhov-skrytaya-lokaciya",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
         "traders/dzheker-voryuga-karagvur-post",
-        "undead/derevnya-umalishennyh"
+        "undead/derevnya-umalishennyh",
+        "undead/medilanskoe_nagore/labirint"
       ],
-      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий, Джекер Ворюга (Карагвур Пост)"
+      "m": "Бандит, Дух, Дух Источника, Каратели, Стражи Подземелий, Джекер Ворюга (Карагвур Пост), Хранители Лабиринта"
     },
     {
       "n": "Керамический Лук",

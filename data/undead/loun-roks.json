@@ -142,12 +142,13 @@
       "rarity": "Особый",
       "img": "Shield_HellFire.jpg",
       "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
         "undead/loun-roks"
       ],
-      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев), Степняк"
+      "m": "Снеговик, Стражи Подземелий, Джекс (Аллея Героев), Степняк, Охрана Торговца"
     },
     {
       "n": "Сеющий Ужас",
@@ -200,13 +201,14 @@
       "img": "Song_Klinok.png",
       "locs": [
         "elves/reniol",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
         "undead/loun-roks"
       ],
-      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк"
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк, Охрана Торговца"
     },
     {
       "n": "Огненный Колчан",
@@ -221,6 +223,19 @@
         "undead/loun-roks"
       ],
       "m": "Толпа Зомби, Жестокие Демоны, Разбойники, Степняк"
+    },
+    {
+      "n": "Лук Мертвеца",
+      "name": "Лук Мертвеца",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Luk_Mertveca.png",
+      "locs": [
+        "elves/reniol/aurenfey",
+        "traders/ester-koldovskoy-ostrov",
+        "undead/loun-roks"
+      ],
+      "m": "Эстер (Колдовской Остров), Рейнджеры Изгои, Степняк"
     }
   ]
 }

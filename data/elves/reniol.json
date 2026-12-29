@@ -107,13 +107,14 @@
       "img": "Song_Klinok.png",
       "locs": [
         "elves/reniol",
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "orcs/stoybische-glyadyaschih-v-vodu",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
         "traders/ester-koldovskoy-ostrov",
         "undead/loun-roks"
       ],
-      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк"
+      "m": "Разбойники, Глядящий в Воду, Эстер (Колдовской Остров), Страж Подземелий, Джекс (Аллея Героев), Степняк, Охрана Торговца"
     },
     {
       "n": "Кричащее Лезвие",
