@@ -193,6 +193,35 @@
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
       "m": "СундукОднослотник (Деревня Умалишенных), Беглец, Изгнанники, Посланники Бездны"
+    },
+    {
+      "n": "Зелёный Капюшон",
+      "name": "Зелёный Капюшон",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Green_Cap.jpg",
+      "locs": [
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "elves/nael_tae/perehod_ot_elfov_k_demonidam__unhda",
+        "elves/reniol/aurenfey",
+        "traders/dzheker-voryuga-karagvur-post",
+        "traders/esfir-prytkie-palchiki"
+      ],
+      "m": "Дикий Цербер, Минотавр, Питомец Эстера, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекер Ворюга (Карагвур Пост), Предатели"
+    },
+    {
+      "n": "Жало",
+      "name": "Жало",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jalo.jpg",
+      "locs": [
+        "demons/podzemele-marinii",
+        "elves/ilvir/peschery_elfov/peschery-shepotov",
+        "elves/reniol/aurenfey",
+        "orcs/severnyy-pik"
+      ],
+      "m": "Дикий Волк, Посланники Бездны, Дух Источника, Изгои"
     }
   ]
 }
