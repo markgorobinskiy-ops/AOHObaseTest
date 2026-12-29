@@ -335,6 +335,19 @@
         "undead/leyk-villazh"
       ],
       "m": "Джекс (Аллея Героев), Страж Моста, Пограничники"
+    },
+    {
+      "n": "Посох Советника",
+      "name": "Посох Советника",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sovet_Staff.png",
+      "locs": [
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "traders/klerik-din-libresbey"
+      ],
+      "m": "Клерик Дин (Либресбей), Джекс (Аллея Героев), Беглец"
     }
   ]
 }
