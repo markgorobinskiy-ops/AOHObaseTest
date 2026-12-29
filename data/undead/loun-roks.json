@@ -236,6 +236,19 @@
         "undead/loun-roks"
       ],
       "m": "Эстер (Колдовской Остров), Рейнджеры Изгои, Степняк"
+    },
+    {
+      "n": "Стеклянный Щит",
+      "name": "Стеклянный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Glass_Sield.png",
+      "locs": [
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks",
+        "undead/topi"
+      ],
+      "m": "Джекс (Аллея Героев), Степняк, Гидра"
     }
   ]
 }

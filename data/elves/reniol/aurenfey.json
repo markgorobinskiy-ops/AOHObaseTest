@@ -88,9 +88,10 @@
       "img": "Luk_Barda.jpg",
       "locs": [
         "elves/reniol/aurenfey",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
       ],
-      "m": "Рейнджеры Изгои, Джекс (Аллея Героев)"
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев), Утопленник"
     },
     {
       "n": "Гномий Колчан",

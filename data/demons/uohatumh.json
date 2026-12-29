@@ -431,9 +431,10 @@
         "dwarves/malye-tonneli",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/velikie-luki/igmortir",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/leyk-villazh"
       ],
-      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны, Демон"
+      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны, Демон, Инквизитор"
     },
     {
       "n": "Гоблинский Лук",

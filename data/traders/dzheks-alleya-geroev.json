@@ -272,9 +272,10 @@
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
-        "traders/esfir-prytkie-palchiki"
+        "traders/esfir-prytkie-palchiki",
+        "undead/topi"
       ],
-      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Гидра"
     },
     {
       "n": "Лунный Серп",
@@ -341,9 +342,10 @@
       "img": "Kostjanoi_Shlem.jpg",
       "locs": [
         "humans/lok-tarian",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
       ],
-      "m": "Холодное Железо, Джекс (Аллея Героев)"
+      "m": "Холодное Железо, Джекс (Аллея Героев), Страж Моста"
     },
     {
       "n": "Щит Адского Пламени",
@@ -593,9 +595,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Страж, Джекс (Аллея Героев), Беглец, Охрана Торговца"
+      "m": "Страж, Джекс (Аллея Героев), Беглец, Охрана Торговца, Инквизитор"
     },
     {
       "n": "Орочий Топор",
@@ -617,9 +620,10 @@
       "img": "Luk_Barda.jpg",
       "locs": [
         "elves/reniol/aurenfey",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
       ],
-      "m": "Рейнджеры Изгои, Джекс (Аллея Героев)"
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев), Утопленник"
     },
     {
       "n": "Серебряные Сапоги",
@@ -967,9 +971,11 @@
       "rarity": "Особый",
       "img": "Glass_Sield.png",
       "locs": [
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks",
+        "undead/topi"
       ],
-      "m": "Джекс (Аллея Героев)"
+      "m": "Джекс (Аллея Героев), Степняк, Гидра"
     },
     {
       "n": "Копьё Песчаных Бурь",
@@ -1016,10 +1022,11 @@
       "rarity": "Особый",
       "img": "Shield_PolnLunia.png",
       "locs": [
+        "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "undead/leyk-villazh"
       ],
-      "m": "Джекс (Аллея Героев), Страж Моста"
+      "m": "Джекс (Аллея Героев), Страж Моста, Пограничники"
     },
     {
       "n": "Гвардейская Сабля",

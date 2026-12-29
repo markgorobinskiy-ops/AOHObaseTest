@@ -32,9 +32,10 @@
       "img": "Kostjanoi_Shlem.jpg",
       "locs": [
         "humans/lok-tarian",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
       ],
-      "m": "Холодное Железо, Джекс (Аллея Героев)"
+      "m": "Холодное Железо, Джекс (Аллея Героев), Страж Моста"
     },
     {
       "n": "Железный Щит",
@@ -144,9 +145,10 @@
       "img": "Shlem_Velikogo_Voina.jpg",
       "locs": [
         "humans/lok-tarian",
+        "undead/leyk-villazh",
         "undead/pograniche-yug"
       ],
-      "m": "Холодное Железо, Мёртвый Пограничник"
+      "m": "Холодное Железо, Мёртвый Пограничник, Страж Моста"
     }
   ]
 }

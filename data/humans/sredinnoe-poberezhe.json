@@ -171,9 +171,10 @@
       "img": "Solenie_Brizgi.jpg",
       "locs": [
         "elves/koldovskoy-ostrov-portalnaya-lokaciya",
-        "humans/sredinnoe-poberezhe"
+        "humans/sredinnoe-poberezhe",
+        "undead/leyk-villazh"
       ],
-      "m": "Снеговик, Питомец Эстера"
+      "m": "Снеговик, Питомец Эстера, Мёртвый Эпископ"
     },
     {
       "n": "Вычурная Шляпа",
@@ -275,9 +276,10 @@
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
-        "traders/esfir-prytkie-palchiki"
+        "traders/esfir-prytkie-palchiki",
+        "undead/topi"
       ],
-      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Гидра"
     },
     {
       "n": "Накидка Попутного Ветра",

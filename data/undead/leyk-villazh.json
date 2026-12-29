@@ -32,9 +32,10 @@
       "rarity": "Особый",
       "img": "Glefa_Jarosti.jpg",
       "locs": [
-        "undead/leyk-villazh"
+        "undead/leyk-villazh",
+        "undead/pograniche-yug"
       ],
-      "m": "Страж Моста"
+      "m": "Страж Моста, Беглец"
     },
     {
       "n": "Копьё Триария",
@@ -287,10 +288,109 @@
       "rarity": "Особый",
       "img": "Shield_PolnLunia.png",
       "locs": [
+        "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
         "undead/leyk-villazh"
       ],
-      "m": "Джекс (Аллея Героев), Страж Моста"
+      "m": "Джекс (Аллея Героев), Страж Моста, Пограничники"
+    },
+    {
+      "n": "Лазоревый Орб",
+      "name": "Лазоревый Орб",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Lazorievii_Orb.jpg",
+      "locs": [
+        "elves/kilch",
+        "humans/korneyl/peschery",
+        "orcs/derevnya_burevestnikov/peschera-golemov",
+        "undead/leyk-villazh"
+      ],
+      "m": "Толпа Зомби, Големы, Мёртвый Жрец"
+    },
+    {
+      "n": "Солёные Брызги",
+      "name": "Солёные Брызги",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Solenie_Brizgi.jpg",
+      "locs": [
+        "elves/koldovskoy-ostrov-portalnaya-lokaciya",
+        "humans/sredinnoe-poberezhe",
+        "undead/leyk-villazh"
+      ],
+      "m": "Снеговик, Питомец Эстера, Мёртвый Эпископ"
+    },
+    {
+      "n": "Жезл Часовщика",
+      "name": "Жезл Часовщика",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Chasovshika.jpg",
+      "locs": [
+        "demons/ashtumh",
+        "demons/uohatumh",
+        "dwarves/malye-tonneli",
+        "elves/razboynichya-puscha-skrytaya-lokaciya",
+        "humans/velikie-luki/igmortir",
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/leyk-villazh"
+      ],
+      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны, Демон, Инквизитор"
+    },
+    {
+      "n": "Костяной Шлем",
+      "name": "Костяной Шлем",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Kostjanoi_Shlem.jpg",
+      "locs": [
+        "humans/lok-tarian",
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Холодное Железо, Джекс (Аллея Героев), Страж Моста"
+    },
+    {
+      "n": "Жезл Горящего Разума",
+      "name": "Жезл Горящего Разума",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Jezl_Fire_Razum.jpg",
+      "locs": [
+        "elves/taynik-kontrabandistov-skrytaya-lokaciya",
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
+      ],
+      "m": "Страж, Джекс (Аллея Героев), Беглец, Охрана Торговца, Инквизитор"
+    },
+    {
+      "n": "Шлем Великого Воина",
+      "name": "Шлем Великого Воина",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shlem_Velikogo_Voina.jpg",
+      "locs": [
+        "humans/lok-tarian",
+        "undead/leyk-villazh",
+        "undead/pograniche-yug"
+      ],
+      "m": "Холодное Железо, Мёртвый Пограничник, Страж Моста"
+    },
+    {
+      "n": "Лук Барда",
+      "name": "Лук Барда",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Luk_Barda.jpg",
+      "locs": [
+        "elves/reniol/aurenfey",
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Рейнджеры Изгои, Джекс (Аллея Героев), Утопленник"
     }
   ]
 }

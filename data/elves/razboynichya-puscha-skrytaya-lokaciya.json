@@ -52,9 +52,10 @@
         "humans/sredinnoe-poberezhe",
         "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta",
         "traders/dzheks-alleya-geroev",
-        "traders/esfir-prytkie-palchiki"
+        "traders/esfir-prytkie-palchiki",
+        "undead/topi"
       ],
-      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев)"
+      "m": "Стражи Подземелий, Охрана Сундука, Мёртвый Рудокоп, Снеговик, Тень, Страж, Привратник, Питомец Эстера, Дух Огня, Эсфирь Прыткие Пальчики (Карагвур Пост), Джекс (Аллея Героев), Гидра"
     },
     {
       "n": "Жезл Часовщика",
@@ -68,9 +69,10 @@
         "dwarves/malye-tonneli",
         "elves/razboynichya-puscha-skrytaya-lokaciya",
         "humans/velikie-luki/igmortir",
-        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty"
+        "orcs/stoybische_gryzuschih_kosti/zabroshennaya-shahta/zaly-pustoty",
+        "undead/leyk-villazh"
       ],
-      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны, Демон"
+      "m": "Разбойники, Дух Огня, Хранители Подземелий, Миссионеры, Демоны, Демон, Инквизитор"
     },
     {
       "n": "Кровавые Перчатки",

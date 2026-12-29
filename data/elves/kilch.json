@@ -12,9 +12,10 @@
       "locs": [
         "elves/kilch",
         "humans/korneyl/peschery",
-        "orcs/derevnya_burevestnikov/peschera-golemov"
+        "orcs/derevnya_burevestnikov/peschera-golemov",
+        "undead/leyk-villazh"
       ],
-      "m": "Толпа Зомби, Големы"
+      "m": "Толпа Зомби, Големы, Мёртвый Жрец"
     }
   ]
 }

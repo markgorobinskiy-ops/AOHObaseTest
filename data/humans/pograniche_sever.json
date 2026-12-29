@@ -264,9 +264,10 @@
         "elves/taynik-kontrabandistov-skrytaya-lokaciya",
         "humans/pograniche_sever",
         "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh",
         "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Страж, Джекс (Аллея Героев), Беглец, Охрана Торговца"
+      "m": "Страж, Джекс (Аллея Героев), Беглец, Охрана Торговца, Инквизитор"
     },
     {
       "n": "Гномий Парадный Молот",
@@ -321,6 +322,19 @@
         "traders/sundukodnoslotnik-derevnya-umalishennyh"
       ],
       "m": "Жестокие Разбойники, Грозные Разбойники, СундукОднослотник (Деревня Умалишенных), Дозорный"
+    },
+    {
+      "n": "Щит Полнолуния",
+      "name": "Щит Полнолуния",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Shield_PolnLunia.png",
+      "locs": [
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/leyk-villazh"
+      ],
+      "m": "Джекс (Аллея Героев), Страж Моста, Пограничники"
     }
   ]
 }
