@@ -444,6 +444,19 @@
         "humans/reyden"
       ],
       "m": "Толпы Скелетов, Жестокие Демониды"
+    },
+    {
+      "n": "Секира Семи Лун",
+      "name": "Секира Семи Лун",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sekira_7_Lun.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "humans/reyden",
+        "traders/dzheks-alleya-geroev"
+      ],
+      "m": "Толпа Зомби, Джекс (Аллея Героев), Злобные Разбойники"
     }
   ]
 }
