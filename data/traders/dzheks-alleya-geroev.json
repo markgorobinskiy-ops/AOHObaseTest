@@ -882,9 +882,10 @@
       "img": "Uzor_Shield.jpg",
       "locs": [
         "humans/pograniche_sever",
-        "traders/dzheks-alleya-geroev"
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks"
       ],
-      "m": "Джекс (Аллея Героев), Беглец или Пограничник (?)"
+      "m": "Джекс (Аллея Героев), Беглец или Пограничник (?), Степняк"
     },
     {
       "n": "Молот Вечной Войны",

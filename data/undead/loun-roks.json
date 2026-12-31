@@ -249,6 +249,19 @@
         "undead/topi"
       ],
       "m": "Джекс (Аллея Героев), Степняк, Гидра"
+    },
+    {
+      "n": "Узорный Щит",
+      "name": "Узорный Щит",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Uzor_Shield.jpg",
+      "locs": [
+        "humans/pograniche_sever",
+        "traders/dzheks-alleya-geroev",
+        "undead/loun-roks"
+      ],
+      "m": "Джекс (Аллея Героев), Беглец или Пограничник (?), Степняк"
     }
   ]
 }
