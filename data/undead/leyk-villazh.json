@@ -392,6 +392,18 @@
         "undead/leyk-villazh"
       ],
       "m": "Рейнджеры Изгои, Джекс (Аллея Героев), Утопленник"
+    },
+    {
+      "n": "Сапфировый Амулет",
+      "name": "Сапфировый Амулет",
+      "r": "Особый",
+      "rarity": "Особый",
+      "img": "Sapfir_Amulet.jpg",
+      "locs": [
+        "humans/korneyl/peschery",
+        "undead/leyk-villazh"
+      ],
+      "m": "Толпа Зомби, Житель Деревни"
     }
   ]
 }

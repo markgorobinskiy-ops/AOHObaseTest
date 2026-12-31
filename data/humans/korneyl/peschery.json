@@ -643,9 +643,10 @@
       "rarity": "Особый",
       "img": "Sapfir_Amulet.jpg",
       "locs": [
-        "humans/korneyl/peschery"
+        "humans/korneyl/peschery",
+        "undead/leyk-villazh"
       ],
-      "m": "Толпа Зомби"
+      "m": "Толпа Зомби, Житель Деревни"
     },
     {
       "n": "Посох Южного Ветра",
