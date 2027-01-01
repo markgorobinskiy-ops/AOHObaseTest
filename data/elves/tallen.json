@@ -90,9 +90,10 @@
       "img": "Blood_KOSA.jpg",
       "locs": [
         "elves/tallen",
-        "orcs/gornye_zemli/skrytaya-derevnya-orkov"
+        "orcs/gornye_zemli/skrytaya-derevnya-orkov",
+        "undead/poselenie_v_delte/peschery_pod_rekoy"
       ],
-      "m": "Волк, Кабан, Грифон, Страж"
+      "m": "Волк, Кабан, Грифон, Страж, Изгнанники"
     },
     {
       "n": "Полумесяц",
